@@ -41,6 +41,21 @@ python tools/restore.py
 
 完成还原后，打开「动作_v02 / 白蛾_新旧对照.html」，可以拖动分界线、逐帧查看、切换圣诞配乐。第一代场景和成片单独保留。文件名以 study 开头的三份场景是室内布景修订前的阶段记录。
 
+### 附件索引
+
+完整素材约 5.34 GiB。单独看成片时，直接点上面的 MP4 即可。只需要模型时，下载对应的单个 .blend 文件即可。两代文件的制作记录分别存放，便于从早期场景继续制作。
+
+| 附件 | 包含的文件 |
+| --- | --- |
+| [声音](https://github.com/ToTopAI/totop-white-moth/releases/download/v2.0.0/Sound-Sources.zip) | 18 个原始音效与描述、混音、圣诞器乐和配乐混音 |
+| [早期成片](https://github.com/ToTopAI/totop-white-moth/releases/download/v2.0.0/v01-Original-Films.zip) | 第一版三条完整影片 |
+| [动作试片](https://github.com/ToTopAI/totop-white-moth/releases/download/v2.0.0/Motion-Studies.zip) | 扣爪和扑翅片段、机位测试、动作推敲过程 |
+| [初版制作记录](https://github.com/ToTopAI/totop-white-moth/releases/download/v2.0.0/Production-Records-v01.zip) | 原始概念图、样帧和检查报告 |
+| [新版制作记录](https://github.com/ToTopAI/totop-white-moth/releases/download/v2.0.0/Production-Records-v02.zip) | 高清样帧、声画核对、运动与几何检查 |
+| [校验清单](SHA256SUMS.txt) | 21 个发布附件的 SHA-256 |
+
+工程中记录的用户目录与纹理绝对路径已改为相对路径。直接使用单个 Blender 文件时，内嵌纹理会随场景载入。完整还原后，如果需要更新贴图，可在工程各自的材质目录中找到对应的图片。两代 production.py 都从 PATH 或环境变量读取 FFmpeg 和 FFprobe 的位置。
+
 ## 制作说明
 
 画面由 Blender Cycles、程序动画与本地合成完成，部分静态纹理由 ImageGen 制作。巨型生物、楼顶受力与江面响应按镜头尺度设计。项目未使用视频生成模型。

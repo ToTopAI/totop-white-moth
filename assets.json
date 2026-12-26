@@ -1,0 +1,2589 @@
+{
+  "repository": "ToTopAI/totop-white-moth",
+  "version": "v2.0.0",
+  "assets": [
+    {
+      "asset": "Summer-Snow-1080p.mp4",
+      "path": "动作_v02/成片/六月雪_1080p.mp4",
+      "sha256": "1b05dda89d36fa1d17b0e6409bd2444cb6c1106e3cf25a451f5c25a3f7e0c0df",
+      "bytes": 85094673
+    },
+    {
+      "asset": "Summer-Snow-Christmas-1080p.mp4",
+      "path": "动作_v02/成片/六月雪_圣诞版_1080p.mp4",
+      "sha256": "456b537c0ad7d18a270668d98bd8a6dd28b7b6a6afd98c0915e3ebc1c4290ced",
+      "bytes": 85083798
+    },
+    {
+      "asset": "The-False-Eye-1080p.mp4",
+      "path": "动作_v02/成片/对视_1080p.mp4",
+      "sha256": "7272da6b99cd4fea9e20a9e955335450ad66f4ac142dbf5215c7a476eabf1aa3",
+      "bytes": 47679941
+    },
+    {
+      "asset": "Liftoff-1080p.mp4",
+      "path": "动作_v02/成片/离塔_1080p.mp4",
+      "sha256": "38176903d9b539115eb412d18d7dff5a9df58986c8306b3cca9f11a186782b58",
+      "bytes": 92967383
+    },
+    {
+      "asset": "White-Moth-Comparison.mp4",
+      "path": "动作_v02/白蛾_同机位对照.mp4",
+      "sha256": "937f1ebaa3af1e9baece041403d6aa7985dc5f913c46173bf82aa1cffac4ecc3",
+      "bytes": 171849886
+    },
+    {
+      "asset": "v01-Summer-Snow.blend",
+      "path": "六月雪_v01/三维工程/六月雪.blend",
+      "sha256": "919a9f8f44cb5b5b8564cb098e1a09d16e5cb9cfa51c65caa445e5e52e0253dc",
+      "bytes": 218295453
+    },
+    {
+      "asset": "v01-The-False-Eye.blend",
+      "path": "六月雪_v01/三维工程/对视.blend",
+      "sha256": "6a037a2aca0b8f20fffcb9f0adc4687522a6a85034b690a0b01dfb1f7b32804a",
+      "bytes": 151670025
+    },
+    {
+      "asset": "v01-White-Moth-Rig.blend",
+      "path": "六月雪_v01/三维工程/白蛾_模型.blend",
+      "sha256": "bbd6e66211cfb7db99257784f5641c06d65bde1645e8bfb26f476ea263a9a1e9",
+      "bytes": 400786368
+    },
+    {
+      "asset": "v01-Liftoff.blend",
+      "path": "六月雪_v01/三维工程/离塔.blend",
+      "sha256": "c9526f66bc3e490f428bde307215fbb71dbf3f8f6b303efa7ef0d8b23ffef79f",
+      "bytes": 509950318
+    },
+    {
+      "asset": "v02-Summer-Snow.blend",
+      "path": "动作_v02/三维工程/六月雪.blend",
+      "sha256": "0add9b0450452be0226d4a55c2eccfefd30c9ac26cfd0b0eeabc1400bd7ed867",
+      "bytes": 459938738
+    },
+    {
+      "asset": "v02-The-False-Eye.blend",
+      "path": "动作_v02/三维工程/对视.blend",
+      "sha256": "bf6c57fdf5bb194c323e7973cfc237fe241f0c8747e922480256954d7b6099be",
+      "bytes": 213660171
+    },
+    {
+      "asset": "v02-White-Moth-Rig.blend",
+      "path": "动作_v02/三维工程/白蛾_模型.blend",
+      "sha256": "694f4c7a8656c9a7835726099f62ad8322a5cfb756220b1eee17b320680acfb8",
+      "bytes": 455573638
+    },
+    {
+      "asset": "v02-Liftoff.blend",
+      "path": "动作_v02/三维工程/离塔.blend",
+      "sha256": "b94c70d65b1509213dcfc785dc2d6257284d95d5bdd017aa26aaeb1dfb7239e9",
+      "bytes": 617182199
+    },
+    {
+      "asset": "study-Summer-Snow.blend",
+      "path": "动作_v02/早期布景/六月雪.blend",
+      "sha256": "80ebf1f7fa330d62b259d8773108cd1e43be4a70646cc49202769980621f9b07",
+      "bytes": 459075236
+    },
+    {
+      "asset": "study-The-False-Eye.blend",
+      "path": "动作_v02/早期布景/对视.blend",
+      "sha256": "a8200a4ebf0e90ca29241463fe2cdd84c900ec0f4ce3954a4786752b72f68e3e",
+      "bytes": 212339283
+    },
+    {
+      "asset": "study-Liftoff.blend",
+      "path": "动作_v02/早期布景/离塔.blend",
+      "sha256": "4fa17b2e54a2ec105072722331711694330067a1333e827eb6b9ac6df7b5e0f3",
+      "bytes": 615020204
+    },
+    {
+      "asset": "Sound-Sources.zip",
+      "sha256": "229d1212c97ccf7303250e7660394968160fb385778473f3878ead285f7d9291",
+      "bytes": 94186072,
+      "members": {
+        "六月雪_v01/三维工程/声音/False_Eye_Mix.wav": {
+          "sha256": "b4ca2bf9ecfc3271758dd2f86e86c7d83736bb6f92d5b3bcb6d5a01fd09c0cd2",
+          "bytes": 5184102
+        },
+        "六月雪_v01/三维工程/声音/June_Snow_Mix.wav": {
+          "sha256": "485bdcfc78522648fc84a1c666064333e18bfb230415d3f49a2aa963d064a96b",
+          "bytes": 6912102
+        },
+        "六月雪_v01/三维工程/声音/Liftoff_Mix.wav": {
+          "sha256": "9f71ddb4926bcf0260fb95da2f9e7f4de272deaf9d18c1062d5791e36214d298",
+          "bytes": 6912102
+        },
+        "六月雪_v01/三维工程/声音/buckling.dat": {
+          "sha256": "23f1a1931ac163530a3c2064f8615f07f184ee4f890fd70866a0525e5a9fd626",
+          "bytes": 123210
+        },
+        "六月雪_v01/三维工程/声音/buckling.json": {
+          "sha256": "f7ae135308e40ad5dd41201b870841ddb2cba4297fd01abcde199542cbaef7c5",
+          "bytes": 669
+        },
+        "六月雪_v01/三维工程/声音/buckling.wav": {
+          "sha256": "29b6f0d2b08663b3c2b209ec7321f3221d8a910d5ee8dffd2e31e9463551daf0",
+          "bytes": 1728044
+        },
+        "六月雪_v01/三维工程/声音/downdraft.dat": {
+          "sha256": "b5057de2cfc0a90a169f989b2bfbffc721e9bd29def01aae4d8132c8a601e4ad",
+          "bytes": 121846
+        },
+        "六月雪_v01/三维工程/声音/downdraft.json": {
+          "sha256": "eff9e384e250f5ce21d13a5081d95fd82f233f19d8ffcec116988844dcad3f94",
+          "bytes": 849
+        },
+        "六月雪_v01/三维工程/声音/downdraft.wav": {
+          "sha256": "b9fb40186a12b8a5fd28c46ba5477fe3288a445d2216ce81dfdf1d48b59a90ed",
+          "bytes": 1708844
+        },
+        "六月雪_v01/三维工程/声音/draught.dat": {
+          "sha256": "e8238c8d2d2f64f008dcc4a8d8c1d500e0abd1241a1872d45295172e22aafb87",
+          "bytes": 191478
+        },
+        "六月雪_v01/三维工程/声音/draught.json": {
+          "sha256": "e49a42dcde7ae8dc7f8dd3ad42f805134ddc83c020e19a5122ee64a96a7c4ef4",
+          "bytes": 652
+        },
+        "六月雪_v01/三维工程/声音/draught.wav": {
+          "sha256": "2446dab1dc84b6fe7452efb9b1fb2b6d28729b47e45f71fcbd45f43b9ac8de4f",
+          "bytes": 2688044
+        },
+        "六月雪_v01/三维工程/声音/drips.dat": {
+          "sha256": "46361dce99cdacf0bb0e5113b94f468303753b58a1b134c2358947eca0c00711",
+          "bytes": 68598
+        },
+        "六月雪_v01/三维工程/声音/drips.json": {
+          "sha256": "138ec1d4180f2dc59a6397a6b6b79ba9edead95705bbcf8ce5536582110e3952",
+          "bytes": 594
+        },
+        "六月雪_v01/三维工程/声音/drips.wav": {
+          "sha256": "ddac6ddc0578ad794d63983fd5a32ea9c0f8467c40cc3011fd78fba8d524236e",
+          "bytes": 960044
+        },
+        "六月雪_v01/三维工程/声音/fascia.dat": {
+          "sha256": "fa8b86632ce28e6680c34ad78aa37f7b684802cc171ba3944ce95c9b916c563b",
+          "bytes": 82250
+        },
+        "六月雪_v01/三维工程/声音/fascia.json": {
+          "sha256": "9e7630410fb3f514d59d9778830b5d27ee00c4e55fe631fc5343b53f292ab034",
+          "bytes": 634
+        },
+        "六月雪_v01/三维工程/声音/fascia.wav": {
+          "sha256": "ce6c1b48fb01258fb7b307a2b2452c1c7b81ec8b576647ba1a9daa99b9d04e74",
+          "bytes": 1152044
+        },
+        "六月雪_v01/三维工程/声音/ferry.dat": {
+          "sha256": "0e0882923a501ee93dbe29e4bc58b60202db8ebb1c6b6462ce94c32251321ce8",
+          "bytes": 323914
+        },
+        "六月雪_v01/三维工程/声音/ferry.json": {
+          "sha256": "c4f1c03834b8375919732d87a6f674019c96aa51a7f4fd7e829c50f43c4ff1e7",
+          "bytes": 758
+        },
+        "六月雪_v01/三维工程/声音/ferry.wav": {
+          "sha256": "acd8c47b029fbc25743bd2be18a733d25232332f62ae4f3866a713a4c5e20052",
+          "bytes": 4550444
+        },
+        "六月雪_v01/三维工程/声音/flick.dat": {
+          "sha256": "359713338bb162ff1a491f6e4e36bd4f8a6f189b7b44021216be3ed6f3e64709",
+          "bytes": 82250
+        },
+        "六月雪_v01/三维工程/声音/flick.json": {
+          "sha256": "a9a0ad3728b80e9f58ab29740f3dd57c5d9d3f82d5eb7ffa0679cc0f6f620d52",
+          "bytes": 428
+        },
+        "六月雪_v01/三维工程/声音/flick.wav": {
+          "sha256": "ed67609d568c6b99c649c9eb9b4554c7081e74df7f0aa9c9db12e5dd9cb2f2f4",
+          "bytes": 1152044
+        },
+        "六月雪_v01/三维工程/声音/girder.dat": {
+          "sha256": "a62efc43b6be5c8fc7ee50b54baad17d16c2cf27be6c3e92ce67f26f2eaded2b",
+          "bytes": 86346
+        },
+        "六月雪_v01/三维工程/声音/girder.json": {
+          "sha256": "bd23e23d490c9d0090a4b9b21f7fb840bb032ecdaa45a7e1b6385bd7c86e303a",
+          "bytes": 636
+        },
+        "六月雪_v01/三维工程/声音/girder.wav": {
+          "sha256": "1ad0a85d4c8067ba3e290dcf8c56d942e71f842aff548504bb0ee9a4f510dd69",
+          "bytes": 1209644
+        },
+        "六月雪_v01/三维工程/声音/glazing.dat": {
+          "sha256": "eb1bf54fad2a1786e735fcf3541e5865d7c6a12f425ec38b2ded6da83f027e17",
+          "bytes": 74058
+        },
+        "六月雪_v01/三维工程/声音/glazing.json": {
+          "sha256": "3fb58a3bfacb623789469c748cca790e9246bf9129d16a36d1c41d46da09fed4",
+          "bytes": 581
+        },
+        "六月雪_v01/三维工程/声音/glazing.wav": {
+          "sha256": "0cc59236172a1f8dc6c92cfd831e8f6fcfa6f6323b02d16598df83d07807308a",
+          "bytes": 1036844
+        },
+        "六月雪_v01/三维工程/声音/joints.dat": {
+          "sha256": "3fc3dc9a405ad4712ceded82386f87ea979ec2adf224cbe607873dbeb2dfcc80",
+          "bytes": 164170
+        },
+        "六月雪_v01/三维工程/声音/joints.json": {
+          "sha256": "9b6593becb5d054c7dc098072f208e1b5d02f989b128504c05600d5449d1ee55",
+          "bytes": 701
+        },
+        "六月雪_v01/三维工程/声音/joints.wav": {
+          "sha256": "7f687b89a5907c044c89d80b3bee06201645c0512aba2458f037c1d2a55a9d8b",
+          "bytes": 2304044
+        },
+        "六月雪_v01/三维工程/声音/pavement.dat": {
+          "sha256": "d9996c485a72612e6105c6e375b87d7b47d7447a0fd69586861150d73eca16a1",
+          "bytes": 123210
+        },
+        "六月雪_v01/三维工程/声音/pavement.json": {
+          "sha256": "bf68f7ad46ae2fc6f54d0562c49809e0d7a981b400a4bd0746d7f7d470cfbb52",
+          "bytes": 530
+        },
+        "六月雪_v01/三维工程/声音/pavement.wav": {
+          "sha256": "d35b07709119ab0739d50614c8b9728a154afe7c85a73cbb2ce979851a7a7b6d",
+          "bytes": 1728044
+        },
+        "六月雪_v01/三维工程/声音/powder.dat": {
+          "sha256": "8e22e0b8dc6355a50c8be328799429c80e39c779b0f1721d68ddbac2c5321b77",
+          "bytes": 123210
+        },
+        "六月雪_v01/三维工程/声音/powder.json": {
+          "sha256": "805b7d8bc90693e06803b50e38d48a6a1279b97dd59db293f8354221b4bd9cee",
+          "bytes": 669
+        },
+        "六月雪_v01/三维工程/声音/powder.wav": {
+          "sha256": "af04437e3da4a27d311aeb842225bbd76ed355e516f206825a42751460959956",
+          "bytes": 1728044
+        },
+        "六月雪_v01/三维工程/声音/riprap.dat": {
+          "sha256": "a05ce9249a6ec20e607cb91d2171a0f3dd3b85acfb9619017c476ae5256af328",
+          "bytes": 220150
+        },
+        "六月雪_v01/三维工程/声音/riprap.json": {
+          "sha256": "1727e4fec99b2f81c5a73ae0f136263f80518dd750cc78d193e50b55cb2c6596",
+          "bytes": 638
+        },
+        "六月雪_v01/三维工程/声音/riprap.wav": {
+          "sha256": "db019342b589b3dff812082a1d35ac1bf246f2aba15c90af52a1db102299cb58",
+          "bytes": 3091244
+        },
+        "六月雪_v01/三维工程/声音/rooftop.dat": {
+          "sha256": "56b6787bd068dabb3973d30ea04b380ea857c6ce9b698832b8ae4e3f56617d94",
+          "bytes": 355318
+        },
+        "六月雪_v01/三维工程/声音/rooftop.json": {
+          "sha256": "482089e2bccc9d385acfce39ec52a45bd1fea62ee095e3975d78cdaca8b1d4a5",
+          "bytes": 781
+        },
+        "六月雪_v01/三维工程/声音/rooftop.wav": {
+          "sha256": "dfdaf2b8ab7df4869addb5dcc51d0fa1f8db9d61679596e9c0543a5ea9e51d24",
+          "bytes": 4992044
+        },
+        "六月雪_v01/三维工程/声音/runoff.dat": {
+          "sha256": "b1a7b1ec979269a24371b00856b557368f3819ced6ec9efc54b77f7b939d21ec",
+          "bytes": 68598
+        },
+        "六月雪_v01/三维工程/声音/runoff.json": {
+          "sha256": "e5cbd230ba527bd8e13c6042af13032056fbf2e3332b5a7d933648511667fe03",
+          "bytes": 578
+        },
+        "六月雪_v01/三维工程/声音/runoff.wav": {
+          "sha256": "80d14aaf55a5e7d9cd3deb99618a341e283448b43bef30632cbde463c66a5aea",
+          "bytes": 960044
+        },
+        "六月雪_v01/三维工程/声音/tide.dat": {
+          "sha256": "1d55ce00bd44a4f99d4d688d915a302adf9bc7e646e5f1f294095faff805cc62",
+          "bytes": 328010
+        },
+        "六月雪_v01/三维工程/声音/tide.json": {
+          "sha256": "0886fbebe206e2acbb27cd11eb664bfff83aff2c31c13506f6be65aec1bd39fc",
+          "bytes": 704
+        },
+        "六月雪_v01/三维工程/声音/tide.wav": {
+          "sha256": "18ca1979b4c2385b7a395164b9600f906d7c6498ce468056984e8e99ac0f67c0",
+          "bytes": 4608044
+        },
+        "六月雪_v01/三维工程/声音/viaduct.dat": {
+          "sha256": "f1391864af09625aac3e256d9f864c5bd1ec11ed7e60a6d8904c19b125c2a908",
+          "bytes": 246090
+        },
+        "六月雪_v01/三维工程/声音/viaduct.json": {
+          "sha256": "99dfa675a846b9a0372aa6c1d0b64bd41838d4b91b57c3c57c6c301724f686e4",
+          "bytes": 867
+        },
+        "六月雪_v01/三维工程/声音/viaduct.wav": {
+          "sha256": "92b97e10cb0eef875dbd310b1438819800a0edcda5af4eedfbdd4bb52d8dce46",
+          "bytes": 3456044
+        },
+        "六月雪_v01/三维工程/声音/windwall.dat": {
+          "sha256": "0a025f83e9f54455a7e6e3fd658edf3ec013c6292763bdbf8648608a63a649fb",
+          "bytes": 246090
+        },
+        "六月雪_v01/三维工程/声音/windwall.json": {
+          "sha256": "ebb3a9f66c19b2b5a337850ca0ab376a420c964a0c4f5c9ef0ac2ae49c0d4ede",
+          "bytes": 782
+        },
+        "六月雪_v01/三维工程/声音/windwall.wav": {
+          "sha256": "43af1a2c2b569bd7e00f4e79914057f913b99421a1e5abd42c30aa96bc75a3e0",
+          "bytes": 3456044
+        },
+        "动作_v02/三维工程/声音/False_Eye_Mix.wav": {
+          "sha256": "b4ca2bf9ecfc3271758dd2f86e86c7d83736bb6f92d5b3bcb6d5a01fd09c0cd2",
+          "bytes": 5184102
+        },
+        "动作_v02/三维工程/声音/Jingle_Bells_1888.wav": {
+          "sha256": "4743dcfb744ff2ab21f0fea710e2b0bc6b2942dc53181031f87fff0ea14651a2",
+          "bytes": 6912044
+        },
+        "动作_v02/三维工程/声音/June_Snow_Christmas_Mix.wav": {
+          "sha256": "e93144d73525f6faa18b215e39f51a3b9f97db6dd57a0d685cf7c808e5b2e42c",
+          "bytes": 6912044
+        },
+        "动作_v02/三维工程/声音/June_Snow_Mix.wav": {
+          "sha256": "c95d1efef2a74338d35010178ae13cd210761d7a5132dc26d1a6458fceeee62c",
+          "bytes": 6912102
+        },
+        "动作_v02/三维工程/声音/Liftoff_Mix.wav": {
+          "sha256": "9f71ddb4926bcf0260fb95da2f9e7f4de272deaf9d18c1062d5791e36214d298",
+          "bytes": 6912102
+        },
+        "动作_v02/三维工程/声音/buckling.wav": {
+          "sha256": "29b6f0d2b08663b3c2b209ec7321f3221d8a910d5ee8dffd2e31e9463551daf0",
+          "bytes": 1728044
+        },
+        "动作_v02/三维工程/声音/downdraft.wav": {
+          "sha256": "b9fb40186a12b8a5fd28c46ba5477fe3288a445d2216ce81dfdf1d48b59a90ed",
+          "bytes": 1708844
+        },
+        "动作_v02/三维工程/声音/draught.wav": {
+          "sha256": "2446dab1dc84b6fe7452efb9b1fb2b6d28729b47e45f71fcbd45f43b9ac8de4f",
+          "bytes": 2688044
+        },
+        "动作_v02/三维工程/声音/drips.wav": {
+          "sha256": "ddac6ddc0578ad794d63983fd5a32ea9c0f8467c40cc3011fd78fba8d524236e",
+          "bytes": 960044
+        },
+        "动作_v02/三维工程/声音/fascia.wav": {
+          "sha256": "ce6c1b48fb01258fb7b307a2b2452c1c7b81ec8b576647ba1a9daa99b9d04e74",
+          "bytes": 1152044
+        },
+        "动作_v02/三维工程/声音/flick.wav": {
+          "sha256": "ed67609d568c6b99c649c9eb9b4554c7081e74df7f0aa9c9db12e5dd9cb2f2f4",
+          "bytes": 1152044
+        },
+        "动作_v02/三维工程/声音/pavement.wav": {
+          "sha256": "d35b07709119ab0739d50614c8b9728a154afe7c85a73cbb2ce979851a7a7b6d",
+          "bytes": 1728044
+        },
+        "动作_v02/三维工程/声音/powder.wav": {
+          "sha256": "af04437e3da4a27d311aeb842225bbd76ed355e516f206825a42751460959956",
+          "bytes": 1728044
+        },
+        "动作_v02/三维工程/声音/rooftop.wav": {
+          "sha256": "dfdaf2b8ab7df4869addb5dcc51d0fa1f8db9d61679596e9c0543a5ea9e51d24",
+          "bytes": 4992044
+        },
+        "动作_v02/三维工程/声音/runoff.wav": {
+          "sha256": "80d14aaf55a5e7d9cd3deb99618a341e283448b43bef30632cbde463c66a5aea",
+          "bytes": 960044
+        },
+        "动作_v02/三维工程/声音/windwall.wav": {
+          "sha256": "43af1a2c2b569bd7e00f4e79914057f913b99421a1e5abd42c30aa96bc75a3e0",
+          "bytes": 3456044
+        }
+      }
+    },
+    {
+      "asset": "v01-Original-Films.zip",
+      "sha256": "6ce2c78c24134a5f1c97cc5bb23afd5b826f74c9965087147c7638fa88a39f71",
+      "bytes": 233265773,
+      "members": {
+        "成片/六月雪_1080p.mp4": {
+          "sha256": "717489513337ca829a4a5d72dd1893675b32ff0d906d3f3ff0b9a32163692fb0",
+          "bytes": 96380929
+        },
+        "成片/对视_1080p.mp4": {
+          "sha256": "a1f3cff0f4a3ddb6a8bcaa2b8a74f45aac2b5e68817e472d5ee0dd4e3e1efbc4",
+          "bytes": 49834862
+        },
+        "成片/离塔_1080p.mp4": {
+          "sha256": "495d0df2b978fd525bf459bcf957907d378d564591a45e4928c571c16a1e123f",
+          "bytes": 87049588
+        }
+      }
+    },
+    {
+      "asset": "Motion-Studies.zip",
+      "sha256": "2341fad08d0f20b2f5e4e47d417fc111f7dc3a6a602bf442c0089c7304d0467c",
+      "bytes": 349360924,
+      "members": {
+        "六月雪_v01/工作/B_预演.mp4": {
+          "sha256": "0d55e404e2f64b50fb8eaeaaf038296bc324397383978c052bc58c0488cd782a",
+          "bytes": 7270736
+        },
+        "六月雪_v01/工作/C_预演.mp4": {
+          "sha256": "4383c2cfe35fab3fc272efeede2bf9851d2686d5bf63a7cbe1e206465751c0ee",
+          "bytes": 7908468
+        },
+        "六月雪_v01/工作/预演.mp4": {
+          "sha256": "422a3d1ebc102e5cbfa8b4bc6d3d4aceea92a2bad4de9ea2c67ee43c0e3dc712",
+          "bytes": 11042689
+        },
+        "动作_v02/动作片段/六月雪_倒影到扣爪_10秒_1080p.mp4": {
+          "sha256": "8003d83ffbf2e4cca4f116c467e74ca0f942679b3e72d41947fa5f7c78c61680",
+          "bytes": 27287198
+        },
+        "动作_v02/动作片段/六月雪_扣爪与前两次下扑_8秒对照.mp4": {
+          "sha256": "35e21bc404a9e83875fc06b02178f8a98e91290e5889b7f560b6b519b82cadb5",
+          "bytes": 6200905
+        },
+        "动作_v02/工作/A_map.json": {
+          "sha256": "a2f485626a090eb8c618ea88fa880f66b87c274c16f0795e26ffde64c7ffd26c",
+          "bytes": 67570
+        },
+        "动作_v02/工作/B_map.json": {
+          "sha256": "7cce693062ae9c8effd00ff565a6ee1f6406fec47f1b188e584ae7ae7438f2eb",
+          "bytes": 32296
+        },
+        "动作_v02/工作/B_预演.mp4": {
+          "sha256": "f6d56bda1981030e6c3093ca3c27a40a7cbca97395337ce4b8e940041131d9d9",
+          "bytes": 5881131
+        },
+        "动作_v02/工作/C_map.json": {
+          "sha256": "00ae25dba36d9beb6140145b9d19b21deb31063f7091487cf39ca7b57b35d891",
+          "bytes": 39985
+        },
+        "动作_v02/工作/C_preview-old-28b534cc3.mp4": {
+          "sha256": "28b534cc3da0fd3f03165d531e2010d7559cf742cf479a3c456ee5ad652ff1a0",
+          "bytes": 7335066
+        },
+        "动作_v02/工作/C_预演.mp4": {
+          "sha256": "d0908cb5797af17e3354e8ab1270100607ce5b9b2028bfd8642b93762936650a",
+          "bytes": 8425927
+        },
+        "动作_v02/工作/Cissues.jpg": {
+          "sha256": "6899473a4ebe2738cde89942277e2a2b63abc32cdeafcb52d417dbcff45cbf5d",
+          "bytes": 162824
+        },
+        "动作_v02/工作/Cshoulder.jpg": {
+          "sha256": "f1838180ca8dd59c72f624d47fcc3509fff37e3c108a47b7761c6b312521ccb5",
+          "bytes": 231671
+        },
+        "动作_v02/工作/aPreview.jpg": {
+          "sha256": "08cacf1e37262c50b5e37c4e031b33462b83d5598b5c0f2a83fdedf0bac237bb",
+          "bytes": 353523
+        },
+        "动作_v02/工作/act3full.jpg": {
+          "sha256": "6776ca0c9dcc9a7a73d72792dd9172e07e1eeede67e5ee45d70dbec0895dc262",
+          "bytes": 393608
+        },
+        "动作_v02/工作/aimBlook.jpg": {
+          "sha256": "202eceeeb9361026a0eac46a5513203c412b06f45fbe93be83ab1805eea828f1",
+          "bytes": 272995
+        },
+        "动作_v02/工作/apalm.jpg": {
+          "sha256": "78b2b4a2aea1aaa2edfcfd0dc02bbf374395c8c3f9f64a03d7035afe41e3e61b",
+          "bytes": 337310
+        },
+        "动作_v02/工作/atown1.jpg": {
+          "sha256": "3c04f3fc32ce0fd7118015136549d1c06edfdca9334e895123dae7bcad7c04eb",
+          "bytes": 361653
+        },
+        "动作_v02/工作/blens.jpg": {
+          "sha256": "5dc068eda15dcf956dda20264c908647f503b9ba4822142ba2b74e0f4b664ca2",
+          "bytes": 191483
+        },
+        "动作_v02/工作/btown1.jpg": {
+          "sha256": "913b7f69d7b64536b51d2d3cf722086d6bbf6f2f37bba58507441ed60c2591fa",
+          "bytes": 386119
+        },
+        "动作_v02/工作/btown2.jpg": {
+          "sha256": "7e61c415f84ce2d8cc30aea2b9b074fff003073859e2e5ddfe619e9639d54dba",
+          "bytes": 368044
+        },
+        "动作_v02/工作/cFlight.jpg": {
+          "sha256": "1ea0caa1303b814d91fa623d10f3c36ec3edab9cee7be14745a89da37a0a4dfd",
+          "bytes": 173474
+        },
+        "动作_v02/工作/cLiftTail.jpg": {
+          "sha256": "2bb38dcfdd67fd6dc90ff56228f4c11b2a0cc1aaf86451fa17b04ac5c3e3aeb2",
+          "bytes": 116464
+        },
+        "动作_v02/工作/cRelease.jpg": {
+          "sha256": "e96a3b5c7e3381150b9a8f0fe28fe8538c523cdeff3c2e4d068bafa14995c8e1",
+          "bytes": 216028
+        },
+        "动作_v02/工作/checka01.jpg": {
+          "sha256": "ad80c95047413c40b08cc634482e6ed4fc280ef96d40dd7acfcb84bea3eb6377",
+          "bytes": 613789
+        },
+        "动作_v02/工作/checkb01.jpg": {
+          "sha256": "d884f79bf1ce55515c1f85555e1071f5adc630946cfee1750e21d6adfe6515eb",
+          "bytes": 430633
+        },
+        "动作_v02/工作/checkc01.jpg": {
+          "sha256": "82414683d1e553148f22e0e18a00bdaf3e47aa226789d37444757eb7700a70a9",
+          "bytes": 362640
+        },
+        "动作_v02/工作/christmas/before.wav": {
+          "sha256": "4999bdd09875f1cdaac3c46e31e505b3175585b937c449ccda72eb8275c59d79",
+          "bytes": 9216088
+        },
+        "动作_v02/工作/christmas/first.wav": {
+          "sha256": "4b69949cba959ce5e0e948b931979fac297c9f138e3b4f922654a9cb4d04af22",
+          "bytes": 6912044
+        },
+        "动作_v02/工作/christmas/raw.wav": {
+          "sha256": "69180ce4a60aa9c3008d9e4ac8cc4f2eae2b096deb6f771313eca695c02be1df",
+          "bytes": 9216088
+        },
+        "动作_v02/工作/clampA2.jpg": {
+          "sha256": "68c28b891cba398858632bf8e136a1e67459303759a6746c708de05b1ea413d4",
+          "bytes": 289235
+        },
+        "动作_v02/工作/clamps.jpg": {
+          "sha256": "777e5dbe35b2bbdb0c79c4707c22cb3049d6dff86288ce249246797189c52904",
+          "bytes": 311367
+        },
+        "动作_v02/工作/clashLook.jpg": {
+          "sha256": "737a1df6a7f9402dc4d02e616bbea19973790e47731ae5809c0f02c9a14a690c",
+          "bytes": 459453
+        },
+        "动作_v02/工作/clearB.jpg": {
+          "sha256": "32f31c82fc315dfe350d1e136ecc5b58b97d8d11161bfc2efd3fa7075340d079",
+          "bytes": 208973
+        },
+        "动作_v02/工作/clearC.jpg": {
+          "sha256": "5946f86071baf8c307f96c308630f78ba391063a9e3c443dd27fa34d5bfa2386",
+          "bytes": 257301
+        },
+        "动作_v02/工作/detailBview.jpg": {
+          "sha256": "8735aa0b620d66dca34ca53666aff0cd708d50192342f1d8f05bd11c5c0fe1ec",
+          "bytes": 275359
+        },
+        "动作_v02/工作/detailRest.jpg": {
+          "sha256": "2bb752e168fbbcb50d73fbaeff460476a9011953b43981bea5c171ef05657144",
+          "bytes": 248899
+        },
+        "动作_v02/工作/draftA_3.jpg": {
+          "sha256": "95fca47fc59f84751755b26d5f71c49d30376a2a847c321941ee47def573ddba",
+          "bytes": 489638
+        },
+        "动作_v02/工作/draftA_4.jpg": {
+          "sha256": "dc088ab1dfb688d131614bfdbbb7ba60ea833dc7c9e7ce331092e6c563ca81c7",
+          "bytes": 482086
+        },
+        "动作_v02/工作/draftA_5.jpg": {
+          "sha256": "d3e2e44d1ffceed2f7cd0d143b4f30815bcdf0dc4663209862e25f78a7eee87e",
+          "bytes": 356249
+        },
+        "动作_v02/工作/droplet2.jpg": {
+          "sha256": "ce15907cce0df60a23037af4c9a877ce5c7d6955ad8ac3a1d6677b4139eae901",
+          "bytes": 240787
+        },
+        "动作_v02/工作/duskViewA.jpg": {
+          "sha256": "eeb6a4a90bff896e338288ac1b480d3549fb27a50d45f4c61dbf5db13e991fb7",
+          "bytes": 370180
+        },
+        "动作_v02/工作/duskViewC.jpg": {
+          "sha256": "f2a4dd98036c6ec1595cbd2fc47ccc623b18a80a68dbf6d5d0412e51cccc3bfb",
+          "bytes": 304798
+        },
+        "动作_v02/工作/emergeA2.jpg": {
+          "sha256": "e6d0603b8e8ee4f339d7d752d657ecb6e1bab3875c70e65737951106e385b91a",
+          "bytes": 238785
+        },
+        "动作_v02/工作/final-old-e9e5efef9.mp4": {
+          "sha256": "e9e5efef9a03b4cab276f83fc6060dfd7d3b4c08d2d11965ffc603f3bb0c175c",
+          "bytes": 84953362
+        },
+        "动作_v02/工作/fixedSleeve.jpg": {
+          "sha256": "d62c5fb682a396541f726683fec5fe56f6e758ececf247a666bb8bade5d6cd70",
+          "bytes": 206925
+        },
+        "动作_v02/工作/focus2.jpg": {
+          "sha256": "ec6addea339c893e4ad3663fa1c222db96e086b6d0d5305d73b74a2753aee755",
+          "bytes": 233718
+        },
+        "动作_v02/工作/frameAhi.jpg": {
+          "sha256": "1916f13eb52ec9033456dc8e31e1f8b3cde671ae49e6b5a66168dbc721dac47e",
+          "bytes": 481341
+        },
+        "动作_v02/工作/freshGrip.jpg": {
+          "sha256": "fe24a9a7f91256601e76460f3032e216352bb7d07cafe739d1e7ea5270e498a1",
+          "bytes": 179005
+        },
+        "动作_v02/工作/grabA2.jpg": {
+          "sha256": "dbb20d2ae291e443fa4d678475aaf3220aab304888457f67ea5c37cc7cbbb76f",
+          "bytes": 204103
+        },
+        "动作_v02/工作/gripDone.jpg": {
+          "sha256": "94e6cbc6d93731f5b281e0ef4e0140dec3fa1d7b5299b5bcb10c1c29406e7f1e",
+          "bytes": 123072
+        },
+        "动作_v02/工作/introFlight.jpg": {
+          "sha256": "e818a5a655915bc7c70270e6687cf12d39b34bb4a9797173ddf90f51e7ad0738",
+          "bytes": 255348
+        },
+        "动作_v02/工作/leadNew.jpg": {
+          "sha256": "ec64874b2c948436e6d87f62b23d97ddb89f0c3352e53db32b6efb70cfd78754",
+          "bytes": 356402
+        },
+        "动作_v02/工作/loft1.jpg": {
+          "sha256": "96e0fe6d97a2163006801a697a3d525a438971ac30ac202587e7ee69af26a493",
+          "bytes": 252915
+        },
+        "动作_v02/工作/midGrip.jpg": {
+          "sha256": "08ee03eac8adb8e9e02fbd9e83659e4fcd71e6a1fc39b77194415ddd379c6fd4",
+          "bytes": 261525
+        },
+        "动作_v02/工作/midlift.jpg": {
+          "sha256": "2f5fb369a8e5dea0ed78c45cb91ae8f5cd2ccbbfbdaf13d337fc6792e743b0ee",
+          "bytes": 238530
+        },
+        "动作_v02/工作/mix_input.wav": {
+          "sha256": "5d6f09693490693d9af7e368e0593cfc310fe04ac172e5840c774ee03de4fd79",
+          "bytes": 9216088
+        },
+        "动作_v02/工作/newB.jpg": {
+          "sha256": "1694105083077862582262a07967af906f66586b07eaef751bc7632fd189354a",
+          "bytes": 198501
+        },
+        "动作_v02/工作/newRiver.jpg": {
+          "sha256": "b316438d81661d60c9441e8d8f2aecf27e05a94f12081c79cad128c458d9e88c",
+          "bytes": 550373
+        },
+        "动作_v02/工作/prevDeep.jpg": {
+          "sha256": "69a681861331d61ca209316f67c063db472bf37c2a1e09757b75555ba514104c",
+          "bytes": 170899
+        },
+        "动作_v02/工作/preview-old-dac62e2d5.mp4": {
+          "sha256": "dac62e2d5c5be079b0182270364293bf4251d1c2d49495a309a99fe226ddb3bd",
+          "bytes": 9065147
+        },
+        "动作_v02/工作/previewC.jpg": {
+          "sha256": "d13a8ee0a713f6388924d51b7ccb190528f7d5dbda85b981490b7abeb16edd19",
+          "bytes": 257416
+        },
+        "动作_v02/工作/prismHQ.jpg": {
+          "sha256": "9fb8fc61a12f7c8b515784344c8d64084ef5aa676c31e4e16c5781108ee3262c",
+          "bytes": 104181
+        },
+        "动作_v02/工作/rainB.jpg": {
+          "sha256": "1c121ed32af62693fc9a7b7b8dec1b7f769f11dc0d74ce5e25cedf8f664d0492",
+          "bytes": 245444
+        },
+        "动作_v02/工作/seat1a.jpg": {
+          "sha256": "8ff1182010b014e42ef37a3dbf638930906f7e48adfd0b627015a8eae257cc86",
+          "bytes": 180278
+        },
+        "动作_v02/工作/seat1b.jpg": {
+          "sha256": "14e1d0b6d46910b2bec0be3e87b6957f604be785759944e7f339dec8f58f716c",
+          "bytes": 189912
+        },
+        "动作_v02/工作/shiftA2.jpg": {
+          "sha256": "ae17a90f1467d5a683acf42442572ec0d2cb9709c8a43b0332a453f22bca3d2a",
+          "bytes": 225852
+        },
+        "动作_v02/工作/shinyB.jpg": {
+          "sha256": "f4a00f1cbb9eb17ccecae68e42696f1bb59d9c223f74e093f9aeddcc3aede518",
+          "bytes": 256033
+        },
+        "动作_v02/工作/silCheck.jpg": {
+          "sha256": "d58a9a2f4c5b5731b0b526acfc8cdc8162efd665b579a8ce420ceabde13a4b8f",
+          "bytes": 312128
+        },
+        "动作_v02/工作/snapEdge.jpg": {
+          "sha256": "3b3394a8260a25e6e04a9a805a31c599a6d2103273d7e8f120426e752baf2e81",
+          "bytes": 126990
+        },
+        "动作_v02/工作/snapNew.jpg": {
+          "sha256": "703c0a3eac9fb1eff4440a29268390068800f8245ae26815ccec7d3d9b5b4c26",
+          "bytes": 131371
+        },
+        "动作_v02/工作/snapOld.jpg": {
+          "sha256": "6a3fe9a3d5365245a050d16b97c525377b8fd40da0dc7c9e9ab28cc03dcadf88",
+          "bytes": 98296
+        },
+        "动作_v02/工作/spillA2.jpg": {
+          "sha256": "293c90b73c5e0c90f289b148630f4db5df99ffcc65b9b88c4f3578afe50e3a86",
+          "bytes": 284134
+        },
+        "动作_v02/工作/splash.jpg": {
+          "sha256": "6c00c73839288c7fb5c7a153857e9f3f6ce93dc598b54d1176c80b15bb5cb660",
+          "bytes": 136590
+        },
+        "动作_v02/工作/streetDusk.jpg": {
+          "sha256": "54bebeeba11c94bd9b18305548fdba786cfc59f30c7b1d5d61042faada26ecf6",
+          "bytes": 213204
+        },
+        "动作_v02/工作/surgeLook.jpg": {
+          "sha256": "d0d098d263cb087714a3ba5ec652b4b7501e5383444ce48974992dc604009e89",
+          "bytes": 769901
+        },
+        "动作_v02/工作/test-grip.mp4": {
+          "sha256": "08f0b707a374847112f1325c0caf39ba68264a6583d4ca104ae8ea637c3aa1f1",
+          "bytes": 4359781
+        },
+        "动作_v02/工作/test/Aproof.png": {
+          "sha256": "2f7324899833ac683cce581922f636369174a4b0cfc644596b13f5a04b66f0c9",
+          "bytes": 594041
+        },
+        "动作_v02/工作/test/Aproof2.png": {
+          "sha256": "f69ff1e02173ffaaa11dd847248e25c5853bdbe1be52da3ab512a920a7d9a964",
+          "bytes": 379911
+        },
+        "动作_v02/工作/test/across.jpg": {
+          "sha256": "d0a046573a71f39de924267ba7577c67bb5d11d68f2261e0e26d5bdcb748b6be",
+          "bytes": 402457
+        },
+        "动作_v02/工作/test/benchEnd.jpg": {
+          "sha256": "61add361a275a92043e1690d5c4aa02b791628eabba30572e7bbce3977b47a8a",
+          "bytes": 84576
+        },
+        "动作_v02/工作/test/boundaries.jpg": {
+          "sha256": "1d7fd5a1d406b9c44ce607d60f891e042615b8e10fb0d93f4a15a67f2176c492",
+          "bytes": 267978
+        },
+        "动作_v02/工作/test/checkbeam.jpg": {
+          "sha256": "8d7d16e1458fda78e96fc68d69d7af83544fbc0840a6dc5029e634607e9074bd",
+          "bytes": 180283
+        },
+        "动作_v02/工作/test/checkoffices.py": {
+          "sha256": "673571ff795dd5beff3a58f273c014efc079a559ad1405e48ce8b76507a5432b",
+          "bytes": 1852
+        },
+        "动作_v02/工作/test/claw_building.jpg": {
+          "sha256": "219ca4b21b41c8fc53605e80751cdac766941f06a9ac8020ccfd9aa21b0e15ad",
+          "bytes": 141761
+        },
+        "动作_v02/工作/test/clawspan.jpg": {
+          "sha256": "83298268c188073392cfd85147d6f9bb3b413599cd2797e0481b7f445c45fde2",
+          "bytes": 133413
+        },
+        "动作_v02/工作/test/continuity_B_print.jsonl": {
+          "sha256": "270d174fc51f5f27e4ad139b0b0a381b3de5f09e795afa14518b7dbbe0ecc6f3",
+          "bytes": 20829
+        },
+        "动作_v02/工作/test/continuity_C_print.jsonl": {
+          "sha256": "87eebb1932569dd9facba64eb4d98bf0427c68cf5b69c17e45e308ab35dbe90f",
+          "bytes": 26672
+        },
+        "动作_v02/工作/test/continuity_repairA_print.jsonl": {
+          "sha256": "211b0353ed82f6c330db2413c7f2c59c0c02c55f7ab8be77db7cda621c3294b6",
+          "bytes": 4513
+        },
+        "动作_v02/工作/test/cruiseC.jpg": {
+          "sha256": "2d53cff7d35b70ccf78ba9368323da9dd0148afdfb904a96745116b1621e4c62",
+          "bytes": 252497
+        },
+        "动作_v02/工作/test/currentOpen.jpg": {
+          "sha256": "203cfde7820dd045f595b95df9bb8d6ab82ec17ab46c701336e0552d82064d1d",
+          "bytes": 42415
+        },
+        "动作_v02/工作/test/delivery.jpg": {
+          "sha256": "7085ce81ee345dab18a47a165bacca973edb4f2f7490cc690ba475c2e87456fc",
+          "bytes": 110460
+        },
+        "动作_v02/工作/test/deltaCheck.py": {
+          "sha256": "38dc8feace2a0ffcb367a0f068e744236d073f767dd834efede86a1b255961c4",
+          "bytes": 1417
+        },
+        "动作_v02/工作/test/delta_print.json": {
+          "sha256": "2e8b2168846208f7425e8e87ec25ef7a5d5ea5939da89f241be664ba2287bf20",
+          "bytes": 23699
+        },
+        "动作_v02/工作/test/downlift.jpg": {
+          "sha256": "47ff4c7116072759ffc68bcb564e33239c1dc2cc31921c820436ac2083142e09",
+          "bytes": 736786
+        },
+        "动作_v02/工作/test/earlyproofEyes.jpg": {
+          "sha256": "241c93da6e4b799bf203ddf0973e551b651d2ffaf678f5d9e18895ae6d92e417",
+          "bytes": 138912
+        },
+        "动作_v02/工作/test/eastleg.jpg": {
+          "sha256": "0be13281d165bfd74bfd03654726f5a87718b24d6e2ea4918c942d7287623772",
+          "bytes": 151209
+        },
+        "动作_v02/工作/test/edges.jpg": {
+          "sha256": "f64611416ac1e374ca2261805ae61be766c2229bd035a73c1cfc2076e254233a",
+          "bytes": 181950
+        },
+        "动作_v02/工作/test/exactB233.jpg": {
+          "sha256": "402c93f405f69c623d62ca74a7199d906771d83ed98724eb239e7c46c9d5ab0d",
+          "bytes": 51726
+        },
+        "动作_v02/工作/test/exitsequence.jpg": {
+          "sha256": "7abd8fd5a3a9dcbf8dc6a82e484bff119a2483e32f35492c582f449af3c68287",
+          "bytes": 524982
+        },
+        "动作_v02/工作/test/eyeSwitch.jpg": {
+          "sha256": "43f68d5ce29dc0ee722cdd5b630fc53afcb0f56644d257e40b6e6aca32bf7e8e",
+          "bytes": 476708
+        },
+        "动作_v02/工作/test/f262.jpg": {
+          "sha256": "cdd8112965dca6d8e87a789f7ecfa93bb63263a1ebce4af144d1b79396f2c038",
+          "bytes": 23036
+        },
+        "动作_v02/工作/test/finaltwo.jpg": {
+          "sha256": "161fb865c6fc10d1d6fcb4371dcbc67b2730f9777f163322bcd6f4b1171d06ed",
+          "bytes": 374524
+        },
+        "动作_v02/工作/test/firstB.jpg": {
+          "sha256": "db3420443f5dd1241ad6f0823e004211eb70dec0c7557c9ba5801832ba4aa890",
+          "bytes": 258397
+        },
+        "动作_v02/工作/test/firstSource.jpg": {
+          "sha256": "247642dc1b7a9105b8f504e027ac25d3e7cb2db61d2a2e22eb92a73184eb731c",
+          "bytes": 194526
+        },
+        "动作_v02/工作/test/firstlift.jpg": {
+          "sha256": "fd7367274c70cd1ee7a7afdfa62acd40273387ebec74229904ed34172ea05a56",
+          "bytes": 248896
+        },
+        "动作_v02/工作/test/focus94.jpg": {
+          "sha256": "5cff07179972b4e94e50c1739c4188f622b2bc7518e219ad9c4f8e7d0a4a0597",
+          "bytes": 240057
+        },
+        "动作_v02/工作/test/instants.jpg": {
+          "sha256": "b7fb204962f1488a7d1f6605e6934b02d573f14a41c8d0f07c8210ebdc073492",
+          "bytes": 276731
+        },
+        "动作_v02/工作/test/launch.jpg": {
+          "sha256": "83a4528b13c7b30c796e8712a999dcfcca0cbe0539609224c34b6f35f6c02c1c",
+          "bytes": 242996
+        },
+        "动作_v02/工作/test/lookB.jpg": {
+          "sha256": "8a5cfcddcc3c8e26f3a8608489207d045756960c1f6ba42771c036eeee11f15a",
+          "bytes": 254765
+        },
+        "动作_v02/工作/test/newOffices.jpg": {
+          "sha256": "363162e649d65c44bf4f41fed28eb9f63b8d72f3a2932a4d76cdc6cf889db8db",
+          "bytes": 128781
+        },
+        "动作_v02/工作/test/officeSnapshot.py": {
+          "sha256": "d4fd3c3dd0d5700d971e4cce82f8f1e4d2300cb41dc2425e27c4d2123d2ef1b0",
+          "bytes": 1357
+        },
+        "动作_v02/工作/test/opening.jpg": {
+          "sha256": "b04eb9616676a2bc1cfbdf414ee722fcdf2d430e3e5bc765fe55fe634cba3fbe",
+          "bytes": 320187
+        },
+        "动作_v02/工作/test/opening2.jpg": {
+          "sha256": "4fcce191f08d26006d75e6a89423adab2ec2d7b5fbaee070a2d5f65afcae27dd",
+          "bytes": 352779
+        },
+        "动作_v02/工作/test/opening_a10.mp4": {
+          "sha256": "353c740e67fd629ed792319372bfb085461eb82255b4b01704cb2d27bb169e58",
+          "bytes": 27240382
+        },
+        "动作_v02/工作/test/opening_a10_v2.mp4": {
+          "sha256": "8003d83ffbf2e4cca4f116c467e74ca0f942679b3e72d41947fa5f7c78c61680",
+          "bytes": 27287198
+        },
+        "动作_v02/工作/test/opproof.jpg": {
+          "sha256": "579c584bc33557357fa82c4ba654aaadf21815041a3df5eb3cb6d39e17381819",
+          "bytes": 48524
+        },
+        "动作_v02/工作/test/pana.jpg": {
+          "sha256": "4f015a76b06b6d8f50800abd80ddb96f2d7faa05ec8f72b996bdd15780edf563",
+          "bytes": 87181
+        },
+        "动作_v02/工作/test/paws.jpg": {
+          "sha256": "3789a2729c3cb2eb54c17309aab817f91374caab601bd74d7612d5817d942d0e",
+          "bytes": 197369
+        },
+        "动作_v02/工作/test/play/holiday.jpg": {
+          "sha256": "e5f716b0f6ad3b037512582a785fc26234c59c3cb5a2d13c27e2553998a8f640",
+          "bytes": 61116
+        },
+        "动作_v02/工作/test/play/newA.jpg": {
+          "sha256": "917aeca85fe2ac7607148209623eea926e1c96dd3da222bb3484c27479e3e8e0",
+          "bytes": 157886
+        },
+        "动作_v02/工作/test/play/newB.jpg": {
+          "sha256": "748fc4f239aa51df3d6e88ba454b30652a9405f5cd5840adff7c953718553a53",
+          "bytes": 116946
+        },
+        "动作_v02/工作/test/play/newC.jpg": {
+          "sha256": "f203dc2347a76f41422e59206b0725d514f9555efe6a51a35e83510d39726fbf",
+          "bytes": 113977
+        },
+        "动作_v02/工作/test/play/new_only.jpg": {
+          "sha256": "6f6c3ff840c1bf611725ab00bc664d2f7a3976f02bc661d30ed23813b4ce50c5",
+          "bytes": 51207
+        },
+        "动作_v02/工作/test/play/new_side.jpg": {
+          "sha256": "285d0d9a6b999346d08227819dc336564a43c0f4a53040d69c92a0a8969119bd",
+          "bytes": 48226
+        },
+        "动作_v02/工作/test/play/new_wipe.jpg": {
+          "sha256": "ac4f3ab490394fa09baa440b82fc1299fca76eeaa6012d50ea13984d42253138",
+          "bytes": 53355
+        },
+        "动作_v02/工作/test/play/previewA.jpg": {
+          "sha256": "81f43df05ed311bf3343ce5da670b8a830d5b41963267d251682226d23e7688f",
+          "bytes": 141345
+        },
+        "动作_v02/工作/test/play/previewB.jpg": {
+          "sha256": "116cb260ea06be7577521704b142a5629275e4a5fa7042dfd9805308f48649d2",
+          "bytes": 111477
+        },
+        "动作_v02/工作/test/play/previewC.jpg": {
+          "sha256": "f82db74405515dd4774d3fe8c4b5e0ea6b4158ce635be699396608d135a3df7e",
+          "bytes": 104818
+        },
+        "动作_v02/工作/test/play/preview_only.jpg": {
+          "sha256": "36099c53850ddef335dd6615c37e253aa17e245f5bd305b742d8961b05320ad5",
+          "bytes": 43246
+        },
+        "动作_v02/工作/test/play/preview_side.jpg": {
+          "sha256": "2490df23646e6ccd969a340fa2aed61ceba0a88c39450a15f56afe9bb5c6096b",
+          "bytes": 45064
+        },
+        "动作_v02/工作/test/play/preview_wipe.jpg": {
+          "sha256": "9df2f5ee9a95084a9adfcf00df52404cbcbe504db388bf0303650edbc822acaa",
+          "bytes": 49336
+        },
+        "动作_v02/工作/test/previewQA.jpg": {
+          "sha256": "416338fb0729b44ad383e7f3cc93e46a1719964edaec96e9061c34b6b7e32ebe",
+          "bytes": 98675
+        },
+        "动作_v02/工作/test/railChecks.jpg": {
+          "sha256": "6dc47e5f97539f031cb632e7d2e3cb78831049f1ded32b306c1332ff8c639882",
+          "bytes": 489967
+        },
+        "动作_v02/工作/test/railFinal.jpg": {
+          "sha256": "1915cc496276a4a88f6d740ac8f4e16dd7dea689940a5b60a7b57cbc439b3c4b",
+          "bytes": 545885
+        },
+        "动作_v02/工作/test/railHead.jpg": {
+          "sha256": "302777ab55e2b72f4eaa162621a62a9b3ee773a6d22020b4646802116f456de8",
+          "bytes": 113008
+        },
+        "动作_v02/工作/test/referencesA.npy": {
+          "sha256": "fdedc021bd1262936802c94d63b91fb340453b91d9e1c3f9ba5af0a6f5761fda",
+          "bytes": 11944064
+        },
+        "动作_v02/工作/test/referencesB.npy": {
+          "sha256": "a5c8bbdfe0a8cfa2208ebd6f04bff1cad2f5955b2a4a63425d1cfd50429248f9",
+          "bytes": 8958080
+        },
+        "动作_v02/工作/test/referencesC.npy": {
+          "sha256": "90c30d1119841a0fb1d0258bd3c76b6f138220ef58629731d7ee053acc559852",
+          "bytes": 11944064
+        },
+        "动作_v02/工作/test/relit.jpg": {
+          "sha256": "42735f4d014b59b9bc96bb3aeffaf4f9ad2a7bc0b9446fcc198b864223e57ac7",
+          "bytes": 397095
+        },
+        "动作_v02/工作/test/replayB.jpg": {
+          "sha256": "cdc30b765fd498e170ab22ccf4eee4cf11691a5ab820a5055a4c7c80dda43e42",
+          "bytes": 146540
+        },
+        "动作_v02/工作/test/replayC.jpg": {
+          "sha256": "6c107c87e8308a246b309f0295b77426884369665ee6de1bf2581b06cda0af0a",
+          "bytes": 158971
+        },
+        "动作_v02/工作/test/settling.jpg": {
+          "sha256": "a96bdad3f0c090032e21e2d571ffa6911aaa66a476174ec797e1af3c545d5cb3",
+          "bytes": 233590
+        },
+        "动作_v02/工作/test/shiphold.jpg": {
+          "sha256": "efcada78c77d8bc683259a51055ecd8eae378897a1ffb0473392f9f14a3eae4e",
+          "bytes": 181241
+        },
+        "动作_v02/工作/test/skeletonA.npz": {
+          "sha256": "50d813be7790c4de9d096eb0d66c345f7cf09897d21a14fb52bd878eb7f7435c",
+          "bytes": 1024204
+        },
+        "动作_v02/工作/test/skeletonB.npz": {
+          "sha256": "3dba5547dda17087acafd685263a0d02b275b784d38542246100a6b7e66eada5",
+          "bytes": 768460
+        },
+        "动作_v02/工作/test/skeletonC.npz": {
+          "sha256": "c896ebcf4b569edba0bac0fb612767cca6afb2d7d529b36a33ed83a7bf3cea17",
+          "bytes": 1024204
+        },
+        "动作_v02/工作/test/spotA1.jpg": {
+          "sha256": "d6cabe5d4208f6b08f7e007e8b82533176e3ecc6b571205c5ae36b7db1315e2e",
+          "bytes": 7562
+        },
+        "动作_v02/工作/test/spotA2.jpg": {
+          "sha256": "250412cf852e8fc5697c6c837ca6325bceb095e712640889df9c458b264ffc88",
+          "bytes": 7629
+        },
+        "动作_v02/工作/test/spotA3.jpg": {
+          "sha256": "ad166635630aa368c9d427482b305b0b6029a17f3872be2268babb56d9cd796f",
+          "bytes": 10620
+        },
+        "动作_v02/工作/test/spotA4.jpg": {
+          "sha256": "9ea422e94efe1404d6605b8e266c59c14a3abec774efc5fd89b5200abeb9b86f",
+          "bytes": 3782
+        },
+        "动作_v02/工作/test/spotB1.jpg": {
+          "sha256": "1f22b3d7ad47df860597ee506e90d14a32e7fe14d52000e574849a86893f02ee",
+          "bytes": 12856
+        },
+        "动作_v02/工作/test/spotB2.jpg": {
+          "sha256": "2715ca75857fc571ddb318164c8db37f671cfa7d9988503b8f9ae2b38fa03f51",
+          "bytes": 9450
+        },
+        "动作_v02/工作/test/spotB3.jpg": {
+          "sha256": "23e271fee3fd641d2c83889caed6c958c2cbc088868531bdab97c2102957a2af",
+          "bytes": 10828
+        },
+        "动作_v02/工作/test/spotB4.jpg": {
+          "sha256": "83f0c842484c3fafc1280205de3896ff4d996c1cab7c96e80c1b9874c2800ca3",
+          "bytes": 4784
+        },
+        "动作_v02/工作/test/spotC1.jpg": {
+          "sha256": "189da52aa51fd15eacc18a2d29d662022c06ada130b883e49aac7692e21ff216",
+          "bytes": 11299
+        },
+        "动作_v02/工作/test/spotC2.jpg": {
+          "sha256": "599df40783af6ee1599cd620a517516b95f681025f3b45a7ae5d5db3ee438c6e",
+          "bytes": 11537
+        },
+        "动作_v02/工作/test/spotC3.jpg": {
+          "sha256": "25e72b11291da73d864d712dc12a99b1d6afe670c2136a34510d2b2e0851c871",
+          "bytes": 9705
+        },
+        "动作_v02/工作/test/spotC4.jpg": {
+          "sha256": "df92776b4caec7ff52bee5da05539674abbe095602b39f1977a409abe6b4febb",
+          "bytes": 12780
+        },
+        "动作_v02/工作/test/spotC5.jpg": {
+          "sha256": "a94e256d37ff26886da6af6840280769d9b858adcfd7a0c968a9eef58a1cc8a5",
+          "bytes": 25872
+        },
+        "动作_v02/工作/test/spotC6.jpg": {
+          "sha256": "f4f8810175ba78e3bf3e45e7eb09b05ef8e880c11f32d6e9509700c4da95ff75",
+          "bytes": 26646
+        },
+        "动作_v02/工作/test/validate_ending.json": {
+          "sha256": "e54bdfa2d1b911a6d329fca0330bd5e374d675eeb02ecd04d08b1096a83d9d0e",
+          "bytes": 3985
+        },
+        "动作_v02/工作/test/validate_known_blacks.json": {
+          "sha256": "73bad55fae37274ababff040e4a52603b76a85ef6487f4723ec2f5723030bec1",
+          "bytes": 248
+        },
+        "动作_v02/工作/test/validate_out.json": {
+          "sha256": "c76ab1596f934250902694f26f9e955f39eb261bb801fb242d2e3f017783cd4f",
+          "bytes": 237
+        },
+        "动作_v02/工作/test/waveC.jpg": {
+          "sha256": "a0de6626b861f8928e7c96c4433a162a780388d8da26adf6f809fda20ef2083f",
+          "bytes": 173707
+        },
+        "动作_v02/工作/test/waveStart.jpg": {
+          "sha256": "7426f3a0915c14d059a5482862615a95488f00c0b2dc4182792b39056e748019",
+          "bytes": 195303
+        },
+        "动作_v02/工作/test/westwide.jpg": {
+          "sha256": "330646c54c9a7a6c1cf80a84a19efef722f3e984b03e25248b66b72edddc43af",
+          "bytes": 320072
+        },
+        "动作_v02/工作/test/window_grade.jpg": {
+          "sha256": "15c0fb4b76c523464403aab7102af6416ad75997c8e56eea63bacd6bd17d6277",
+          "bytes": 226653
+        },
+        "动作_v02/工作/test/wingfall.jpg": {
+          "sha256": "5db3550b390f38dfd9f1d7b5300f092782a662e529ae60b0a4ae4b2d7c83fa10",
+          "bytes": 292693
+        },
+        "动作_v02/工作/test/wingmiss.jpg": {
+          "sha256": "456881f20a7920d30ac379c6c7a1bed80c6fc3491043ba126329f155c0b4780e",
+          "bytes": 383813
+        },
+        "动作_v02/工作/tilt.jpg": {
+          "sha256": "6db30a26abd0ff9232a7483966ded9593a27061672f6b0fd094799b5ef4eed26",
+          "bytes": 240430
+        },
+        "动作_v02/工作/trainProof.jpg": {
+          "sha256": "085a86673a79c07958dcc464aee83a62d9c3e41a935b9be3b140ae0cbeaf3e41",
+          "bytes": 252133
+        },
+        "动作_v02/工作/unpack.jpg": {
+          "sha256": "90c6177009df8ab1cdfc1639d65cd323e8efd1e72bfafc2f1fd74065696a6398",
+          "bytes": 259014
+        },
+        "动作_v02/工作/upwardA2.jpg": {
+          "sha256": "9d22d6ba3ca9aa50a4bdf9113e6d4f61da21e679bd2762137da593180d16cbe5",
+          "bytes": 188776
+        },
+        "动作_v02/工作/vaultCheck.jpg": {
+          "sha256": "74fb0b9af6b34600fc36065c1bd68b383f69e66e4d0a5dbbbf69ebdd137c4db6",
+          "bytes": 397733
+        },
+        "动作_v02/工作/water1.jpg": {
+          "sha256": "cd1ee16a03b351f98aacd4a373b13a9dd869e41384364fcfc95f739310be7088",
+          "bytes": 141797
+        },
+        "动作_v02/工作/wetComp.jpg": {
+          "sha256": "0826e54fef7b3d97756e74ddc9b2bcd5ac7cae47e1c61ae05d2a981c984724de",
+          "bytes": 139857
+        },
+        "动作_v02/工作/六月雪_预演_同机位对照.mp4": {
+          "sha256": "7a91d89a326418ee84d08eb8f7937350c9fd029116d3d04286a14f87b0bc0ee9",
+          "bytes": 17561805
+        },
+        "动作_v02/工作/预演.mp4": {
+          "sha256": "7cf27a094c08d8c905a82084b107c842987aec33370c899cc4c461df32b64cfe",
+          "bytes": 9666053
+        }
+      }
+    },
+    {
+      "asset": "Production-Records-v01.zip",
+      "sha256": "f53b747f4f0c69677618615aadfe73f80752905edc5a440821d5bdb1e5bb4798",
+      "bytes": 99831330,
+      "members": {
+        "六月雪_v01/制作记录/三条镜头表.md": {
+          "sha256": "3597a526940ebe078bf78c6b8b2a22210a0a734df39be82c6ba49360dbdf0926",
+          "bytes": 4828
+        },
+        "六月雪_v01/制作记录/六月雪_0001.png": {
+          "sha256": "1302b80a8d48e2dd2111b0b99566cb709aebea145c66a8cc261cafd10cf68b39",
+          "bytes": 3705965
+        },
+        "六月雪_v01/制作记录/六月雪_0403.png": {
+          "sha256": "ede2d1cf717af43c0c153b167e616828ee4c60c7283ab29104ab79069da6a3fa",
+          "bytes": 3703741
+        },
+        "六月雪_v01/制作记录/六月雪_0403_侧逆光试帧.png": {
+          "sha256": "cea8d6924e280e395d1d315b2096c483ea7644e3818d6c586737c3a3f8afe8fb",
+          "bytes": 2996175
+        },
+        "六月雪_v01/制作记录/六月雪_0560.png": {
+          "sha256": "332c935203615863518276887c67e838eafc484ed2db1dd59cdab26f9cfaf1d7",
+          "bytes": 3755771
+        },
+        "六月雪_v01/制作记录/六月雪_同机位对照.png": {
+          "sha256": "b11bcd57078053652c2ab79ddf6cf078150ee5e5023ecd7abbd155bb888437f3",
+          "bytes": 2183056
+        },
+        "六月雪_v01/制作记录/六月雪_镜头复盘.html": {
+          "sha256": "924d1523c135a6194cae01d92bc55df1b320782b8be9db225cff9aab086f124b",
+          "bytes": 26401
+        },
+        "六月雪_v01/制作记录/原声/source-report.json": {
+          "sha256": "50912f97d83833c1f68bbaeee8e24b32e222fa4489ad2a0e06682b1b6b204a45",
+          "bytes": 32250
+        },
+        "六月雪_v01/制作记录/原始概念图.png": {
+          "sha256": "0b0df07fe99db7ea21f38ac9250f01dd2e55467a0d101524bdf355b51f7397a2",
+          "bytes": 2388337
+        },
+        "六月雪_v01/制作记录/双塔试光_第403帧.png": {
+          "sha256": "d0b9bef59724ef6141515314aceafab6c4d20c3100e8e306e33815c93205becc",
+          "bytes": 3058550
+        },
+        "六月雪_v01/制作记录/合成复现检查.json": {
+          "sha256": "744287a653cd2f75d2f4ab904679393ff6a5f1852138d3875b8b5c858a73a221",
+          "bytes": 713
+        },
+        "六月雪_v01/制作记录/响度处理.json": {
+          "sha256": "4ed3d7bd76ca9b44970ddbbfb638ccd6dfc1030ec70c381460e2a1aed7392585",
+          "bytes": 620
+        },
+        "六月雪_v01/制作记录/对视/原声/source-report.json": {
+          "sha256": "0bff2cf12bf6f4fb7c0294a8fcdb4cb6a377a378e714fc759271b4c911038f69",
+          "bytes": 17413
+        },
+        "六月雪_v01/制作记录/对视/响度处理.json": {
+          "sha256": "38749b316da4b6036cc923ccffd03cf4fb54cae85574be40952822ba4d98a2ff",
+          "bytes": 620
+        },
+        "六月雪_v01/制作记录/对视/对视_0349.png": {
+          "sha256": "53667e1a6d47087104169fa28500edf9ab35e47b7cc7a440e5adb0c1426ed995",
+          "bytes": 3505960
+        },
+        "六月雪_v01/制作记录/对视/成片/01-exit.jpg": {
+          "sha256": "9bfa68dd563d04141fd1f681e19320f4e46d7cd2a74dbdc348ccd6d27c3ea566",
+          "bytes": 119609
+        },
+        "六月雪_v01/制作记录/对视/成片/02-pass1.jpg": {
+          "sha256": "6fec9ee13ff6ab7b912e28cef217f27c08e32e0ac6f2f16b49cd8d7eb367e239",
+          "bytes": 90596
+        },
+        "六月雪_v01/制作记录/对视/成片/03-pass2.jpg": {
+          "sha256": "3654a39b33fe36b1692a5cc5b27b70629bc72587bf4bb676adcfc48c645703fd",
+          "bytes": 110625
+        },
+        "六月雪_v01/制作记录/对视/成片/04-vein.jpg": {
+          "sha256": "95485e5b61ff604f9b2e30dba861627385a6b6977d920b4dbe9ff24438008273",
+          "bytes": 136904
+        },
+        "六月雪_v01/制作记录/对视/成片/05-pan.jpg": {
+          "sha256": "90ed47cd4f29572d6b9295eeea4ebcb764af32bdf34df66c846a34683795bd50",
+          "bytes": 134747
+        },
+        "六月雪_v01/制作记录/对视/成片/06-turn.jpg": {
+          "sha256": "ffa62a61a4eb2ad6dcf3c1a8e970f1ad6969aa4ea107d7c7ef2a0569353988cd",
+          "bytes": 159199
+        },
+        "六月雪_v01/制作记录/对视/成片/07-girder.jpg": {
+          "sha256": "da3f3c55b1e85624a34a821c74dc16391d63f8d3e014b9047b7c29ea15e94814",
+          "bytes": 148514
+        },
+        "六月雪_v01/制作记录/对视/成片/08-final.jpg": {
+          "sha256": "23ad423756e9eb4898550e11a04567ccd8f2a21e51e5cef40966b21104ba3ac6",
+          "bytes": 90927
+        },
+        "六月雪_v01/制作记录/对视/成片/contact.jpg": {
+          "sha256": "729e59bef1b136023533dde241c686b4e2f35753803fad8adf593d42774e60b4",
+          "bytes": 410144
+        },
+        "六月雪_v01/制作记录/对视/成片/encode.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "六月雪_v01/制作记录/对视/成片/ffmpeg-command.json": {
+          "sha256": "e196f133d5d6f77d2a4d5657672a542cdc678d7b256421c1f14fa56580262610",
+          "bytes": 1215
+        },
+        "六月雪_v01/制作记录/对视/成片/ffprobe.json": {
+          "sha256": "27d5e0e7d2558fc17ff6f6b2e8b0c4141f393949b6272175c5d0ce7ebe79e944",
+          "bytes": 3657
+        },
+        "六月雪_v01/制作记录/对视/成片/sha256.txt": {
+          "sha256": "ed163e2019ede50d489f0a4230cf1755792a044e4eb7d4f076c66f606f1df297",
+          "bytes": 84
+        },
+        "六月雪_v01/制作记录/对视/成片/stills/01-0.830.png": {
+          "sha256": "a816dfc38be26cbb6ba67aaa480b82b863dffe1b30a0c565001aecb928472da9",
+          "bytes": 2381219
+        },
+        "六月雪_v01/制作记录/对视/成片/stills/02-2.930.png": {
+          "sha256": "b9a0e8e14b91e10166acdfa8a082bae7ead9d9989a3b84b580f3a53761a3c8fe",
+          "bytes": 1459887
+        },
+        "六月雪_v01/制作记录/对视/成片/stills/03-5.340.png": {
+          "sha256": "f0c56f0d7e374e31b98cfe487cfbcb7396f5065b909d2afc1bb26ebac207aade",
+          "bytes": 2301518
+        },
+        "六月雪_v01/制作记录/对视/成片/stills/04-9.580.png": {
+          "sha256": "a6d73ac63052ca4ffc4b6059b52a3c6d107fd2b94e6e79149cf457329cc76022",
+          "bytes": 2386735
+        },
+        "六月雪_v01/制作记录/对视/成片/stills/05-11.710.png": {
+          "sha256": "cbce5d61b3151dfe006b07df72f1f10ae02bbbaa1eab08657015236dd5efb755",
+          "bytes": 2208066
+        },
+        "六月雪_v01/制作记录/对视/成片/stills/06-14.790.png": {
+          "sha256": "68f83b534c44560b34bc9a11a89b2f1d3d57b2d3b69b28159affa085d68a78e6",
+          "bytes": 2690355
+        },
+        "六月雪_v01/制作记录/对视/成片/stills/07-16.670.png": {
+          "sha256": "0d8d5f8473df966c1aa796099cde6ddc56149cc8612a7a9c831ef5e3ee7c3abf",
+          "bytes": 1934577
+        },
+        "六月雪_v01/制作记录/对视/成片/stills/08-17.690.png": {
+          "sha256": "2f01179aa26d67a9adb079c67e06fa1820e8c63ccc14585c913f5708faa75e36",
+          "bytes": 1862279
+        },
+        "六月雪_v01/制作记录/对视/成片/validation.json": {
+          "sha256": "b9007df925b7d0050bc643dc3b8d38aeb8bfb22d63d2f72a63581b681e90b6b6",
+          "bytes": 4758
+        },
+        "六月雪_v01/制作记录/对视/成片/validation.log": {
+          "sha256": "d95f9b7025e76fb42dfe7123f5da22c4a75b8c3d63730b5816eb72edb756a4f9",
+          "bytes": 710
+        },
+        "六月雪_v01/制作记录/对视/成片/逐帧检查.json": {
+          "sha256": "fc2ff162981e8437944ec3ca79a0e047ab43642316f93e60fa45554e536cf087",
+          "bytes": 3482
+        },
+        "六月雪_v01/制作记录/对视/试镜_转头.png": {
+          "sha256": "a379b0a35122d72d1d863fd2d1de8b65c9e6441efd5bf70953fc3cb490cdb0d2",
+          "bytes": 283181
+        },
+        "六月雪_v01/制作记录/对视/音效时间表.json": {
+          "sha256": "3e7bb6cda6a384502fe9999c2513344270d1e0c4137ddcf65dd397b9e327899b",
+          "bytes": 10641
+        },
+        "六月雪_v01/制作记录/对视/预览/01-exit.jpg": {
+          "sha256": "ffeca55f116d4cc6f08ada0c287559e9c3851b0a72b7986ddd45c3c6128bfe38",
+          "bytes": 85309
+        },
+        "六月雪_v01/制作记录/对视/预览/02-pass1.jpg": {
+          "sha256": "397334a3795982646c65832b774d47322ab5b86893d3976ee7ac59b51a650550",
+          "bytes": 54130
+        },
+        "六月雪_v01/制作记录/对视/预览/03-pass2.jpg": {
+          "sha256": "1fd3939932649ccced7232a3d2bcb0c7c122335681b696854103d63623907711",
+          "bytes": 64271
+        },
+        "六月雪_v01/制作记录/对视/预览/04-vein.jpg": {
+          "sha256": "a62500b0f4dbe50d5144cbb8805825bf71c8762fb11347218def952c6bd7949d",
+          "bytes": 87200
+        },
+        "六月雪_v01/制作记录/对视/预览/05-pan.jpg": {
+          "sha256": "d082eba69cf17c6d8da11120757544960cc0e3cb595280da784db587c0d75849",
+          "bytes": 77534
+        },
+        "六月雪_v01/制作记录/对视/预览/06-turn.jpg": {
+          "sha256": "bdecc206a62aad21c6b2f5304b5db01381e069a207caf250b7ff668fd7049cef",
+          "bytes": 92898
+        },
+        "六月雪_v01/制作记录/对视/预览/07-girder.jpg": {
+          "sha256": "a92d1704c3a75f9191c9a3bd612502255400bb32cdc2b6ab8eeb748576d8818e",
+          "bytes": 74148
+        },
+        "六月雪_v01/制作记录/对视/预览/08-final.jpg": {
+          "sha256": "a752f713e86e497d04e5f209a1917b154482d14a71dddc560e238de26c243c9a",
+          "bytes": 55368
+        },
+        "六月雪_v01/制作记录/对视/预览/contact.jpg": {
+          "sha256": "58def2f3b3fedb8ef4006374a6fe58e91636e55d204fecbcc2880206546ad284",
+          "bytes": 230192
+        },
+        "六月雪_v01/制作记录/对视/预览/encode.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "六月雪_v01/制作记录/对视/预览/ffmpeg-command.json": {
+          "sha256": "ce0fba4c4b6ba03b8a4758441666c5046d48f72f889f0e008d1bf3a24149186e",
+          "bytes": 1219
+        },
+        "六月雪_v01/制作记录/对视/预览/ffprobe.json": {
+          "sha256": "c2608d2c1bdcd3dd30f4280043a24e06218c185ce623594e9176e40252cc515f",
+          "bytes": 3652
+        },
+        "六月雪_v01/制作记录/对视/预览/sha256.txt": {
+          "sha256": "0e787550bed2639aad8ec7f9ba3f229a2872aeb06ce88e3d49a2ce2ca9489940",
+          "bytes": 80
+        },
+        "六月雪_v01/制作记录/对视/预览/source/01-B_-contact.jpg": {
+          "sha256": "9334e7c47305b27c9d3e8c341776ab6ff3cacd5427157d54481f9b084b7fb232",
+          "bytes": 138730
+        },
+        "六月雪_v01/制作记录/对视/预览/source/source-report.json": {
+          "sha256": "1a42d931a753dde20654819cd6f726f6ff4218ed2063a482650f75564506cb26",
+          "bytes": 6002
+        },
+        "六月雪_v01/制作记录/对视/预览/validation.json": {
+          "sha256": "16b7a8a3636b3f0bcec7090efc0a15b62be849ffe90b81497457f876ca0f1643",
+          "bytes": 4755
+        },
+        "六月雪_v01/制作记录/对视/预览/validation.log": {
+          "sha256": "2272377439bb969354bb13d0e07e13bbd70add4f89419b733402ac899634bffa",
+          "bytes": 716
+        },
+        "六月雪_v01/制作记录/对视/预览/逐帧检查.json": {
+          "sha256": "c1d8f1b32fbb27210e933765aa0363ebfaa77aaf8802b4caa45ea9f704780a11",
+          "bytes": 3485
+        },
+        "六月雪_v01/制作记录/工程检查.json": {
+          "sha256": "0ac020131bdbac91782de39a15e6376eb1dff7788c3e4b4fda9596793416ce17",
+          "bytes": 3461
+        },
+        "六月雪_v01/制作记录/成片/01-drop.jpg": {
+          "sha256": "02c0c0ae18dcd6e029cda195a38b38a5b0c899b90fbbe33a7e9afea9ff219871",
+          "bytes": 151325
+        },
+        "六月雪_v01/制作记录/成片/02-sill.jpg": {
+          "sha256": "070ef85fae4378bfc5c715fa15b5ec3399c5e25acab7592071bca1f2ff45154c",
+          "bytes": 67327
+        },
+        "六月雪_v01/制作记录/成片/03-rack.jpg": {
+          "sha256": "5d8ae1a7eb0310e7aeaa2f1f4c37917eb0c7107dd32d0264afdcd7fd60cb9fa7",
+          "bytes": 143119
+        },
+        "六月雪_v01/制作记录/成片/04-touch.jpg": {
+          "sha256": "19dc8b2985e07e61805e4a07476f12d945abfb83c550f5c9115295eb0d5d105a",
+          "bytes": 120227
+        },
+        "六月雪_v01/制作记录/成片/05-clasp.jpg": {
+          "sha256": "653493114a2cdd4202a8650c0a187a689c3a2d43a7e0898f1b7ed26a4bb95362",
+          "bytes": 131307
+        },
+        "六月雪_v01/制作记录/成片/06-step.jpg": {
+          "sha256": "52d0e219c9839ab54fa0b905547e6341cfb36ee08a03431cf907cc23f4b6f264",
+          "bytes": 153365
+        },
+        "六月雪_v01/制作记录/成片/07-wide.jpg": {
+          "sha256": "3ea96434cd0fc49462b5ca6a952024079daeb26c7bc0fe546810b28a99bf3c5c",
+          "bytes": 190092
+        },
+        "六月雪_v01/制作记录/成片/08-release.jpg": {
+          "sha256": "beb17504ec5cf250ea4af2d76d7c0ad953560c27b81e220499b804b210a935be",
+          "bytes": 194584
+        },
+        "六月雪_v01/制作记录/成片/contact.jpg": {
+          "sha256": "b7504cbd6aa28b17fafdeb2465702a7deffb4a289ef0614864589999e12e5390",
+          "bytes": 496907
+        },
+        "六月雪_v01/制作记录/成片/encode.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "六月雪_v01/制作记录/成片/ffmpeg-command.json": {
+          "sha256": "5a94bd7519e2c7f1d515f9737850a2b1e16b252170c09e056cfcd8a9b64f8732",
+          "bytes": 1212
+        },
+        "六月雪_v01/制作记录/成片/ffprobe.json": {
+          "sha256": "5a1a02d99382a8e7e10240df8fbaeb67d0405b0ecc1e35cc74104ced4e1b1074",
+          "bytes": 3659
+        },
+        "六月雪_v01/制作记录/成片/sha256.txt": {
+          "sha256": "cbb038c49b9753c8810817632f0e9c0fa743eb593f197f067ac951ab84df2474",
+          "bytes": 87
+        },
+        "六月雪_v01/制作记录/成片/stills/01-0.190.png": {
+          "sha256": "f3e82feb7e3e7318b9583420b32cffe55f4a53c3eaae889c0a6c721d9c7bf0b9",
+          "bytes": 2453113
+        },
+        "六月雪_v01/制作记录/成片/stills/02-0.900.png": {
+          "sha256": "490e40c6ab0bca95a227e8fb29acfe217783459ae273854c29692b8136319abc",
+          "bytes": 1637479
+        },
+        "六月雪_v01/制作记录/成片/stills/03-4.880.png": {
+          "sha256": "587d53248908c55fa9c40e076f18dc403243e9718dcc5590b88cf1e0d4821bf2",
+          "bytes": 2131350
+        },
+        "六月雪_v01/制作记录/成片/stills/04-8.930.png": {
+          "sha256": "7dcf05c0903f7837290914534211d230d0924a7eabe35cfe2a6ac4a132fc476d",
+          "bytes": 1982316
+        },
+        "六月雪_v01/制作记录/成片/stills/05-12.760.png": {
+          "sha256": "8cf01c4924af7d4d4d8b897a8a51fcbd7f001e6dcd91368fc6d1caf6b7c0e555",
+          "bytes": 2788962
+        },
+        "六月雪_v01/制作记录/成片/stills/06-16.930.png": {
+          "sha256": "fcaff2d4742c706c36f3dc743066bc3d649ed23ca4e2baf99bd2ccad5876ea5d",
+          "bytes": 2959977
+        },
+        "六月雪_v01/制作记录/成片/stills/07-22.980.png": {
+          "sha256": "7c15f2c869f156da90e3470d0d7627385aa7c5b86a4031d7f705b54aec25a9d4",
+          "bytes": 2965725
+        },
+        "六月雪_v01/制作记录/成片/validation.json": {
+          "sha256": "dc854e0bf9624737af251bd6b76c2a7e5dcd3a1c81ddc7253957bc72b5d6f0c8",
+          "bytes": 4757
+        },
+        "六月雪_v01/制作记录/成片/validation.log": {
+          "sha256": "ddfb5feb640871edc83a9c16c23a19370dadc85c3fa2bfff534188d6d7e22f80",
+          "bytes": 697
+        },
+        "六月雪_v01/制作记录/成片/逐帧检查.json": {
+          "sha256": "6203165e692c67eb01cf7c51f366e057737b49ddf0cb09866401ffbd70729957",
+          "bytes": 4044
+        },
+        "六月雪_v01/制作记录/放映页检查.json": {
+          "sha256": "de339faa6a53102f53a2528fe299536a5026ce521345ea6477f965db8cfac82d",
+          "bytes": 2195
+        },
+        "六月雪_v01/制作记录/白蛾_模型展示.png": {
+          "sha256": "eb889e564793f9cc6f0d5892c2073b16a2b4ceaaa20a2786a4f91b20e9732e45",
+          "bytes": 2811778
+        },
+        "六月雪_v01/制作记录/离塔/原声/source-report.json": {
+          "sha256": "2ea29a46b76fefcafd4f2c2f0b9ff2fcf751c776e40309e168362eec20922836",
+          "bytes": 26666
+        },
+        "六月雪_v01/制作记录/离塔/响度处理.json": {
+          "sha256": "88183d8edb80c3b7b5d502113139f9d2bbd8066695d09f60cfc008d904ec28b2",
+          "bytes": 618
+        },
+        "六月雪_v01/制作记录/离塔/成片/01-boat.jpg": {
+          "sha256": "ff50a1a9d0c9dd78fabbcdfbaae3dbf0858dafb1c3dfc280b168c6071ff4a0d7",
+          "bytes": 124458
+        },
+        "六月雪_v01/制作记录/离塔/成片/02-unclasp.jpg": {
+          "sha256": "b832244013a33d7b3a80d1b011a5c363877a4d238a3cba0a543c99084ff6af8e",
+          "bytes": 125952
+        },
+        "六月雪_v01/制作记录/离塔/成片/03-open.jpg": {
+          "sha256": "bdd0185a218a8ae31043511f93b7470b41e69ef7244e12f04c1c6caaee2adc79",
+          "bytes": 127170
+        },
+        "六月雪_v01/制作记录/离塔/成片/04-moment.jpg": {
+          "sha256": "1a28fd8351a644174a9b114dc229ed9cb0e63c1a7c9e2cb459d22ca945fd0eff",
+          "bytes": 126831
+        },
+        "六月雪_v01/制作记录/离塔/成片/05-thrust.jpg": {
+          "sha256": "552f0d6cce44739f9248c402b9f53cd7c9b4b1a13203529cd190ab8c5c473662",
+          "bytes": 122799
+        },
+        "六月雪_v01/制作记录/离塔/成片/06-clear.jpg": {
+          "sha256": "b95fa3894b49966b6fbc22a4a51271a8926ca68733c0a687301a6a9b590f6b88",
+          "bytes": 125739
+        },
+        "六月雪_v01/制作记录/离塔/成片/07-exit.jpg": {
+          "sha256": "58438885ca33f1dcfa3d5d064cd68194b85eaa7d91eca86ac4bdb3d0464e9f2f",
+          "bytes": 116323
+        },
+        "六月雪_v01/制作记录/离塔/成片/08-wake.jpg": {
+          "sha256": "50038ec9e5491be4677f0f3a3105a6decf709160e3b66738ae28f2bc0cf04471",
+          "bytes": 85001
+        },
+        "六月雪_v01/制作记录/离塔/成片/contact.jpg": {
+          "sha256": "65f27b8c35e81c077a1adfa4d1b0fb9f13d2c310f1d1d7846108f055ff52b165",
+          "bytes": 360166
+        },
+        "六月雪_v01/制作记录/离塔/成片/encode.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "六月雪_v01/制作记录/离塔/成片/ffmpeg-command.json": {
+          "sha256": "18a1d4e35a89cb7cc0cf9bb88d0528cb1f55be2ef78b935e6e7e4fe57cc6cb69",
+          "bytes": 1207
+        },
+        "六月雪_v01/制作记录/离塔/成片/ffprobe.json": {
+          "sha256": "d9c4870b484f7520849b62d9564b4ce958bf0382e40f7e4242ac7d49872e689a",
+          "bytes": 3654
+        },
+        "六月雪_v01/制作记录/离塔/成片/sha256.txt": {
+          "sha256": "d5cdaa5d2e60a2cf9d56c79dddd62884792d9f19be156802dd1e3a5cee63b7f7",
+          "bytes": 84
+        },
+        "六月雪_v01/制作记录/离塔/成片/stills/01-0.660.png": {
+          "sha256": "dcfc6731c479331d0a8d1b7eddde91a41713771875928377d8d418263bf8f1fe",
+          "bytes": 1993365
+        },
+        "六月雪_v01/制作记录/离塔/成片/stills/02-4.450.png": {
+          "sha256": "4c5a7cd59703e22f24a5245072f80224adb1f8afc11ab7a06d877e3c6757a57a",
+          "bytes": 2069640
+        },
+        "六月雪_v01/制作记录/离塔/成片/stills/03-6.920.png": {
+          "sha256": "9d1674e40f62ef897a4a6dae2485a4db5c57b13af8700ca2d77e168544e49f86",
+          "bytes": 2027042
+        },
+        "六月雪_v01/制作记录/离塔/成片/stills/04-10.500.png": {
+          "sha256": "5a17913cddb29edf7c5b440a2c426a56845ac4e3f41aa47143b6de4936d23fbc",
+          "bytes": 2150041
+        },
+        "六月雪_v01/制作记录/离塔/成片/stills/05-12.480.png": {
+          "sha256": "c924d957a4ac535b09ceed27d87046d83c6afb2dec7175eb813e709a4a762de0",
+          "bytes": 2153004
+        },
+        "六月雪_v01/制作记录/离塔/成片/stills/06-13.710.png": {
+          "sha256": "bd670ac403d86c0010a90a7cf3c87eb1beb96104459b6db8b517242ea26c90e2",
+          "bytes": 2045986
+        },
+        "六月雪_v01/制作记录/离塔/成片/stills/07-15.920.png": {
+          "sha256": "8bbf5ca9c0eba37d383c0baa27df5ca314d52460d1cca9cccb798ec2057175a9",
+          "bytes": 2018010
+        },
+        "六月雪_v01/制作记录/离塔/成片/stills/08-18.330.png": {
+          "sha256": "e1d46cdb32ba3f0b999cfef3815213d2b0d764faf12ad03a7a5905153931556c",
+          "bytes": 1811407
+        },
+        "六月雪_v01/制作记录/离塔/成片/stills/09-23.220.png": {
+          "sha256": "5accadc0f213a58ce78327a3979b9a40d0ae170c5b5f52c03ae6d4dddd325155",
+          "bytes": 1639934
+        },
+        "六月雪_v01/制作记录/离塔/成片/validation.json": {
+          "sha256": "ee99361df4a92210beebc9bcd5b99e9f0f7b2c00b0628f6c0b0627f4e5bfca52",
+          "bytes": 4754
+        },
+        "六月雪_v01/制作记录/离塔/成片/validation.log": {
+          "sha256": "cb33fc19d06d2fd6398a0c75c4e0f2414fd46320ea07aeafd5c28608621b5a50",
+          "bytes": 710
+        },
+        "六月雪_v01/制作记录/离塔/成片/逐帧检查.json": {
+          "sha256": "ff7517650f0b973c2ab536b8ec7eada6284f8426e6a5c7520451bf1eb2950698",
+          "bytes": 4086
+        },
+        "六月雪_v01/制作记录/离塔/离塔_0119.png": {
+          "sha256": "8c09c33e13c23be212c9cce73bad76840ad81e84f044ac00b13da57927bef6b3",
+          "bytes": 2885688
+        },
+        "六月雪_v01/制作记录/离塔/离塔_0286.png": {
+          "sha256": "cbe63ea52c26636c6a64c3b5bbbdceeb6bd36a18cf052c177427954cbd4ee66a",
+          "bytes": 2894866
+        },
+        "六月雪_v01/制作记录/离塔/离塔_0374.png": {
+          "sha256": "d8a9fb703a343724c4c466d11b6c342a6ed44d39fb5868738eb008dcf534abb0",
+          "bytes": 2842834
+        },
+        "六月雪_v01/制作记录/离塔/离塔_0412.png": {
+          "sha256": "52387bf58949bbbb38a063500f537e233a539da13c8a7c007590cf5f4ff98ae0",
+          "bytes": 2709817
+        },
+        "六月雪_v01/制作记录/离塔/试镜_下拍.png": {
+          "sha256": "1d04a8941619aa12a4ee3d83872053e5aebc7c61c2a03126fccbd16ba049f837",
+          "bytes": 445609
+        },
+        "六月雪_v01/制作记录/离塔/试镜_掠过江面.png": {
+          "sha256": "bf19a62870568c83f538b64c72dab1fb18c51fecd7e305f5f259a30fb58229e3",
+          "bytes": 438940
+        },
+        "六月雪_v01/制作记录/离塔/起飞几何检查.json": {
+          "sha256": "2b18288239ea5c1e2a34deef169db8d6bed0e9de65723bd125edbb70aee60adb",
+          "bytes": 4562
+        },
+        "六月雪_v01/制作记录/离塔/音效时间表.json": {
+          "sha256": "1394355b012de9609fc43a327018f62244e7e945f01006ea112760a0d3ff1447",
+          "bytes": 10128
+        },
+        "六月雪_v01/制作记录/离塔/预览/01-boat.jpg": {
+          "sha256": "f2726c2e5e0d172841e3ea66cb10c73972627e1d062b76ab1acf12e1a030f1a3",
+          "bytes": 59572
+        },
+        "六月雪_v01/制作记录/离塔/预览/02-unclasp.jpg": {
+          "sha256": "2fff03bf39361797fb107c42ea6d171521342f967a89a8c80fce6cd0d590cfd4",
+          "bytes": 59631
+        },
+        "六月雪_v01/制作记录/离塔/预览/03-open.jpg": {
+          "sha256": "e23d9c0c6f36c1ecfbe3a9229e0e240d79e6047aaaee3bfb9710b7f883451fe1",
+          "bytes": 60103
+        },
+        "六月雪_v01/制作记录/离塔/预览/04-moment.jpg": {
+          "sha256": "f4b55c430c91f264404c02a4977c5f8c2fd3c6f32ee0b2e81b9808e7adc870e0",
+          "bytes": 59970
+        },
+        "六月雪_v01/制作记录/离塔/预览/05-thrust.jpg": {
+          "sha256": "16cbc2fc743cd8f9c5c5c757dfcec611a70c0db91e7b1d7558b1b114397ef0af",
+          "bytes": 58087
+        },
+        "六月雪_v01/制作记录/离塔/预览/06-clear.jpg": {
+          "sha256": "e69a1368b835c9c5da210c877d809ecb43934b29112acf145e53a95562e9cdaa",
+          "bytes": 57504
+        },
+        "六月雪_v01/制作记录/离塔/预览/07-exit.jpg": {
+          "sha256": "17b2429504c9f13361b464f24dc33b716f36a648cea959f52c6450c2656dac09",
+          "bytes": 54148
+        },
+        "六月雪_v01/制作记录/离塔/预览/08-wake.jpg": {
+          "sha256": "ead8d33ee6e78296823470e69da9260213ad20f1a0e6e76bff515d145cb1b949",
+          "bytes": 40548
+        },
+        "六月雪_v01/制作记录/离塔/预览/contact.jpg": {
+          "sha256": "e4423d4617a2913c3297ad30d7fb4af0f595192251c0a056897ca76e80b093f8",
+          "bytes": 184158
+        },
+        "六月雪_v01/制作记录/离塔/预览/encode.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "六月雪_v01/制作记录/离塔/预览/ffmpeg-command.json": {
+          "sha256": "51448da0eb3467db23040c72be6a02eb188ba78b86cb05d933594a784ca8e5c5",
+          "bytes": 1211
+        },
+        "六月雪_v01/制作记录/离塔/预览/ffprobe.json": {
+          "sha256": "ef46275286ba2ec52951bb2fe384c2f9516110dad4d969e9e21b61840949d4fe",
+          "bytes": 3649
+        },
+        "六月雪_v01/制作记录/离塔/预览/sha256.txt": {
+          "sha256": "8f02125dfec006bb3e4acd60cbb8231f2915cd830b1cd6426abd8f789c8eac0e",
+          "bytes": 80
+        },
+        "六月雪_v01/制作记录/离塔/预览/source/01-C_-contact.jpg": {
+          "sha256": "652e76636c0481ba5d5e13fb27aeda7e2b888809e3a773e849f918240638101c",
+          "bytes": 106141
+        },
+        "六月雪_v01/制作记录/离塔/预览/source/source-report.json": {
+          "sha256": "9983cdd036713c4efcd8adcbc13bb7f2373bb6d0ed960c403c0ba32f15ba835c",
+          "bytes": 5936
+        },
+        "六月雪_v01/制作记录/离塔/预览/validation.json": {
+          "sha256": "57ed03add0a81ff6ef56709250beab93bb879cd7330236d3c6a4d60917b154ca",
+          "bytes": 4751
+        },
+        "六月雪_v01/制作记录/离塔/预览/validation.log": {
+          "sha256": "367ef519a8abef99ad1289bbe6491970c439f2e82b2224abc2044201669fb689",
+          "bytes": 716
+        },
+        "六月雪_v01/制作记录/离塔/预览/逐帧检查.json": {
+          "sha256": "3ed84aeb654a49c7783894281a02b17eb3fb862eba2d21b7d8b6bd1e34f8daf9",
+          "bytes": 4084
+        },
+        "六月雪_v01/制作记录/镜头复盘检查.json": {
+          "sha256": "0780de2b4933059bd8506faacb949f65264c1d2bb85336671e982a762d13405b",
+          "bytes": 1456
+        },
+        "六月雪_v01/制作记录/音效时间表.json": {
+          "sha256": "c2819ae87f31a1785ef93bc4f86a1eb3ba452b4d58f0331865484f79821d0221",
+          "bytes": 10111
+        },
+        "六月雪_v01/制作记录/预览/01-drop.jpg": {
+          "sha256": "fabeaeca3d64ada6b537af98b41a85ec3d5cb0eeab1e0f6b15144347ed5131cb",
+          "bytes": 88258
+        },
+        "六月雪_v01/制作记录/预览/02-sill.jpg": {
+          "sha256": "d5f56a1231dd551168daaac3bd572687d7610abcc4b22149be64139f5649b627",
+          "bytes": 46388
+        },
+        "六月雪_v01/制作记录/预览/03-rack.jpg": {
+          "sha256": "0ef433380fd53d047d2a78c2611dc397a819639f33be9efdb83bed7b23e6501e",
+          "bytes": 86735
+        },
+        "六月雪_v01/制作记录/预览/04-touch.jpg": {
+          "sha256": "e52a947e2a2c6b206c269a48b4dcbde4985dd4859603324571eff446ad27ab66",
+          "bytes": 67850
+        },
+        "六月雪_v01/制作记录/预览/05-clasp.jpg": {
+          "sha256": "8c919d80e6e01a8f9b490846ac02d1b4547c18701858106add735ade83e225bc",
+          "bytes": 67397
+        },
+        "六月雪_v01/制作记录/预览/06-step.jpg": {
+          "sha256": "4d7da3c0d00325f7e2c47468ccff6825148fa889985b56740d74ea70c10310e5",
+          "bytes": 61481
+        },
+        "六月雪_v01/制作记录/预览/07-wide.jpg": {
+          "sha256": "71bc65768929d6b6a88d2eb39d7b1393746e2dbdc3bf218110b051b12f270744",
+          "bytes": 94377
+        },
+        "六月雪_v01/制作记录/预览/08-release.jpg": {
+          "sha256": "c94d5f7fd0a12414caab062ffc88d2e6ae94536dc7c2dc300d1ff2e00168857b",
+          "bytes": 96872
+        },
+        "六月雪_v01/制作记录/预览/contact.jpg": {
+          "sha256": "2321f4c4ee9cca823691ea566d77b4d80e08c6cfd799d5270674a3394cb90503",
+          "bytes": 257345
+        },
+        "六月雪_v01/制作记录/预览/encode.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "六月雪_v01/制作记录/预览/ffmpeg-command.json": {
+          "sha256": "e174184489c718f1ff8bae4c95c90a198e6856552c97f4802e87a86f5bdb81b2",
+          "bytes": 1216
+        },
+        "六月雪_v01/制作记录/预览/ffprobe.json": {
+          "sha256": "72e1f7a9db2d08babf77b93a9ba4c5cb369820a54aab239adbfa296cbacaebdf",
+          "bytes": 3655
+        },
+        "六月雪_v01/制作记录/预览/sha256.txt": {
+          "sha256": "2a98942e8cfdf5a23b9183835907961d88a382a429fe0e74eb42c75cb28147ee",
+          "bytes": 78
+        },
+        "六月雪_v01/制作记录/预览/source/01--contact.jpg": {
+          "sha256": "cf9c349730bef202186619d171a064050ddde43afc4cfae238c8fc1cd72aba34",
+          "bytes": 148352
+        },
+        "六月雪_v01/制作记录/预览/source/source-report.json": {
+          "sha256": "a3a5fe3187bde35cc4fd3d690631f8bd2b8d7807c3d136ee86d47d938a6f3bae",
+          "bytes": 6002
+        },
+        "六月雪_v01/制作记录/预览/validation.json": {
+          "sha256": "64b29820ad28f2e8c72e2fe14f5d4c48403c9ba7fb73a3416a7d88fd6dc29a86",
+          "bytes": 4755
+        },
+        "六月雪_v01/制作记录/预览/validation.log": {
+          "sha256": "b450248a129ee3415dc5819804288ada1478ce9bb1b850491082c4a192358419",
+          "bytes": 703
+        },
+        "六月雪_v01/制作记录/预览/逐帧检查.json": {
+          "sha256": "330dbbb61ff14a425afd3d136d5cdc7f5cb6db6e4349ea0c985bd313eddff876",
+          "bytes": 4039
+        }
+      }
+    },
+    {
+      "asset": "Production-Records-v02.zip",
+      "sha256": "e0a2a6a1ae3c682f463bc6a8de3d3121b8e619c283745f1587ed7870bd26ea99",
+      "bytes": 158341763,
+      "members": {
+        "动作_v02/制作记录/六月雪_关节检查.json": {
+          "sha256": "d13b0aaa417801ea242f0198c108e2421df3825a2b1a42734e7eacbaed05e771",
+          "bytes": 652
+        },
+        "动作_v02/制作记录/六月雪_合翅检查.json": {
+          "sha256": "f744961d0bcaa9bce16f46d5c3c4d44c8ff38e99d8a97d11e516484d83374c60",
+          "bytes": 76355
+        },
+        "动作_v02/制作记录/六月雪_地块检查.json": {
+          "sha256": "e304c0c8001915210ee2ef8c77152deb50aa38576dc2a0c486edad6e9078e250",
+          "bytes": 211
+        },
+        "动作_v02/制作记录/六月雪_支点检查.json": {
+          "sha256": "e08bb4a700c5cb584f5259b10b1928490c2568df312d3920b5e8e45326ce8386",
+          "bytes": 2782
+        },
+        "动作_v02/制作记录/六月雪_灯位检查.json": {
+          "sha256": "2cfbddffb5cd804fdf792c0b533f1f570cba063bd5e4fcf8f2afe00f9dfbc54e",
+          "bytes": 97
+        },
+        "动作_v02/制作记录/六月雪_窗位检查.json": {
+          "sha256": "f2a9049b7600a199709e2fa31e2c2b06f37e1b020b79d7cefb82d3611c841e27",
+          "bytes": 4985
+        },
+        "动作_v02/制作记录/六月雪_翅膜检查.json": {
+          "sha256": "85f8f642b1841bdb7e33cdc73b1d06f0a14b5bf044140cbf9fe76f83a7d54a4a",
+          "bytes": 825
+        },
+        "动作_v02/制作记录/六月雪_翅面复核.json": {
+          "sha256": "6af82a426080109940bc4f54c3ed944ddfe0a2bce51537ba5d303a5407b1d430",
+          "bytes": 1103
+        },
+        "动作_v02/制作记录/六月雪_观测角度.json": {
+          "sha256": "038c44c9ca85f35db76b8746ff4d4b59d3c036a37f42af17f36700b2dca6014e",
+          "bytes": 1930
+        },
+        "动作_v02/制作记录/六月雪_钩尖检查.json": {
+          "sha256": "3399a5425d45ff077c78518d601f81ec4cd422768388241c0aea8064d80aae31",
+          "bytes": 12708
+        },
+        "动作_v02/制作记录/同机位试拍/六月雪_动作预演.mp4": {
+          "sha256": "faff1a95117ccf19247654e7db24122e6ab93e04082e8383de46428b8add2fc1",
+          "bytes": 16929604
+        },
+        "动作_v02/制作记录/同机位试拍/六月雪_楼群_0403.png": {
+          "sha256": "c2e88ca99f8bcdfb1e9f12ef47991cc8c5dc5ef7e1a0b45289091c48d28c3872",
+          "bytes": 2796930
+        },
+        "动作_v02/制作记录/同机位试拍/六月雪_楼群新旧对照.png": {
+          "sha256": "5854480e4542558c87c2054ae7b09e185bbafb0ddb73dd646153437406a8bf19",
+          "bytes": 7626989
+        },
+        "动作_v02/制作记录/响度处理.json": {
+          "sha256": "ff1469e792e0dc79fd2247a736e5ca187dfe29fce02c57ef22c06538749708d2",
+          "bytes": 618
+        },
+        "动作_v02/制作记录/圣诞版/ffprobe.json": {
+          "sha256": "3ebccee0317e115591a415eaca17b8b1ece5dd67ff3f342485e16a68fefe9fe3",
+          "bytes": 3723
+        },
+        "动作_v02/制作记录/圣诞版/inspect.log": {
+          "sha256": "482c69b8ecb490af7c29c2bcf2b67ceb8b3818e049811742e1e2f7a8ee118884",
+          "bytes": 580
+        },
+        "动作_v02/制作记录/圣诞版/sha256.txt": {
+          "sha256": "49e672ab7f694fb78bbe377f4b88999d618c0eb5ac7e20d24aec37fe764afa0a",
+          "bytes": 97
+        },
+        "动作_v02/制作记录/圣诞版/source/01-_-_1080p-contact.jpg": {
+          "sha256": "a58c8629fb5fd6c3036868eb65029130726053677e7f90e2aed11769b9f24889",
+          "bytes": 246008
+        },
+        "动作_v02/制作记录/圣诞版/source/source-report.json": {
+          "sha256": "9f268e5d2f2ac45b4a063ce859ed19de4884d082d7f684d16ef9dbd66e7d074c",
+          "bytes": 6161
+        },
+        "动作_v02/制作记录/圣诞版/validation.json": {
+          "sha256": "5e454c884b93dd1e6f86b600a3a9bf020a7de30fefd1f99cd147d17723b11702",
+          "bytes": 4828
+        },
+        "动作_v02/制作记录/圣诞版/validation.log": {
+          "sha256": "8d863ff09200a11a2dcbd580744582eea9f67476fedd7a73821dff10637b1ff2",
+          "bytes": 702
+        },
+        "动作_v02/制作记录/圣诞版/导出记录.json": {
+          "sha256": "36e47ab549828ed7160bf51fa8474ae635ca8c5f0bd3f65001350e45f2a09c6e",
+          "bytes": 1682
+        },
+        "动作_v02/制作记录/对照/六月雪_预演_同机位对照.json": {
+          "sha256": "e46c6421362532e8dc8007ad7258f89d10e0cf4d9e8e5c62865132d85cfe0d20",
+          "bytes": 3684
+        },
+        "动作_v02/制作记录/对照/六月雪_预演_同机位对照.log": {
+          "sha256": "96dd59fd16938d8bde41f7e4cf43b3c1c3acd95640770a5d225a380473f1a59b",
+          "bytes": 77
+        },
+        "动作_v02/制作记录/对照/六月雪_预演_同机位对照_SHA256.txt": {
+          "sha256": "5ea758561ca00f230759299a16bc71147d7712bcef6242314e62da87110b11cc",
+          "bytes": 104
+        },
+        "动作_v02/制作记录/对照/六月雪_预演_同机位对照_decode.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "动作_v02/制作记录/对照/白蛾_同机位对照.json": {
+          "sha256": "85d70bab6d32dbf3620c717a0122c30409da0da89904b78a12ed343a5ac89caa",
+          "bytes": 3671
+        },
+        "动作_v02/制作记录/对照/白蛾_同机位对照.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "动作_v02/制作记录/对照/白蛾_同机位对照_SHA256.txt": {
+          "sha256": "cb9c9a560b51085e0bd67d26522c51a7cf5bb60fd10f3ed8cb719ab593330990",
+          "bytes": 94
+        },
+        "动作_v02/制作记录/对照/白蛾_同机位对照_decode.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "动作_v02/制作记录/对照/逐帧声画核对.json": {
+          "sha256": "e429aeed9950b63aec8403061e299a0df823d7c623c2366a36c3a8a6a021397a",
+          "bytes": 1217
+        },
+        "动作_v02/制作记录/对视/成片/01-exit.jpg": {
+          "sha256": "a4a1ce8624f6b0e62a6995d741939d1a82e36f9103bf0ec4d2212295b6e1b6be",
+          "bytes": 127659
+        },
+        "动作_v02/制作记录/对视/成片/02-pass1.jpg": {
+          "sha256": "37f9882e1e473a54213e4e85f29209c846f3b2f87c54ad94dc5e9214525bb5e4",
+          "bytes": 90868
+        },
+        "动作_v02/制作记录/对视/成片/03-pass2.jpg": {
+          "sha256": "cb326e6d416bd1de123d04bef3d34fb74f46bb02f92344975a4854b87efc5b20",
+          "bytes": 95452
+        },
+        "动作_v02/制作记录/对视/成片/04-vein.jpg": {
+          "sha256": "28eefdd1d1b51cd758422fb5352e50e9c71e20a879767fb4f51fca738158c26e",
+          "bytes": 125475
+        },
+        "动作_v02/制作记录/对视/成片/05-pan.jpg": {
+          "sha256": "ef467dffccb1feb067faccd6327b744d03a286607b37014ba23eb4f3fb25f20b",
+          "bytes": 133045
+        },
+        "动作_v02/制作记录/对视/成片/06-turn.jpg": {
+          "sha256": "378e797f6b9e2003cefe6c14d46fd7e07be057aec1718d8116c709c022ad5cca",
+          "bytes": 174732
+        },
+        "动作_v02/制作记录/对视/成片/07-girder.jpg": {
+          "sha256": "cd67436667abff8045932f2ec25674884861ae49d57e376b9d8c31d1f485369d",
+          "bytes": 147095
+        },
+        "动作_v02/制作记录/对视/成片/08-final.jpg": {
+          "sha256": "6023d6ac4dda57a7d5f85842c2ac099ea3234163e23f8e9645944456955a9f33",
+          "bytes": 92026
+        },
+        "动作_v02/制作记录/对视/成片/contact.jpg": {
+          "sha256": "370b0012a005e48e29c8dda996ae36ed9173f4553b9020bd573ab959db886a40",
+          "bytes": 399557
+        },
+        "动作_v02/制作记录/对视/成片/encode.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "动作_v02/制作记录/对视/成片/ffmpeg-command.json": {
+          "sha256": "3fff9c821978f4dc757f5032c445a4a5b68576b055acb4cbc85ad822837b38a4",
+          "bytes": 1213
+        },
+        "动作_v02/制作记录/对视/成片/ffprobe.json": {
+          "sha256": "db787a5e31b6a9bf29c9503f60d0e6b662db0ec9bada14aca4cbf8238d78e83c",
+          "bytes": 3661
+        },
+        "动作_v02/制作记录/对视/成片/sha256.txt": {
+          "sha256": "d601506db569ab547bc2932a6b6fa0f921bb4e2795b89ff53ba751366b64b901",
+          "bytes": 84
+        },
+        "动作_v02/制作记录/对视/成片/source/01-_1080p-contact.jpg": {
+          "sha256": "c0e2f9eaf34417eab745e0e6338d60115ca2cb4cd7f2cb71a4a7df1b82a80a0c",
+          "bytes": 213151
+        },
+        "动作_v02/制作记录/对视/成片/source/source-report.json": {
+          "sha256": "09d7da8053e740b452596caa4ef276e8a64995212080b75bbafabf1791d58062",
+          "bytes": 6020
+        },
+        "动作_v02/制作记录/对视/成片/stills/01-0.830.png": {
+          "sha256": "24fb899c80088e754b987e3729615051f22fe5a1eb9580e3e7ba38871cf8c29e",
+          "bytes": 2300834
+        },
+        "动作_v02/制作记录/对视/成片/stills/02-2.930.png": {
+          "sha256": "098db097885c5f2f0034061d78e9881f77b585a10a4e1133564e64a30f906853",
+          "bytes": 1580863
+        },
+        "动作_v02/制作记录/对视/成片/stills/03-5.340.png": {
+          "sha256": "a8bad405a05b1c8d1f21084e0b1ee86bd5493f5f75dd27b0b80dd73b0a9e4b32",
+          "bytes": 2412053
+        },
+        "动作_v02/制作记录/对视/成片/stills/04-9.580.png": {
+          "sha256": "4bc84db2598ddc3eeb0bec285c9a79ca5f461d66b13c2a13990fabd21a575b1c",
+          "bytes": 2447756
+        },
+        "动作_v02/制作记录/对视/成片/stills/05-11.710.png": {
+          "sha256": "d8f1564fb38e2cd0f22623b17bd8d6b13d01190e9f84f7693010dd01bff03302",
+          "bytes": 2279450
+        },
+        "动作_v02/制作记录/对视/成片/stills/06-14.790.png": {
+          "sha256": "29e629accb91c228b30feb9a32e79afbfcb96d2725252e3e0c5dfd6efea25935",
+          "bytes": 2737000
+        },
+        "动作_v02/制作记录/对视/成片/stills/07-16.670.png": {
+          "sha256": "b13c2eafcc14b53369815bc4b6304b18849b55a5c79c466765c2a96b39f6c8b6",
+          "bytes": 2009339
+        },
+        "动作_v02/制作记录/对视/成片/stills/08-17.690.png": {
+          "sha256": "2f2ef979270ff41a38d8c28cee79b82af2b6a9e3c3bb50047584a8c2ef74cb3d",
+          "bytes": 1803355
+        },
+        "动作_v02/制作记录/对视/成片/validation.json": {
+          "sha256": "9a434f741cbb5af7cfd62a3b21a9d5ba74f83bad04d5cdd26b588290804da11f",
+          "bytes": 4759
+        },
+        "动作_v02/制作记录/对视/成片/validation.log": {
+          "sha256": "01aa94795ced774a7e4ff96918f98a5f00750e8e9beac1709b4728240ad7a2ad",
+          "bytes": 698
+        },
+        "动作_v02/制作记录/对视/成片/局部时序检查.json": {
+          "sha256": "b949da140c0cdf22a4a53f4f6788bfe874bd5d93349c2f8b406733ad881effc3",
+          "bytes": 3563
+        },
+        "动作_v02/制作记录/对视/成片/逐帧检查.json": {
+          "sha256": "31b2e83892b2e0270bf851bb108316771d5b02f3396552e40ba58c473b141c0d",
+          "bytes": 3487
+        },
+        "动作_v02/制作记录/对视/预览/01-exit.jpg": {
+          "sha256": "eb53f0f7c41340e83d7346dd2d5f4c5e3c104fc18ce00b57a4be7217c37cd0af",
+          "bytes": 69516
+        },
+        "动作_v02/制作记录/对视/预览/02-pass1.jpg": {
+          "sha256": "ce9dd306a59eea9e126983c068e356e4268e5e346e7f7878653ce330db0bd4c8",
+          "bytes": 53266
+        },
+        "动作_v02/制作记录/对视/预览/03-pass2.jpg": {
+          "sha256": "6ad017fe9a1726530d39e301b90e14ae4cda549c36447018164d7bc259add70c",
+          "bytes": 51078
+        },
+        "动作_v02/制作记录/对视/预览/04-vein.jpg": {
+          "sha256": "fd1d2e302f1a91e691c4507a79892692e7fa1edd620cd51a9620c2f5d6b004a8",
+          "bytes": 78372
+        },
+        "动作_v02/制作记录/对视/预览/05-pan.jpg": {
+          "sha256": "832ba87cffac9196080a51bdb1eb9b8547d4e214844625c04162be3fb394b784",
+          "bytes": 64091
+        },
+        "动作_v02/制作记录/对视/预览/06-turn.jpg": {
+          "sha256": "0333c0616d3bed3139a761e41a4a0b63aea77760bbd6463a1e2989473cd2db1d",
+          "bytes": 70242
+        },
+        "动作_v02/制作记录/对视/预览/07-girder.jpg": {
+          "sha256": "50ed78275d876d153710835dedd1deaed5c37cb4c7ad46cfa50515cb4b651a2a",
+          "bytes": 63817
+        },
+        "动作_v02/制作记录/对视/预览/08-final.jpg": {
+          "sha256": "2705bf6dbbab4186d21d2036855c41409e5f0ec03b7b0547294be7679ac947f4",
+          "bytes": 46533
+        },
+        "动作_v02/制作记录/对视/预览/contact.jpg": {
+          "sha256": "108a4b324160f33ed620f3d011c1a41e23633a0715cd44211bee7c96b51ea87b",
+          "bytes": 194438
+        },
+        "动作_v02/制作记录/对视/预览/encode.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "动作_v02/制作记录/对视/预览/ffmpeg-command.json": {
+          "sha256": "52229b2456b4dd491596232a213f0065b8b0fdd0e386e79172ea90f2764f8edd",
+          "bytes": 1217
+        },
+        "动作_v02/制作记录/对视/预览/ffprobe.json": {
+          "sha256": "42cf3fe8b907d8e72c38528b387cab982dee75d6b2cd07063dda67586c05c2cd",
+          "bytes": 3656
+        },
+        "动作_v02/制作记录/对视/预览/sha256.txt": {
+          "sha256": "4cf7ebff361ba8add4b79af0495f93b4a281a7250f1e29b3f97935edec129280",
+          "bytes": 80
+        },
+        "动作_v02/制作记录/对视/预览/source/01-B_-contact.jpg": {
+          "sha256": "b98aa8389f96be3d212e70be70353ba1c685b0ad4ca2ec6741295c78fd2aa124",
+          "bytes": 112152
+        },
+        "动作_v02/制作记录/对视/预览/source/source-report.json": {
+          "sha256": "c0b595a770feb1d8999cd8ca118c8df4be3a9be3bf6d50611bf66580a4b7de68",
+          "bytes": 6003
+        },
+        "动作_v02/制作记录/对视/预览/validation.json": {
+          "sha256": "3b976868b8d3db62f0d3851a33c631b27d2cd3cc565146d362058bf9a56b7a0e",
+          "bytes": 4756
+        },
+        "动作_v02/制作记录/对视/预览/validation.log": {
+          "sha256": "3f1d28f7b93edbbe8d7146501c5c8867c20f913c3d697e3b8dded36b18454863",
+          "bytes": 704
+        },
+        "动作_v02/制作记录/对视/预览/局部时序检查.json": {
+          "sha256": "43dac22a359126c8820c09501bd963ad41af11e23a91f7478fd2db2923032d02",
+          "bytes": 3559
+        },
+        "动作_v02/制作记录/对视/预览/逐帧检查.json": {
+          "sha256": "87ce5ea1cf0f5b0e8bd35794c5d204396f3fd962447ce28c893f574d9cc3ef5c",
+          "bytes": 3479
+        },
+        "动作_v02/制作记录/对视_关节检查.json": {
+          "sha256": "30fae5f54cbc2287cd3b5e114361276b236a9df01a46564095c965954a2115b5",
+          "bytes": 647
+        },
+        "动作_v02/制作记录/对视_合翅检查.json": {
+          "sha256": "24930897f4c9e9d3b019346a31571d4ffc80b534c472f42119ffa3830ce8b6fb",
+          "bytes": 57851
+        },
+        "动作_v02/制作记录/对视_地块检查.json": {
+          "sha256": "cdf65916da82facb6af4d09e623d6a04891a006325140637fb350a9ef18997d8",
+          "bytes": 208
+        },
+        "动作_v02/制作记录/对视_支点检查.json": {
+          "sha256": "7d403e1419a97124295ebd8a54a52c8a9e396839e6c8e704d968b9cee846d927",
+          "bytes": 2770
+        },
+        "动作_v02/制作记录/对视_灯位检查.json": {
+          "sha256": "535644e911eb992fcad940f075131f9a96ab4262bdb8c59f7bb726d5f5863825",
+          "bytes": 95
+        },
+        "动作_v02/制作记录/对视_窗位检查.json": {
+          "sha256": "ec6671207e12490f3ad73704a1962a30939ae28cf4a3565f1b41c8524608d444",
+          "bytes": 4985
+        },
+        "动作_v02/制作记录/对视_翅膜检查.json": {
+          "sha256": "d6c65c4a592f68e2096d66288b8b4a4c4e9ece7fe209f8a2a6efc7afa60f059a",
+          "bytes": 824
+        },
+        "动作_v02/制作记录/对视_钩尖检查.json": {
+          "sha256": "cf5f3535cdd3d061dab4d233cce87bcd95e85b40345537e32ac1ed69cce44321",
+          "bytes": 619
+        },
+        "动作_v02/制作记录/工程检查.json": {
+          "sha256": "54613b4a7fcabf0923e214b180812bcdc9d1c59f4aa417c1a55f57ac8a3e9286",
+          "bytes": 4032
+        },
+        "动作_v02/制作记录/成片/01-drop.jpg": {
+          "sha256": "b37e769c049a0011a0d5ad8298707bf3fadf71451d16e80ef8f61322fcd1b4a7",
+          "bytes": 110675
+        },
+        "动作_v02/制作记录/成片/02-sill.jpg": {
+          "sha256": "3dbf11586ae5002520eab6df0f567bc3a0f1aa776347fca39b5108476952c042",
+          "bytes": 72518
+        },
+        "动作_v02/制作记录/成片/03-rack.jpg": {
+          "sha256": "c3dc9791cfcb449833cd36bab691ac283316eae35b8e220e199cc4a504d0cec1",
+          "bytes": 124796
+        },
+        "动作_v02/制作记录/成片/04-touch.jpg": {
+          "sha256": "c07cf97230400c211e47322688cfb6320376a6799cde79d7fb870c51ee8ee66c",
+          "bytes": 122708
+        },
+        "动作_v02/制作记录/成片/05-clasp.jpg": {
+          "sha256": "1f19988421f55cf9c965985ecd1cc5ffa6a54a3d2a5d8352549e9e2da77f6a70",
+          "bytes": 138550
+        },
+        "动作_v02/制作记录/成片/06-step.jpg": {
+          "sha256": "c04b68dbac7f8582a099ff0539978c3c8759339cdd75545b555a67d5ae413ab1",
+          "bytes": 131632
+        },
+        "动作_v02/制作记录/成片/07-wide.jpg": {
+          "sha256": "d616d4a58408370f7b6f196dba1fdf8f995a893fc2c8025d542639541915334c",
+          "bytes": 167052
+        },
+        "动作_v02/制作记录/成片/08-release.jpg": {
+          "sha256": "5da59738c6c6c6316ba0d790c7b527de1e387d9ea9a776ab370726c46ff05a56",
+          "bytes": 185635
+        },
+        "动作_v02/制作记录/成片/contact.jpg": {
+          "sha256": "479c3f26d6e5e9f4263bd732e46399c71fdc2782d2e32c5c84c600517d06638e",
+          "bytes": 433489
+        },
+        "动作_v02/制作记录/成片/encode.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "动作_v02/制作记录/成片/ffmpeg-command.json": {
+          "sha256": "46ef62e9004aecfa508a72f9eabaa5d8e48e4836cbf1332fb2c4e74e2c1293dc",
+          "bytes": 1210
+        },
+        "动作_v02/制作记录/成片/ffprobe.json": {
+          "sha256": "ab355e55c89c45d1f6cd51dc4f4306a52f61660cfb4a24a57880d65e60707067",
+          "bytes": 3663
+        },
+        "动作_v02/制作记录/成片/sha256.txt": {
+          "sha256": "ae65c64e7d9fbaf02fcfd33fb0ade8c2fbb973db077180decc3e469905d2de0e",
+          "bytes": 87
+        },
+        "动作_v02/制作记录/成片/source/01-_1080p-contact.jpg": {
+          "sha256": "a58c8629fb5fd6c3036868eb65029130726053677e7f90e2aed11769b9f24889",
+          "bytes": 246008
+        },
+        "动作_v02/制作记录/成片/source/source-report.json": {
+          "sha256": "367c5c1dc3eb42bf5bc30e535c9f33d9477de04679c3bbcecfbbf675b2636ca4",
+          "bytes": 5967
+        },
+        "动作_v02/制作记录/成片/stills/01-0.190.png": {
+          "sha256": "83461f87d577fac1a46496fcc51e2457b65cabe106c380aeeeb171cda80e975f",
+          "bytes": 2148924
+        },
+        "动作_v02/制作记录/成片/stills/02-0.900.png": {
+          "sha256": "38c1b2cfb621fcb77d9613728564588b418687e63556056e0d4faf81a6b51aee",
+          "bytes": 1638177
+        },
+        "动作_v02/制作记录/成片/stills/03-4.880.png": {
+          "sha256": "01c34a6927460d2cd7d34dbee7dee46146aef1fc49cc8b7a1e11772f83f5a1a9",
+          "bytes": 2063225
+        },
+        "动作_v02/制作记录/成片/stills/04-8.930.png": {
+          "sha256": "2f87d3c4f81c702baa04cd7302c6272004794615b9dab518ab830ea42c8906e3",
+          "bytes": 2090109
+        },
+        "动作_v02/制作记录/成片/stills/05-12.760.png": {
+          "sha256": "720a649580abff67c4046a7e334319d5141d5156c8c041b99479cc279ce96445",
+          "bytes": 2500470
+        },
+        "动作_v02/制作记录/成片/stills/06-16.930.png": {
+          "sha256": "9ba50e39974d0d00c1cdc660fc5a3411ca490089bae46d6e31bb968926801fa4",
+          "bytes": 2858840
+        },
+        "动作_v02/制作记录/成片/stills/07-22.980.png": {
+          "sha256": "2c509ef866c61bb52abc4d31abc163424617e66bde16149ae7961242f1b50d21",
+          "bytes": 2588526
+        },
+        "动作_v02/制作记录/成片/validation.json": {
+          "sha256": "dbf2d657a5a47df7367b824daed4cb4d6e1df2b2ab67641e0f77270476e66679",
+          "bytes": 4758
+        },
+        "动作_v02/制作记录/成片/validation.log": {
+          "sha256": "12d45223b70d318e9a23a7030b8ee87784203305cca0d46127a35bfd50509c09",
+          "bytes": 685
+        },
+        "动作_v02/制作记录/成片/局部时序检查.json": {
+          "sha256": "fad546b6efc1564d8b2427b897b151eb9e9d43f40a4d4d96db51dfe34df82703",
+          "bytes": 3566
+        },
+        "动作_v02/制作记录/成片/楼面修订后成片比对.json": {
+          "sha256": "eb87e737b7e8afbcca0cd3298dfd85fb8b176ee1830b67b2b6a785778e7617e4",
+          "bytes": 26550
+        },
+        "动作_v02/制作记录/成片/逐帧检查.json": {
+          "sha256": "378dec9a0062be0b8fd2878d4e5fb0f2d6c0b159b45feb1e2c77f347d18de212",
+          "bytes": 4045
+        },
+        "动作_v02/制作记录/放映页检查.json": {
+          "sha256": "4c4ee08542fc4e0a5332c7899d0cf53d1e3696af64606df22957ecc21a0f5073",
+          "bytes": 1255
+        },
+        "动作_v02/制作记录/离塔/成片/01-boat.jpg": {
+          "sha256": "c29ec073f687a91b1cc7f58401ea0d205bbce9e1f6b45f8df2d91652842c5bce",
+          "bytes": 150460
+        },
+        "动作_v02/制作记录/离塔/成片/02-unclasp.jpg": {
+          "sha256": "83eb735e43bf01919c33e0b0e5b982aa105468b1d9ed9a512167a97ef7295b8c",
+          "bytes": 153107
+        },
+        "动作_v02/制作记录/离塔/成片/03-open.jpg": {
+          "sha256": "663b9ec2137206045fc1933009ec5878ab4a68e8930d4a15c436480e681e9ea5",
+          "bytes": 133780
+        },
+        "动作_v02/制作记录/离塔/成片/04-moment.jpg": {
+          "sha256": "81564206b5b9a37f84fd9a14211f4f02bd44ecf598499a43e8eb2f75c1f46eb5",
+          "bytes": 128603
+        },
+        "动作_v02/制作记录/离塔/成片/05-thrust.jpg": {
+          "sha256": "d3bb44aa677b22f8c4f2b6ee9ca31fe8776f3c0fba71962823191e17f44f6cba",
+          "bytes": 138903
+        },
+        "动作_v02/制作记录/离塔/成片/06-clear.jpg": {
+          "sha256": "a775fba3deb3b3780a5f0c94e43a32b86a448327a9f45018d1f5f2e3551d02fd",
+          "bytes": 127110
+        },
+        "动作_v02/制作记录/离塔/成片/07-exit.jpg": {
+          "sha256": "2e5e31613842243be62078eceb856056a0db937b79af8cdd0526fa2bd787e7bf",
+          "bytes": 115745
+        },
+        "动作_v02/制作记录/离塔/成片/08-wake.jpg": {
+          "sha256": "860b796c90abc7bb3ab15616b2127e3f9459d098c685325d2e1b1946f0a673d2",
+          "bytes": 100480
+        },
+        "动作_v02/制作记录/离塔/成片/contact.jpg": {
+          "sha256": "f207cb2ec8d7d7045af2aa407793fb6fcf2c8052a3cb3887d6db37c7ee23c6c1",
+          "bytes": 385667
+        },
+        "动作_v02/制作记录/离塔/成片/encode.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "动作_v02/制作记录/离塔/成片/ffmpeg-command.json": {
+          "sha256": "844ef12d41cea715fc8a309d0e9096f499c290e5c1f321b8d270c5659fac7958",
+          "bytes": 1205
+        },
+        "动作_v02/制作记录/离塔/成片/ffprobe.json": {
+          "sha256": "d46d1652079a4133f1a4a9380e64b823cdd14a109380a4d191920927d5f9e7c7",
+          "bytes": 3658
+        },
+        "动作_v02/制作记录/离塔/成片/sha256.txt": {
+          "sha256": "f407de4578e1f256430c6ed8ff02c2c86685ca3d3913d74eb3b6e7275a1d9be6",
+          "bytes": 84
+        },
+        "动作_v02/制作记录/离塔/成片/source/01-_1080p-contact.jpg": {
+          "sha256": "8a803e637674c965e0ea54df8b7863d357bcc130308922418af44f5e72182dba",
+          "bytes": 233929
+        },
+        "动作_v02/制作记录/离塔/成片/source/source-report.json": {
+          "sha256": "99e991bb40875510548da1c82438001123f431018e6e318d77c39fe621a9ca78",
+          "bytes": 5954
+        },
+        "动作_v02/制作记录/离塔/成片/stills/01-0.660.png": {
+          "sha256": "6a9908015b6f0b5e300b3d4edf66f29b263c2cf4b30d3c90cc435f29e125d8fb",
+          "bytes": 2141966
+        },
+        "动作_v02/制作记录/离塔/成片/stills/02-4.450.png": {
+          "sha256": "42cda6d6b376e08572319c9f9a32e59e932a20366aa511dd75e8ea5d9237d68a",
+          "bytes": 2230933
+        },
+        "动作_v02/制作记录/离塔/成片/stills/03-6.920.png": {
+          "sha256": "698fa3854a029e47125d890605995860b91eb90abde8c8df2ea7bed94f363bcd",
+          "bytes": 2155109
+        },
+        "动作_v02/制作记录/离塔/成片/stills/04-10.500.png": {
+          "sha256": "0db80cb935d4583c69fd01104c4b2ca5d5dafe035d5dca8bd58a0a72a0a36a8e",
+          "bytes": 2258055
+        },
+        "动作_v02/制作记录/离塔/成片/stills/05-12.480.png": {
+          "sha256": "fec6fbee9ccbe65bbc8f9fc422e143d86f7366a124f921ad4831a2a31ed8f07f",
+          "bytes": 2258083
+        },
+        "动作_v02/制作记录/离塔/成片/stills/06-13.710.png": {
+          "sha256": "4c5fd1610da4dc65af8c18dbf7bac85f334c2fddce368b92d1d82e76bc25be56",
+          "bytes": 2179513
+        },
+        "动作_v02/制作记录/离塔/成片/stills/07-15.920.png": {
+          "sha256": "90894cb91183571600043cc061fb47bd2553a986f4218473dcfb23bcee56c978",
+          "bytes": 2124242
+        },
+        "动作_v02/制作记录/离塔/成片/stills/08-18.330.png": {
+          "sha256": "100be19ecc9c7bbe04f1f8757220b392184ba88a6574ddc293d60e1e0674d3ca",
+          "bytes": 1951417
+        },
+        "动作_v02/制作记录/离塔/成片/stills/09-23.220.png": {
+          "sha256": "2d895a3e90fc4de0791d7c0555f7fa9ac8ee32a8054f6ddacd893d8872842d2e",
+          "bytes": 1625940
+        },
+        "动作_v02/制作记录/离塔/成片/validation.json": {
+          "sha256": "1ce6d5854bf01b31fbde2ec619360e7fe92185e54324e5de12034207182b9cde",
+          "bytes": 4755
+        },
+        "动作_v02/制作记录/离塔/成片/validation.log": {
+          "sha256": "cf0712f520a1809f94eb88745471356358024857c21aeb1010e42732ee445a25",
+          "bytes": 698
+        },
+        "动作_v02/制作记录/离塔/成片/局部时序检查.json": {
+          "sha256": "11ec557957d3a3711ddcd06b46ea956a2dbcaa5757cc80be730e7eeacee6be3f",
+          "bytes": 3578
+        },
+        "动作_v02/制作记录/离塔/成片/逐帧检查.json": {
+          "sha256": "2ccaf5d8fbd1627a899d3086155e588f00b3662cdde0e0096eca3952aeb019a3",
+          "bytes": 4084
+        },
+        "动作_v02/制作记录/离塔/预览/01-boat.jpg": {
+          "sha256": "ee9707c0c698cdc2ab4af4ca322f47a10a6ddbb9fe949cf6d8f2bdf3bac548ad",
+          "bytes": 72313
+        },
+        "动作_v02/制作记录/离塔/预览/02-unclasp.jpg": {
+          "sha256": "f6499678ab4d104c9683047a83861f0e2634253a200e56a32d8dd2d8e5b83e20",
+          "bytes": 73163
+        },
+        "动作_v02/制作记录/离塔/预览/03-open.jpg": {
+          "sha256": "02f41952a3d47abb34906bf0e82f9a5e2d61e367ed993dbc2569b80e08e0fbc5",
+          "bytes": 63010
+        },
+        "动作_v02/制作记录/离塔/预览/04-moment.jpg": {
+          "sha256": "92da6ff64a6f83d697c773ffabc21caf94d8c5e2751bd87d60d135f8dc9a19c2",
+          "bytes": 60059
+        },
+        "动作_v02/制作记录/离塔/预览/05-thrust.jpg": {
+          "sha256": "54aa4519a4fe10373e3031a5705c79a756dd6faa694dc47f2aebca451bb86c56",
+          "bytes": 65538
+        },
+        "动作_v02/制作记录/离塔/预览/06-clear.jpg": {
+          "sha256": "65a702636b41d100a3bf44322b26990628c27bab3b4355a44ec2ccbaf0a4fc38",
+          "bytes": 61565
+        },
+        "动作_v02/制作记录/离塔/预览/07-exit.jpg": {
+          "sha256": "2c8d42bc7e409865fd0723e58c51204dbb1b9b0e7b633f8ba8503aa445e4df90",
+          "bytes": 53065
+        },
+        "动作_v02/制作记录/离塔/预览/08-wake.jpg": {
+          "sha256": "173d884db6bd7508d951feba9be597e9512fe7a34f60ca701abc09f2dcbcdfcd",
+          "bytes": 45067
+        },
+        "动作_v02/制作记录/离塔/预览/contact.jpg": {
+          "sha256": "68c06f4cc15e943ecde34ae67c0b3f6a4a1ef6b2ab3565ec1d19b95406fc31b5",
+          "bytes": 194395
+        },
+        "动作_v02/制作记录/离塔/预览/encode.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "动作_v02/制作记录/离塔/预览/ffmpeg-command.json": {
+          "sha256": "400ba5d690a1bffb6ee30ef780f28505c77ba3552bff64f0ed3e5dda4cc93c7f",
+          "bytes": 1209
+        },
+        "动作_v02/制作记录/离塔/预览/ffprobe.json": {
+          "sha256": "4a6ef8a106959ae221369298d2058474789067581505e9d9303a21bf862f711a",
+          "bytes": 3653
+        },
+        "动作_v02/制作记录/离塔/预览/sha256.txt": {
+          "sha256": "e0cd80de7993b1c5e8af36369e0e83e5e3330063834618d745685df69546ea96",
+          "bytes": 80
+        },
+        "动作_v02/制作记录/离塔/预览/source/01-C_-contact.jpg": {
+          "sha256": "24732aff6b50f294b096b9750780209d4733d8d12ff0dd4744ced44116e6429d",
+          "bytes": 107994
+        },
+        "动作_v02/制作记录/离塔/预览/source/source-report.json": {
+          "sha256": "ab05796ce78a007aa039c0a79407f2c7bc2b5917826cdb36664333be6bb4084d",
+          "bytes": 5937
+        },
+        "动作_v02/制作记录/离塔/预览/validation.json": {
+          "sha256": "d17770de50013c70737c68f6a6868eadccc4e073c0e068a53bfae27021240d7f",
+          "bytes": 4752
+        },
+        "动作_v02/制作记录/离塔/预览/validation.log": {
+          "sha256": "6e9450106c00af69e26b9274956db863a8611d932ced99a75555509ed0c40872",
+          "bytes": 704
+        },
+        "动作_v02/制作记录/离塔/预览/局部时序检查.json": {
+          "sha256": "fb092bebddd1df921c6787c496012b9a5a9871443225189a59480ba8220e7cec",
+          "bytes": 3548
+        },
+        "动作_v02/制作记录/离塔/预览/逐帧检查.json": {
+          "sha256": "eababc2aa2ccc05e661aa89fd358e97162a4cf0e1ded04a6f3d368b25468d15b",
+          "bytes": 4089
+        },
+        "动作_v02/制作记录/离塔_关节检查.json": {
+          "sha256": "d1833227e3450aae612d8d28f0b7cd6beb0cf53ec717a2c36649ea78fed6d4d3",
+          "bytes": 701
+        },
+        "动作_v02/制作记录/离塔_吃水检查.json": {
+          "sha256": "628c04e1602597119cb7c2cec5105e6cb255e99b96bf1d7d534e4c173a2cd1bd",
+          "bytes": 425
+        },
+        "动作_v02/制作记录/离塔_合翅检查.json": {
+          "sha256": "8c864aa8b19ef60a49e814cfb1056f17851569bb6fb998d6616e8f756df3642c",
+          "bytes": 74790
+        },
+        "动作_v02/制作记录/离塔_地块检查.json": {
+          "sha256": "57b812ae1726f55100c05f06d8b460ae765cbcc63f907b32233411e67373e861",
+          "bytes": 208
+        },
+        "动作_v02/制作记录/离塔_支点检查.json": {
+          "sha256": "358f41bd68de88b615dbdbb52dc93825e5994e66dc48806de0fff8c7efb5bf62",
+          "bytes": 2767
+        },
+        "动作_v02/制作记录/离塔_灯位检查.json": {
+          "sha256": "9cb647369be378cdb107e948d6ff9cd8c4b2d81fb4ee38b9d249e5b322e44ccd",
+          "bytes": 833
+        },
+        "动作_v02/制作记录/离塔_窗位检查.json": {
+          "sha256": "25f88a5ea05a1ecc2181ab80221dbd2b0b34a9ff2dfda25290bb7faf159181fb",
+          "bytes": 4986
+        },
+        "动作_v02/制作记录/离塔_翅膜检查.json": {
+          "sha256": "d7b70c985a505a49ca002c6c973292cecb903864f2eb1bc7c5db263d3a46cc00",
+          "bytes": 822
+        },
+        "动作_v02/制作记录/离塔_钩尖检查.json": {
+          "sha256": "cc0802cf4b70a3c7224e82f786678661e508b4307dcad1fb0d70ef495781ddbc",
+          "bytes": 616
+        },
+        "动作_v02/制作记录/试片放映检查.json": {
+          "sha256": "82ab6445ece4823d48aeafd0af63f7bda03e01fa5899d4ac9de2db8db9583083",
+          "bytes": 1149
+        },
+        "动作_v02/制作记录/音效时间表.json": {
+          "sha256": "66c9ccd4e8ff81b3b671dc520775710fd9492dbc8fd8723272dc958a25b61c4f",
+          "bytes": 11973
+        },
+        "动作_v02/制作记录/预览/01-drop.jpg": {
+          "sha256": "d63f402b704aafb1edc2e6de861e034532d906e606ca2cb0a85ad52382081a4e",
+          "bytes": 66530
+        },
+        "动作_v02/制作记录/预览/02-sill.jpg": {
+          "sha256": "7f35ca4802d5316dd32657b204e6bac067358a84c00ef04116776d3eadbd159a",
+          "bytes": 43737
+        },
+        "动作_v02/制作记录/预览/03-rack.jpg": {
+          "sha256": "053ea93d4af26102a90899712f873bce47a28586e8e90e3c4c7e66a40823d392",
+          "bytes": 67313
+        },
+        "动作_v02/制作记录/预览/04-touch.jpg": {
+          "sha256": "2c2c487d5fe818d4a01264cb7b9a1380df1ed48eefd2245342bc5396392be4c2",
+          "bytes": 58396
+        },
+        "动作_v02/制作记录/预览/05-clasp.jpg": {
+          "sha256": "ee0a9175c20c8ec4fd52ca70c2e7608ae349fff6900dd09222456395e2352909",
+          "bytes": 60076
+        },
+        "动作_v02/制作记录/预览/06-step.jpg": {
+          "sha256": "582157c896a5c2c07b98350206f1ee5f21fab89ddd5a9174f0bbcb79b4c8d4ef",
+          "bytes": 69236
+        },
+        "动作_v02/制作记录/预览/07-wide.jpg": {
+          "sha256": "4b4d5ccd021dbb421008cbece5e841f93a2b7b821fddaaad32becafe6c1bea2b",
+          "bytes": 80693
+        },
+        "动作_v02/制作记录/预览/08-release.jpg": {
+          "sha256": "0c5841d1d2ca79246dd95423e81a4c00bdce1b9b894fd7efa6b0abeff78ce025",
+          "bytes": 89441
+        },
+        "动作_v02/制作记录/预览/contact.jpg": {
+          "sha256": "9cfe5859d0372636fb0840b2c8c1e99ba895b4f2039016d80317a990842c81d4",
+          "bytes": 221138
+        },
+        "动作_v02/制作记录/预览/encode.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "动作_v02/制作记录/预览/ffmpeg-command.json": {
+          "sha256": "acf5501e6aee43bc68a9487e5418ce60095750db0d4481e90b7ed3631af6c9d8",
+          "bytes": 1214
+        },
+        "动作_v02/制作记录/预览/ffprobe.json": {
+          "sha256": "36daa52105ab34f2c704b7dcec191ad7b164af8c9c0d7157bb8da8e819209a5e",
+          "bytes": 3658
+        },
+        "动作_v02/制作记录/预览/sha256.txt": {
+          "sha256": "327bf75c2eccc453141a3538a4a28afb74c95aa8ff6e1b1ad381d728fd381dbe",
+          "bytes": 78
+        },
+        "动作_v02/制作记录/预览/source/01--contact.jpg": {
+          "sha256": "8fee84ffc94abad2cf9c06fa089a8e04e57355b47f730e331c922fea8f60907b",
+          "bytes": 118852
+        },
+        "动作_v02/制作记录/预览/source/source-report.json": {
+          "sha256": "0ba213fab836f8faa327291e29f6b71a2803b030b4566db5175af2c112f6c374",
+          "bytes": 5940
+        },
+        "动作_v02/制作记录/预览/validation.json": {
+          "sha256": "fa53dfb70cb27a14ffd90425a21695198700d0ea17ccacdc46369a27c7c81240",
+          "bytes": 4755
+        },
+        "动作_v02/制作记录/预览/validation.log": {
+          "sha256": "2db5bc55cb3c89afa0529e091c8ff5ad43c1f3b8ef8ea85c25854ff5cdb84d7a",
+          "bytes": 691
+        },
+        "动作_v02/制作记录/预览/局部时序检查.json": {
+          "sha256": "bb1a15d36012c49044535402ce5fdf179e2812c160d233c983a2b5fa529b5d9e",
+          "bytes": 3554
+        },
+        "动作_v02/制作记录/预览/逐帧检查.json": {
+          "sha256": "b120161b78bc5f7fb199e8ca607236ba124153bd5151183ac41d87b9ab792f61",
+          "bytes": 4031
+        },
+        "动作_v02/制作记录/高清样帧/六月雪_全景.png": {
+          "sha256": "3b33f3e1ab2dc2a8cac8fff852ee00b0beda4456fbdf615642457c5005c7e449",
+          "bytes": 10401305
+        },
+        "动作_v02/制作记录/高清样帧/六月雪_前足扣楼.png": {
+          "sha256": "bb7c7006e9afe1d4ba0ae5f9fa9df7784c42c1a1a5af07003215322723c4ff2a",
+          "bytes": 9987518
+        },
+        "动作_v02/制作记录/高清样帧/六月雪_西塔窗内与双钩.png": {
+          "sha256": "38d7ce1548f0cd29007534f3249796a99eb1b134bd1eea8610ab52e735cfcf9b",
+          "bytes": 9785298
+        },
+        "动作_v02/制作记录/高清样帧/对视_复眼.png": {
+          "sha256": "a0f847d8bc1d53bce27764f509ce810029adc281b0c83ad87cea9d149cc109d7",
+          "bytes": 10328642
+        },
+        "动作_v02/制作记录/高清样帧/对视_翅脉穿过眼斑.png": {
+          "sha256": "2053415a6a15ed7e1d6fd48832a4e6a58e44519c3f5887b9afa5b92272c054c9",
+          "bytes": 10026019
+        },
+        "动作_v02/制作记录/高清样帧/离塔_双塔与渡轮.png": {
+          "sha256": "c507af18bd8d12ea0bb29ac5e6ed589d1dafb1c98eead2bf6c0c52f53bdfcc63",
+          "bytes": 10208065
+        },
+        "动作_v02/制作记录/高清样帧/离塔_越过江堤.png": {
+          "sha256": "ae8c3738de05f0182ee28f2722e56b5f9237497e9859f9fca85f4e043934aa55",
+          "bytes": 9952899
+        },
+        "动作_v02/制作记录/SHA256SUMS.txt": {
+          "sha256": "c2b1e4f7f0dce77657f768d2b455c1bdfc37c666422c23810c6536c0000467da",
+          "bytes": 9722
+        },
+        "动作_v02/制作记录/交付核验.json": {
+          "sha256": "4194eaa1f58c1fe5abf35e5a9b7aa84f4903c3c85884bf24060dee0f8b9a9c4b",
+          "bytes": 18335
+        }
+      }
+    }
+  ]
+}
