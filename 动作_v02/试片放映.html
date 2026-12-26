@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>白蛾 · 同机位放映</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;--sky:#b2d7ec;--muted:#8fa1ad;--gold:#ecc08a;--border:#23323e;--surface:#0d151c;--ink:#f2f7f9}
+body{margin:0;background:#080e13;color:var(--ink);font:14px/1.5 "Segoe UI","Microsoft YaHei",sans-serif}button,a{font:inherit;border:0;color:inherit;background:none;border-radius:6px;padding:7px 13px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;text-decoration:none;white-space:nowrap}
+button:hover,a:hover{background:#293743}button:focus-visible,a:focus-visible,input:focus-visible{outline-offset:3px;outline:2px solid var(--gold)}
+button[aria-pressed="true"]{color:#ebf6fd;background:#293c4a}
+header,.tools,.viewer,.views,.transport,.rail,.footer,nav,.modes,.count{display:flex;align-items:center}
+header{justify-content:space-between;max-width:1350px;margin:auto;height:72px;padding:0 32px;border-bottom:1px solid var(--border)}
+.brand{display:flex;align-items:baseline;gap:18px}.brand b{font-size:23px;letter-spacing:.2em;font-family:"Noto Serif CJK SC",SimSun,serif}.brand span{letter-spacing:.23em;color:var(--muted);font-size:12px}
+nav{gap:5px}nav button{gap:8px}nav em{font-size:10px;font-style:normal;color:var(--gold);font-variant-numeric:tabular-nums}.source{color:var(--sky);border:1px solid var(--border);font-size:13px}
+main{margin:0 auto;width:min(1260px,100%);padding:0 30px 15px}.tools{justify-content:space-between;gap:12px;padding:12px 0}.modes{padding:3px;border:1px solid var(--border);border-radius:8px;gap:2px;font-size:13px}.tools .modes button{padding:4px 11px}
+.technical{color:var(--muted);font-size:12px;letter-spacing:.06em}
+.viewer{position:relative;margin:auto;background:#04080b;justify-content:center;border:1px solid #1b2731;overflow:hidden;min-height:248px;height:max(330px,calc(100svh - 295px));max-height:1200px}
+.views{position:relative;justify-content:center;height:100%;width:100%;gap:2px}
+.side{position:relative;overflow:hidden;aspect-ratio:9/16;height:100%;max-width:calc(50% - 1px);max-height:100%;display:flex;align-items:center;justify-content:center}
+video{display:block;max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain}
+.label{position:absolute;top:12px;left:13px;color:#f7f9fd;display:flex;align-items:center;gap:6px;background:#080e13aa;padding:3px 9px;border:1px solid #abccd320;border-radius:4px;font-size:12px;pointer-events:none;z-index:1}
+.label:before{content:"";width:5px;height:5px;background:var(--gold);border-radius:2px}.modern .label:before{background:var(--sky)}
+.modern .label{left:auto;right:13px}.viewer[data-mode="only"] .original{display:none}.viewer[data-mode="only"] .modern{max-width:100%}.viewer[data-mode="wipe"] .views{width:auto;aspect-ratio:9/16;max-width:100%}
+.viewer[data-mode="wipe"] .side{position:absolute;inset:0;max-width:none;width:100%}
+.viewer[data-mode="wipe"] .modern{clip-path:inset(0 0 0 var(--x,50%))}
+.viewer:not([data-mode="wipe"]) .wipe{display:none}.wipe{position:absolute;inset:0;z-index:3;touch-action:none;cursor:ew-resize}
+.wipe:before,.wipe:after{content:"";position:absolute;left:var(--x,50%);top:0;background:#d2dfebcf;width:1px;height:100%}
+.wipe:after{content:"↔";top:50%;width:34px;height:34px;line-height:32px;text-align:center;border:1px solid #bcd6e6;color:#fff;background:#0e1820cc;transform:translate(-50%,-50%);border-radius:50%;font-size:18px}
+input{accent-color:#bddced}.rail{padding:10px 0 2px;gap:14px}.rail input{flex:1;min-width:10px;height:20px;margin:0;cursor:pointer}
+.count{font:12px/1 "Consolas",monospace;letter-spacing:.05em;color:#a5bac8;gap:3px}
+.transport{justify-content:space-between;gap:10px;flex-wrap:wrap}.play{background:#c8dfeb;color:#112334;font-weight:650;padding:7px 23px}.play:hover{background:white}.switch{display:flex;gap:3px}
+.key{display:flex;gap:2px;flex-wrap:wrap}.key button{font-size:13px;padding-inline:10px}.key button:hover{color:white}.key button.active{color:#edd1a9;background:#392e227a}.key time{font:11px "Consolas",monospace;color:#ac977a;margin-right:7px}
+.footer{justify-content:space-between;font-size:12px;color:var(--muted);margin-top:12px;gap:10px}.warn{color:#e7b472;padding:18px;text-align:center}.hint{color:#c4d9e6}
+@media(max-width:860px){header{padding-inline:16px}main{padding-inline:16px}.brand span,.technical,.shortcuts{display:none}.tools{justify-content:center}.viewer{height:calc(100svh - 318px)}.viewer[data-mode="side"]{height:min(84vw,calc(100svh - 307px));min-height:212px}.transport{justify-content:center;gap:8px 24px}.key{order:5;width:100%;justify-content:center;margin:2px auto}.footer{justify-content:center}.label{padding:2px 6px;font-size:11px;top:8px;left:8px}.modern .label{right:8px}}
+@media(max-width:565px){header{flex-wrap:wrap;height:auto;gap:10px;padding-top:12px;padding-bottom:9px}.brand b{font-size:19px}nav{order:4;width:100%;justify-content:center;gap:5px}nav button{flex:1;font-size:14px}.source{padding:4px 11px}.viewer{height:calc(100svh - 334px)}.tools{padding:9px 0}.rail{gap:8px}.key button{font-size:12px;padding:6px 7px}.key time{margin-right:5px}.modes{font-size:12px}.modes button{padding:6px 11px}.footer{margin-top:5px}.switch button{padding:7px 11px}.switch .play{padding-inline:19px}.key{gap:1px}.count{font-size:11px}.fps{display:none}}
+@media(max-width:470px){
+ .tools{gap:0}#subtitle{display:none}
+ .key{justify-content:space-between;flex-wrap:nowrap}
+ .key button{display:grid;place-items:center;gap:4px;min-width:0;flex:1;padding:7px 1px;font-size:12px}
+ .key time{display:block;margin:0;font-size:10px}
+ .viewer[data-mode="side"]{height:min(calc((100vw - 36px)*8/9 + 2px),calc(100svh - 290px))}
+ .footer{padding-bottom:5px;line-height:1.5}
+}
+@media(max-width:420px){.transport{gap:4px 8px}.transport .modes button{padding:6px 8px}}
+@media(max-width:350px){.transport .modes button{padding:5px 6px}
+ .modes button{padding:5px 7px}.transport{gap:4px 9px}.switch button{padding:6px 8px}
+ .switch .play{padding-inline:12px}nav button{font-size:13px;padding-inline:6px}
+}
+@media(min-width:861px) and (max-height:740px){
+ header{height:56px}.tools{padding:8px 0}.viewer{height:max(265px,calc(100svh - 233px))}
+ .footer{margin-top:7px}.key button{font-size:12px;padding-inline:5px}
+}
+.viewer:fullscreen{width:100vw;height:100vh;max-height:none;margin:0 auto;border:0}
+</style></head><body>
+<header><div class="brand"><b>白蛾</b><span>同机位放映</span></div>
+<nav aria-label="影片"><button data-film="A"><em>01</em>六月雪</button><button data-film="B"><em>02</em>对视</button><button data-film="C"><em>03</em>离塔</button></nav>
+<a class="source" href="#" target="_blank" rel="noopener">单独打开新版 ↗</a></header>
+<main><section class="tools"><span id="subtitle"></span>
+<div class="modes" aria-label="对照方式"><button data-view="side">并排看</button><button data-view="wipe">拖动对照</button><button data-view="only">只看新版</button></div>
+<span class="technical">1080 × 1920　·　24 fps</span></section>
+<div class="viewer" data-mode="side"><div class="views">
+<div class="side original"><video id="old" playsinline muted preload="auto"></video><span class="label">原版</span></div>
+<div class="side modern"><video id="new" playsinline preload="auto"></video><span class="label">新版</span></div>
+<div class="wipe" role="slider" tabindex="0" aria-label="对照分界线" aria-valuemin="2" aria-valuemax="98" aria-valuenow="50"></div></div></div>
+<div class="warn" role="status" hidden></div>
+<div class="rail"><span class="count" id="now">00:00.00</span><input aria-label="逐帧定位" type="range" id="pos" value="0" min="0" max="575" step="1">
+<span class="count" id="end">00:24</span></div>
+<div class="transport">
+<div class="switch"><button id="prev" aria-label="向前一帧" title="向前一帧">◀Ⅰ</button><button class="play" id="toggle">播放</button><button id="next" aria-label="向后一帧" title="向后一帧">Ⅰ▶</button></div>
+<div class="key" aria-label="镜头定位"></div>
+<div class="modes"><button id="repeat" title="循环当前动作" aria-label="循环当前动作" aria-pressed="false">循环</button><button id="rate" aria-pressed="false">半速</button><button id="muted" aria-pressed="false" title="仅播放新版原声">静音</button></div>
+</div><div class="footer"><span class="hint" id="hint"></span><span class="shortcuts">空格 播放和暂停　·　← → 逐帧　·　双击画面 全屏</span></div></main>
+<script>
+(()=>{
+'use strict';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const old=$('#old'),cur=$('#new'),pair=[old,cur],screen=$('.viewer'),slider=$('#pos'),play=$('#toggle'),rate=$('#rate'),silent=$('#muted'),wipe=$('.wipe'),message=$('.warn');
+const projects={
+A:['六月雪',24,'设备层露台',[[0,'倒影'],[4.22,'楼间'],[6.63,'扣爪'],[15.33,'转头'],[17.76,'扑翅']],'两根爪尖碰到楼沿就一起扣住。连续扑翅时，双脚仍压在塔顶。'],
+B:['对视',18,'临江列车',[[0,'眼斑'],[2.1,'写字楼'],[6.25,'住宅'],[10.94,'触角'],[12.66,'对视']],'看车窗外楼面擦过的纵深。触角先探出，复眼转过来，肩部再跟上。'],
+C:['离塔',24,'对岸江堤',[[0,'江岸'],[3.14,'松爪'],[7.1,'合翅'],[11.1,'起飞'],[16.43,'过顶'],[17.91,'风浪']],'两只前足先后松开。白蛾飞过头顶，风声和碎浪才到江边。']};
+let code='A',fps=24,frame=0,n=576,speed=1,moving=false,generation=0,wipePos=50,epoch=0,view='side';
+let marks=[],raf=0,looping=false,loopAt=0,until=0;
+const status=(o,v)=>o.setAttribute('aria-pressed',String(v));
+const pad=x=>String(x).padStart(2,'0');
+const clock=(f,partial=false)=>pad(Math.floor(f/1440))+':'+pad(Math.floor(f/24)%60)+(partial?'.'+pad(Math.floor(100*(f%24)/24)):'');
+function renderUI(f){
+  frame=Math.max(0,Math.min(n-1,f));slider.value=frame;
+  $('#now').textContent=clock(frame,true);
+  marks.forEach((a,i)=>a.classList.toggle('active',frame>=a.t&&(i===marks.length-1||frame<marks[i+1].t)));
+}
+function windowFor(f){
+  let j=0;
+  for(let k=1;k<marks.length;k++)if(f>=marks[k].t)j=k;
+  loopAt=marks[j].t;until=marks[j+1]?.t||n;
+  if(code==='A'&&j===2){
+    const split=Math.round(8.89*fps);
+    if(f<split)until=split;
+    else loopAt=split;
+  }
+}
+function setLoop(on){
+  looping=on;status($('#repeat'),on);
+  if(on)windowFor(frame);
+}
+function stop(){
+  generation++;moving=false;cancelAnimationFrame(raf);pair.forEach(v=>v.pause());play.textContent='播放';
+}
+function seek(f,go=false){
+  stop();renderUI(Math.round(f));
+  if(looping&&(frame<loopAt||frame>=until))windowFor(frame);
+  for(const v of pair)if(!v.error)v.currentTime=(frame+.14)/fps;
+  if(go)start();
+}
+function error(text){
+  message.textContent=text;message.hidden=false;
+}
+function sync(){
+  if(!moving)return;
+  if(looping&&!cur.seeking&&(cur.ended||cur.currentTime*fps>=until)){seek(loopAt,true);return}
+  if(cur.ended){stop();seek(n-1);return}
+  const fc=Math.floor(cur.currentTime*fps+.0001);
+  if(fc!==frame)renderUI(fc);
+  if(!old.error&&!old.seeking&&!cur.seeking&&!cur.paused&&!old.paused){
+     const gap=cur.currentTime-old.currentTime;
+     if(Math.abs(gap)>.058){old.currentTime=cur.currentTime;old.playbackRate=speed}
+     else old.playbackRate=speed*(1+Math.max(-.042,Math.min(.042,gap*.75)));
+  }
+  raf=requestAnimationFrame(sync)
+}
+async function start(){
+  if(moving)return;
+  if(cur.error){error('找不到新版影片，请保持放映页与成片文件夹的相对位置。');return}
+  if(frame===n-1)seek(looping?loopAt:0);
+  const task=++generation;
+  if(!old.error&&Math.abs(old.currentTime-cur.currentTime)>.016)old.currentTime=cur.currentTime;
+  for(const v of pair)v.playbackRate=speed;
+  moving=true;play.textContent='暂停';
+  const a=cur.play(),b=old.error?Promise.resolve():old.play().catch(()=>{});
+  try{await Promise.all([a,b]);if(generation===task)sync()}
+  catch(e){if(generation===task){stop();error('未能开始播放，请点右上角直接打开视频。')}}
+}
+function toggle(){if(moving){stop();seek(frame)}else start()}
+function setView(v){
+  view=v;screen.dataset.mode=v;$$('[data-view]').forEach(o=>status(o,o.dataset.view===v));
+  wipe.tabIndex=v==='wipe'?0:-1
+}
+function setFilm(c){
+  stop();setLoop(false);epoch++;code=c;old.muted=true;
+  const data=projects[c],title=data[0],isDemo=location.search.includes('proof');
+  n=data[1]*fps;slider.max=n-1;message.hidden=true;
+  $('.technical').textContent=isDemo?'右侧为低清预演　·　24 fps':'1080 × 1920　·　24 fps';
+  $('.modern .label').textContent=isDemo?'新版预演':'新版';
+  const path=isDemo?'工作/'+(c==='A'?'':c+'_')+'预演.mp4':'成片/'+title+'_1080p.mp4';
+  cur.src=path;old.src='../成片/'+title+'_1080p.mp4';
+  for(const v of pair){v.playbackRate=speed;v.load()}
+  $('.source').href=path;$('#end').textContent=clock(n);
+  $('#subtitle').textContent=title+'　·　'+data[2];$('#hint').textContent=data[4];
+  document.title=title+' · 白蛾同机位放映';
+  $$('[data-film]').forEach(o=>status(o,o.dataset.film===c));
+  marks=[];$('.key').replaceChildren();
+  for(const [t,name] of data[3]){
+     const a=document.createElement('button'),k=document.createElement('time');
+     a.t=Math.round(t*fps);k.textContent=clock(a.t);
+     a.append(k,document.createTextNode(name));a.addEventListener('click',()=>seek(a.t,moving));
+     marks.push(a);$('.key').append(a)
+  }
+  renderUI(0);
+}
+play.onclick=toggle;slider.oninput=()=>seek(Number(slider.value));
+$('#prev').onclick=()=>seek(frame-1);$('#next').onclick=()=>seek(frame+1);
+$('#repeat').onclick=()=>{
+   setLoop(!looping);
+   if(looping&&!moving)seek(loopAt,true);
+};
+rate.onclick=()=>{speed=speed===1?.5:1;status(rate,speed!==1);pair.forEach(v=>v.playbackRate=speed)};
+silent.onclick=()=>{cur.muted=!cur.muted;status(silent,cur.muted);silent.textContent=cur.muted?'有声':'静音';silent.title=cur.muted?'打开新版声音':'仅播放新版原声'};
+old.onerror=()=>{if(!old.error)return;setView('only');error('原版影片不可用，已切到新版。')};
+cur.onerror=()=>{if(!cur.error)return;stop();error('未找到新版影片，请检查旁边的成片文件夹。')};
+cur.onended=()=>{if(!cur.ended)return;if(looping&&moving){seek(loopAt,true);return}stop();seek(n-1)};
+$$('[data-view]').forEach(o=>o.onclick=()=>setView(o.dataset.view));
+$$('[data-film]').forEach(o=>o.onclick=()=>setFilm(o.dataset.film));
+function divider(v){wipePos=Math.max(2,Math.min(98,v));screen.style.setProperty('--x',wipePos+'%');wipe.setAttribute('aria-valuenow',Math.round(wipePos))}
+function slide(e){let r=wipe.getBoundingClientRect();divider(100*(e.clientX-r.left)/r.width)}
+wipe.onpointerdown=e=>{wipe.setPointerCapture(e.pointerId);slide(e)};
+wipe.onpointermove=e=>{if(wipe.hasPointerCapture(e.pointerId))slide(e)};
+wipe.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.stopPropagation();e.preventDefault();divider(wipePos+(e.key==='ArrowLeft'?-2:2))}};
+let clickTimer;
+screen.onclick=e=>{if(view==='wipe')return;clearTimeout(clickTimer);clickTimer=setTimeout(toggle,215)};
+screen.ondblclick=async ()=>{clearTimeout(clickTimer);try{if(document.fullscreenElement)await document.exitFullscreen();else await screen.requestFullscreen()}catch{}};
+document.onkeydown=e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||e.target.tagName==='INPUT')return;
+ if(e.code==='Space'){e.preventDefault();toggle()}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(frame+(e.key==='ArrowLeft'?-1:1))}
+};
+const slug=location.hash.slice(1).toUpperCase();
+setView(innerWidth<600?'wipe':'side');setFilm(['A','B','C'].includes(slug)?slug:'A');
+})();
+</script></body></html>

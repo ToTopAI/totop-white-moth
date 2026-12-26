@@ -1,0 +1,167 @@
+[
+  {
+    "asset": "v01-Summer-Snow.blend",
+    "objects": 1221,
+    "frames": [
+      1,
+      576
+    ],
+    "fps": 24,
+    "packed": [
+      "curtainglass.png",
+      "housing.png",
+      "Ivory.png",
+      "Nocturne.png"
+    ]
+  },
+  {
+    "asset": "v01-The-False-Eye.blend",
+    "objects": 1055,
+    "frames": [
+      1,
+      432
+    ],
+    "fps": 24,
+    "packed": [
+      "curtainglass.png",
+      "housing.png",
+      "Ivory.png",
+      "Nocturne.png"
+    ]
+  },
+  {
+    "asset": "v01-White-Moth-Rig.blend",
+    "objects": 857,
+    "frames": [
+      1,
+      576
+    ],
+    "fps": 24,
+    "packed": [
+      "Ivory.png"
+    ]
+  },
+  {
+    "asset": "v01-Liftoff.blend",
+    "objects": 1127,
+    "frames": [
+      1,
+      576
+    ],
+    "fps": 24,
+    "packed": [
+      "curtainglass.png",
+      "housing.png",
+      "Ivory.png",
+      "Nocturne.png"
+    ]
+  },
+  {
+    "asset": "v02-Summer-Snow.blend",
+    "objects": 1752,
+    "frames": [
+      1,
+      576
+    ],
+    "fps": 24,
+    "packed": [
+      "curtainglass.png",
+      "housing.png",
+      "Ivory.png",
+      "Nocturne.png",
+      "rooms.png"
+    ]
+  },
+  {
+    "asset": "v02-The-False-Eye.blend",
+    "objects": 1446,
+    "frames": [
+      1,
+      432
+    ],
+    "fps": 24,
+    "packed": [
+      "curtainglass.png",
+      "housing.png",
+      "Ivory.png",
+      "Nocturne.png",
+      "rooms.png"
+    ]
+  },
+  {
+    "asset": "v02-White-Moth-Rig.blend",
+    "objects": 904,
+    "frames": [
+      1,
+      576
+    ],
+    "fps": 24,
+    "packed": [
+      "Ivory.png"
+    ]
+  },
+  {
+    "asset": "v02-Liftoff.blend",
+    "objects": 1809,
+    "frames": [
+      1,
+      576
+    ],
+    "fps": 24,
+    "packed": [
+      "curtainglass.png",
+      "housing.png",
+      "Ivory.png",
+      "Nocturne.png",
+      "rooms.png"
+    ]
+  },
+  {
+    "asset": "study-Summer-Snow.blend",
+    "objects": 1751,
+    "frames": [
+      1,
+      576
+    ],
+    "fps": 24,
+    "packed": [
+      "curtainglass.png",
+      "housing.png",
+      "Ivory.png",
+      "Nocturne.png",
+      "rooms.png"
+    ]
+  },
+  {
+    "asset": "study-The-False-Eye.blend",
+    "objects": 1445,
+    "frames": [
+      1,
+      432
+    ],
+    "fps": 24,
+    "packed": [
+      "curtainglass.png",
+      "housing.png",
+      "Ivory.png",
+      "Nocturne.png",
+      "rooms.png"
+    ]
+  },
+  {
+    "asset": "study-Liftoff.blend",
+    "objects": 1808,
+    "frames": [
+      1,
+      576
+    ],
+    "fps": 24,
+    "packed": [
+      "curtainglass.png",
+      "housing.png",
+      "Ivory.png",
+      "Nocturne.png",
+      "rooms.png"
+    ]
+  }
+]

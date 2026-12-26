@@ -1,0 +1,8 @@
+* -text
+*.png binary
+*.jpg binary
+*.blend binary
+*.mp4 binary
+*.wav binary
+*.dat binary
+*.zip binary
