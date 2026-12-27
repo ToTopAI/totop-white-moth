@@ -1,0 +1,27 @@
+00:00.610  blend            | Read blend: ".\..\动作_v02\三维工程\六月雪.blend"
+[  0.33] Rig validated j 432 [119.01 928.32 114.  ]
+[  0.46] Rig validated j 476 [121.94 914.25 122.15]
+[  0.58] Rig validated j 520 [125.21 922.08 101.61]
+[  0.70] Rig validated j 575 [123.1  900.57 120.82]
+00:03.313  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[  0.79] Rendering with [('NVIDIA GeForce RTX 4070 Laptop GPU', 'OPTIX')]
+00:08.594  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\look\j0521.exr'
+[  6.19] finished j0521.exr 5.4 s 9332079
+00:12.328  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\look\j0507.exr'
+[  9.93] finished j0507.exr 3.64 s 9481960
+00:15.672  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\look\j0468.exr'
+[ 13.25] finished j0468.exr 3.23 s 9102272
+[ 13.65] Rig validated k 432 [115.01 916.5   90.97]
+[ 13.78] Rig validated k 476 [117.76 900.92 100.42]
+[ 13.90] Rig validated k 520 [122.3  912.06  77.07]
+[ 14.03] Rig validated k 575 [119.02 887.82  98.58]
+[ 14.03] Rendering with [('NVIDIA GeForce RTX 4070 Laptop GPU', 'OPTIX')]
+00:20.922  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\look\k0521.exr'
+[ 18.52] finished k0521.exr 4.35 s 9331510
+00:24.766  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\look\k0507.exr'
+[ 22.35] finished k0507.exr 3.74 s 9481800
+00:28.547  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\look\k0468.exr'
+[ 26.18] finished k0468.exr 3.74 s 9109473
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

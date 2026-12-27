@@ -19,3 +19,11 @@ Thumbs.db
 **/成片/
 **/三维工程/声音/
 .release-cache/
+
+# Restored v2.1.0 media and the local Python runtime
+/六月雪_圣诞新剪/**/*.png
+/六月雪_圣诞新剪/**/*.jpg
+/六月雪_圣诞新剪/**/*.npz
+/六月雪_圣诞新剪/**/*.m4a
+/六月雪_圣诞新剪/**/*.nut
+/六月雪_圣诞新剪/**/packages/

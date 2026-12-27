@@ -1,0 +1,68 @@
+$ ffmpeg -version
+$ ffmpeg -hide_banner -h full
+$ ffmpeg -hide_banner -y -i '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\release.nut' -i '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\flight.nut' -filter_complex_script '.\圣诞夜景\原声开场版\前足修正\飞行动作\filtergraphs\draft-flight.ffgraph' -map '[vout]' -c:v libx264 -preset veryfast -crf 17 -profile:v high -level:v 4.2 -g 48 -keyint_min 12 -force_key_frames 0,1.9583333333,3.2916666667,5.25,7.2083333333 -bf 3 -threads 10 -x264-params aq-mode=3:aq-strength=0.88:deblock=-1,-1:psy-rd=1.0,0.04 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -video_track_timescale 24000 -maxrate 30M -bufsize 48M -map_metadata -1 -map_chapters -1 -pix_fmt yuv420p -r 24 -movflags +faststart '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\.draft-flight-candidate-b70bdfb609c24e0db641c13ceb40f1e6.mp4'
+-filter_complex_script is deprecated, use -/filter_complex .\圣诞夜景\原声开场版\前足修正\飞行动作\filtergraphs\draft-flight.ffgraph instead
+Input #0, nut, from '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\release.nut':
+  Metadata:
+    encoder         : Lavf63.1.102
+  Duration: 00:00:00.96, start: 0.000000, bitrate: 351622 kb/s
+  Stream #0:0: Video: ffv1 (FFV1 / 0x31564646), bgr0, 1080x1920, 24 fps, 24 tbr, 49152 tbn
+Input #1, nut, from '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\flight.nut':
+  Metadata:
+    encoder         : Lavf63.1.102
+  Duration: 00:00:07.46, start: 0.000000, bitrate: 338769 kb/s
+  Stream #1:0: Video: ffv1 (FFV1 / 0x31564646), bgr0, 1080x1920, 24 fps, 24 tbr, 49152 tbn
+Stream mapping:
+  Stream #0:0 (ffv1) -> settb:default
+  Stream #1:0 (ffv1) -> trim:default
+  setparams:default -> Stream #0:0 (libx264)
+Press [q] to stop, [?] for help
+[libx264 @ 000002c4232c6180] using SAR=1/1
+[libx264 @ 000002c4232c6180] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000002c4232c6180] profile High, level 4.2, 4:2:0, 8-bit
+[libx264 @ 000002c4232c6180] 264 - core 164 r3192 c24e06c - H.264/MPEG-4 AVC codec - Copyleft 2003-2024 - http://www.videolan.org/x264.html - options: cabac=1 ref=1 deblock=1:-1:-1 analyse=0x3:0x113 me=hex subme=2 psy=1 psy_rd=1.00:0.04 mixed_ref=0 me_range=16 chroma_me=1 trellis=0 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=0 threads=10 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=48 keyint_min=12 scenecut=40 intra_refresh=0 rc_lookahead=10 rc=crf mbtree=1 crf=17.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 vbv_maxrate=30000 vbv_bufsize=48000 crf_max=0.0 nal_hrd=none filler=0 ip_ratio=1.40 aq=3:0.88
+Output #0, mp4, to '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\.draft-flight-candidate-b70bdfb609c24e0db641c13ceb40f1e6.mp4':
+  Metadata:
+    encoder         : Lavf61.7.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 540x960 [SAR 1:1 DAR 9:16], q=2-31, 24 fps, 24k tbn
+      Metadata:
+        encoder         : Lavc61.19.100 libx264
+      Side data:
+        cpb: bitrate max/min/avg: 30000000/0/0 buffer size: 48000000 vbv_delay: N/A
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A    
+frame=   23 fps= 22 q=22.0 size=     768KiB time=00:00:00.87 bitrate=7190.7kbits/s speed=0.853x    
+frame=   61 fps= 39 q=22.0 size=    2560KiB time=00:00:02.45 bitrate=8530.9kbits/s speed=1.59x    
+frame=   98 fps= 48 q=22.0 size=    4352KiB time=00:00:04.00 bitrate=8913.0kbits/s speed=1.95x    
+frame=  134 fps= 52 q=22.0 size=    6144KiB time=00:00:05.50 bitrate=9151.3kbits/s speed=2.13x    
+[mp4 @ 000002c42315bc40] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 000002c423152a80] video:9083KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.032619%
+frame=  180 fps= 62 q=-1.0 Lsize=    9086KiB time=00:00:07.41 bitrate=10036.2kbits/s speed=2.54x    
+[libx264 @ 000002c4232c6180] frame I:5     Avg QP:16.81  size:102161
+[libx264 @ 000002c4232c6180] frame P:61    Avg QP:19.32  size: 66249
+[libx264 @ 000002c4232c6180] frame B:114   Avg QP:20.40  size: 41655
+[libx264 @ 000002c4232c6180] consecutive B-frames: 14.4%  2.2%  3.3% 80.0%
+[libx264 @ 000002c4232c6180] mb I  I16..4:  4.8%  9.1% 86.1%
+[libx264 @ 000002c4232c6180] mb P  I16..4:  5.1%  9.0% 30.0%  P16..4: 15.5% 15.8% 24.2%  0.0%  0.0%    skip: 0.3%
+[libx264 @ 000002c4232c6180] mb B  I16..4:  1.5%  1.8%  2.6%  B16..8: 23.6% 24.1% 17.7%  direct:24.1%  skip: 4.6%  L0:25.2% L1:26.5% BI:48.3%
+[libx264 @ 000002c4232c6180] 8x8 transform intra:20.7% inter:18.0%
+[libx264 @ 000002c4232c6180] coded y,uvDC,uvAC intra: 93.5% 60.3% 27.7% inter: 70.7% 21.3% 2.3%
+[libx264 @ 000002c4232c6180] i16 v,h,dc,p: 14% 18% 44% 24%
+[libx264 @ 000002c4232c6180] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  9% 32% 24%  5%  5%  4%  8%  4%  9%
+[libx264 @ 000002c4232c6180] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 24% 16%  7%  9%  7% 10%  6% 10%
+[libx264 @ 000002c4232c6180] i8c dc,h,v,p: 54% 26% 16%  5%
+[libx264 @ 000002c4232c6180] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 000002c4232c6180] kb/s:9920.67
+$ ffprobe -v error -show_format -show_streams -show_chapters -of json '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\.draft-flight-candidate-b70bdfb609c24e0db641c13ceb40f1e6.mp4'
+$ ffmpeg -hide_banner -v error -xerror -i '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\.draft-flight-candidate-b70bdfb609c24e0db641c13ceb40f1e6.mp4' -map 0:v -map '0:a?' -f null -
+PASS  video_streams
+PASS  audio_streams
+PASS  width
+PASS  height
+PASS  duration
+PASS  fps
+PASS  video_codec
+PASS  video_profile
+PASS  pixel_format
+PASS  full_decode
+Validation report: .\圣诞夜景\原声开场版\前足修正\飞行动作\review\draft-flight\validation.json
+Promoted validated output: .\圣诞夜景\原声开场版\前足修正\飞行动作\work\draft-flight.mp4

@@ -1,0 +1,19 @@
+{
+  "take": "glide",
+  "frames": [
+    303,
+    439
+  ],
+  "frame_and_subframe_positions": 273,
+  "max_arm_vertex_error_m": 0.00043345879903615854,
+  "max_foreleg_segment_length_change_m": 0.00038508889375066246,
+  "other_left_and_mid_max_error_m": 0.0004930855905778969,
+  "first_frame_finger_displacement_from_same_release_m": 0.00018015551111967194,
+  "hook_spread_first_m": 72.86459120938775,
+  "hook_spread_end_m": 38.76833181026687,
+  "last_visible_endpoint_frame": 432.5,
+  "max_lens_y_of_claws_at_last_sample_px": -212.26736784853392,
+  "max_single_frame_2d_motion_px": 43.936367312260536,
+  "maximum_displacement_after_blend_m": 5.237758159637451e-05,
+  "foreleg_change_outside_fingers_px": 0.0
+}

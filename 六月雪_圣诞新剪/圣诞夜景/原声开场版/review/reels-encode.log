@@ -1,0 +1,142 @@
+$ ffmpeg -version
+$ ffmpeg -hide_banner -h full
+$ ffmpeg -hide_banner -y -i '.\圣诞夜景\原声开场版\work\lead.nut' -i '.\圣诞夜景\原声开场版\work\christmas.nut' -i '.\圣诞夜景\原声开场版\work\mix.wav' -filter_complex_script '.\圣诞夜景\原声开场版\filtergraphs\reels.ffgraph' -map '[vout]' -map '[aout]' -c:v libx264 -preset slow -crf 14.5 -profile:v high -level:v 4.2 -g 48 -keyint_min 12 -force_key_frames 1.5,3.0,7.5 -bf 3 -threads 10 -x264-params aq-mode=3:aq-strength=0.88:deblock=-1,-1:psy-rd=1.0,0.04 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -video_track_timescale 24000 -maxrate 30M -bufsize 48M -map_metadata -1 -map_chapters -1 -pix_fmt yuv420p -r 24 -c:a aac -b:a 256k -ac 2 -ar 48000 -movflags +faststart '.\圣诞夜景\原声开场版\成片\.六月雪_原声开场_无字幕_1080p-candidate-d82dfc5f98e04ed1b83f0d4acb005778.mp4'
+-filter_complex_script is deprecated, use -/filter_complex .\圣诞夜景\原声开场版\filtergraphs\reels.ffgraph instead
+Input #0, nut, from '.\圣诞夜景\原声开场版\work\lead.nut':
+  Metadata:
+    encoder         : Lavf63.1.102
+  Duration: 00:00:02.96, start: 0.000000, bitrate: 357494 kb/s
+  Stream #0:0: Video: ffv1 (FFV1 / 0x31564646), bgr0, 1080x1920, 24 fps, 24 tbr, 49152 tbn
+Input #1, nut, from '.\圣诞夜景\原声开场版\work\christmas.nut':
+  Metadata:
+    encoder         : Lavf63.1.102
+  Duration: 00:00:11.96, start: 0.000000, bitrate: 350450 kb/s
+  Stream #1:0: Video: ffv1 (FFV1 / 0x31564646), bgr0, 1080x1920, 24 fps, 24 tbr, 49152 tbn
+[aist#2:0/pcm_s24le @ 000002589cd35c80] Guessed Channel Layout: stereo
+Input #2, wav, from '.\圣诞夜景\原声开场版\work\mix.wav':
+  Duration: 00:00:15.00, bitrate: 2304 kb/s
+  Stream #2:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+Stream mapping:
+  Stream #0:0 (ffv1) -> settb:default
+  Stream #1:0 (ffv1) -> settb:default
+  Stream #2:0 (pcm_s24le) -> aresample:default
+  setparams:default -> Stream #0:0 (libx264)
+  asetpts:default -> Stream #0:1 (aac)
+Press [q] to stop, [?] for help
+[libx264 @ 000002589c809fc0] using SAR=1/1
+[libx264 @ 000002589c809fc0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000002589c809fc0] profile High, level 4.2, 4:2:0, 8-bit
+[libx264 @ 000002589c809fc0] 264 - core 164 r3192 c24e06c - H.264/MPEG-4 AVC codec - Copyleft 2003-2024 - http://www.videolan.org/x264.html - options: cabac=1 ref=4 deblock=1:-1:-1 analyse=0x3:0x113 me=hex subme=8 psy=1 psy_rd=1.00:0.04 mixed_ref=1 me_range=16 chroma_me=1 trellis=2 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-3 threads=10 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=3 weightb=1 open_gop=0 weightp=2 keyint=48 keyint_min=12 scenecut=40 intra_refresh=0 rc_lookahead=48 rc=crf mbtree=1 crf=14.5 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 vbv_maxrate=30000 vbv_bufsize=48000 crf_max=0.0 nal_hrd=none filler=0 ip_ratio=1.40 aq=3:0.88
+Output #0, mp4, to '.\圣诞夜景\原声开场版\成片\.六月雪_原声开场_无字幕_1080p-candidate-d82dfc5f98e04ed1b83f0d4acb005778.mp4':
+  Metadata:
+    encoder         : Lavf61.7.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], q=2-31, 24 fps, 24k tbn
+      Metadata:
+        encoder         : Lavc61.19.100 libx264
+      Side data:
+        cpb: bitrate max/min/avg: 30000000/0/0 buffer size: 48000000 vbv_delay: N/A
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 256 kb/s
+      Metadata:
+        encoder         : Lavc61.19.100 aac
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A    
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A    
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A    
+frame=    2 fps=1.0 q=20.0 size=     256KiB time=00:00:00.00 bitrate=N/A speed=   0x    
+frame=   13 fps=5.0 q=20.0 size=    2560KiB time=00:00:00.45 bitrate=45756.9kbits/s speed=0.177x    
+frame=   17 fps=5.5 q=20.0 size=    3072KiB time=00:00:00.62 bitrate=40265.9kbits/s speed=0.202x    
+frame=   29 fps=8.0 q=20.0 size=    5376KiB time=00:00:01.12 bitrate=39147.2kbits/s speed=0.312x    
+frame=   36 fps=8.7 q=21.0 size=    6656KiB time=00:00:01.41 bitrate=38489.2kbits/s speed=0.342x    
+frame=   45 fps=9.7 q=22.0 size=    8448KiB time=00:00:01.79 bitrate=38626.8kbits/s speed=0.386x    
+frame=   57 fps= 11 q=22.0 size=    9984KiB time=00:00:02.29 bitrate=35689.9kbits/s speed=0.444x    
+frame=   65 fps= 11 q=22.0 size=   11008KiB time=00:00:02.62 bitrate=34353.5kbits/s speed=0.462x    
+frame=   74 fps= 12 q=22.0 size=   12800KiB time=00:00:03.00 bitrate=34952.7kbits/s speed=0.485x    
+frame=   85 fps= 13 q=22.0 size=   14080KiB time=00:00:03.45 bitrate=33352.4kbits/s speed=0.515x    
+frame=   93 fps= 13 q=22.0 size=   15104KiB time=00:00:03.79 bitrate=32632.7kbits/s speed=0.525x    
+frame=  103 fps= 13 q=22.0 size=   16896KiB time=00:00:04.20 bitrate=32890.1kbits/s speed=0.544x    
+frame=  113 fps= 14 q=22.0 size=   18432KiB time=00:00:04.62 bitrate=32647.6kbits/s speed=0.56x    
+frame=  120 fps= 14 q=22.0 size=   19200KiB time=00:00:04.91 bitrate=31990.5kbits/s speed=0.56x    
+frame=  129 fps= 14 q=23.0 size=   20992KiB time=00:00:05.29 bitrate=32497.7kbits/s speed=0.57x    
+frame=  138 fps= 14 q=23.0 size=   22528KiB time=00:00:05.66 bitrate=32567.6kbits/s speed=0.578x    
+frame=  149 fps= 14 q=22.0 size=   24320KiB time=00:00:06.12 bitrate=32527.3kbits/s speed=0.594x    
+frame=  157 fps= 14 q=22.0 size=   25344KiB time=00:00:06.45 bitrate=32147.4kbits/s speed=0.596x    
+frame=  166 fps= 15 q=22.0 size=   26624KiB time=00:00:06.83 bitrate=31917.7kbits/s speed=0.602x    
+frame=  173 fps= 15 q=22.0 size=   28160KiB time=00:00:07.12 bitrate=32377.1kbits/s speed= 0.6x    
+frame=  185 fps= 15 q=23.0 size=   30208KiB time=00:00:07.62 bitrate=32454.3kbits/s speed=0.616x    
+frame=  189 fps= 15 q=23.0 size=   30976KiB time=00:00:07.79 bitrate=32567.6kbits/s speed=0.604x    
+frame=  197 fps= 15 q=23.0 size=   32256KiB time=00:00:08.12 bitrate=32522.0kbits/s speed=0.606x    
+frame=  201 fps= 14 q=23.0 size=   32768KiB time=00:00:08.29 bitrate=32374.2kbits/s speed=0.596x    
+frame=  204 fps= 14 q=23.0 size=   33024KiB time=00:00:08.41 bitrate=32142.5kbits/s speed=0.583x    
+frame=  205 fps= 14 q=23.0 size=   33280KiB time=00:00:08.45 bitrate=32232.1kbits/s speed=0.565x    
+frame=  208 fps= 13 q=23.0 size=   33792KiB time=00:00:08.58 bitrate=32251.4kbits/s speed=0.555x    
+frame=  215 fps= 13 q=23.0 size=   34816KiB time=00:00:08.87 bitrate=32136.7kbits/s speed=0.554x    
+frame=  217 fps= 13 q=23.0 size=   35328KiB time=00:00:08.95 bitrate=32305.9kbits/s speed=0.541x    
+frame=  222 fps= 13 q=23.0 size=   35840KiB time=00:00:09.16 bitrate=32029.3kbits/s speed=0.537x    
+frame=  226 fps= 13 q=23.0 size=   36608KiB time=00:00:09.33 bitrate=32131.4kbits/s speed=0.531x    
+frame=  232 fps= 13 q=23.0 size=   37632KiB time=00:00:09.58 bitrate=32168.5kbits/s speed=0.53x    
+frame=  236 fps= 13 q=23.0 size=   38144KiB time=00:00:09.75 bitrate=32048.8kbits/s speed=0.524x    
+frame=  244 fps= 13 q=23.0 size=   39424KiB time=00:00:10.08 bitrate=32029.3kbits/s speed=0.527x    
+frame=  248 fps= 13 q=23.0 size=   39936KiB time=00:00:10.25 bitrate=31917.7kbits/s speed=0.522x    
+frame=  256 fps= 13 q=23.0 size=   41216KiB time=00:00:10.58 bitrate=31903.2kbits/s speed=0.525x    
+frame=  264 fps= 13 q=23.0 size=   42496KiB time=00:00:10.91 bitrate=31889.6kbits/s speed=0.528x    
+frame=  268 fps= 13 q=23.0 size=   43008KiB time=00:00:11.08 bitrate=31788.4kbits/s speed=0.523x    
+frame=  276 fps= 13 q=23.0 size=   44032KiB time=00:00:11.41 bitrate=31595.1kbits/s speed=0.526x    
+frame=  284 fps= 13 q=23.0 size=   45056KiB time=00:00:11.75 bitrate=31412.7kbits/s speed=0.529x    
+frame=  288 fps= 13 q=23.0 size=   45568KiB time=00:00:11.91 bitrate=31325.3kbits/s speed=0.524x    
+frame=  290 fps= 12 q=23.0 size=   45824KiB time=N/A bitrate=N/A speed=N/A    
+frame=  294 fps= 12 q=23.0 size=   46336KiB time=N/A bitrate=N/A speed=N/A    
+frame=  299 fps= 12 q=23.0 size=   47104KiB time=N/A bitrate=N/A speed=N/A    
+frame=  304 fps= 12 q=23.0 size=   47872KiB time=N/A bitrate=N/A speed=N/A    
+frame=  311 fps= 12 q=23.0 size=   49408KiB time=N/A bitrate=N/A speed=N/A    
+frame=  313 fps= 12 q=23.0 size=   49664KiB time=N/A bitrate=N/A speed=N/A    
+frame=  319 fps= 12 q=23.0 size=   50688KiB time=N/A bitrate=N/A speed=N/A    
+frame=  322 fps= 12 q=23.0 size=   51456KiB time=N/A bitrate=N/A speed=N/A    
+frame=  323 fps= 12 q=23.0 size=   51456KiB time=N/A bitrate=N/A speed=N/A    
+frame=  327 fps= 12 q=23.0 size=   52224KiB time=N/A bitrate=N/A speed=N/A    
+frame=  331 fps= 12 q=23.0 size=   52736KiB time=N/A bitrate=N/A speed=N/A    
+frame=  335 fps= 12 q=22.0 size=   53248KiB time=N/A bitrate=N/A speed=N/A    
+frame=  338 fps= 11 q=22.0 size=   53760KiB time=N/A bitrate=N/A speed=N/A    
+frame=  341 fps= 11 q=22.0 size=   54272KiB time=N/A bitrate=N/A speed=N/A    
+frame=  343 fps= 11 q=22.0 size=   54528KiB time=N/A bitrate=N/A speed=N/A    
+frame=  346 fps= 11 q=22.0 size=   55040KiB time=N/A bitrate=N/A speed=N/A    
+frame=  352 fps= 11 q=-1.0 size=   56064KiB time=N/A bitrate=N/A speed=N/A    
+frame=  358 fps= 11 q=-1.0 size=   57088KiB time=N/A bitrate=N/A speed=N/A    
+[mp4 @ 000002589c8b9600] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 000002589c7f3580] video:57119KiB audio:465KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.019577%
+frame=  360 fps= 11 q=-1.0 Lsize=   57595KiB time=00:00:14.91 bitrate=31630.4kbits/s speed=0.46x    
+[libx264 @ 000002589c809fc0] frame I:10    Avg QP:15.74  size:413348
+[libx264 @ 000002589c809fc0] frame P:121   Avg QP:18.85  size:204227
+[libx264 @ 000002589c809fc0] frame B:229   Avg QP:20.38  size:129452
+[libx264 @ 000002589c809fc0] consecutive B-frames: 14.2%  1.1%  5.8% 78.9%
+[libx264 @ 000002589c809fc0] mb I  I16..4:  5.8% 61.2% 33.0%
+[libx264 @ 000002589c809fc0] mb P  I16..4:  0.4% 26.3%  6.7%  P16..4: 27.9% 25.5% 12.8%  0.0%  0.0%    skip: 0.4%
+[libx264 @ 000002589c809fc0] mb B  I16..4:  0.1%  8.2%  2.8%  B16..8: 36.4% 22.5%  8.7%  direct:15.9%  skip: 5.4%  L0:38.7% L1:34.5% BI:26.8%
+[libx264 @ 000002589c809fc0] 8x8 transform intra:75.0% inter:49.8%
+[libx264 @ 000002589c809fc0] direct mvs  spatial:97.4% temporal:2.6%
+[libx264 @ 000002589c809fc0] coded y,uvDC,uvAC intra: 97.3% 79.0% 38.8% inter: 67.0% 41.9% 7.6%
+[libx264 @ 000002589c809fc0] i16 v,h,dc,p:  6%  8% 34% 53%
+[libx264 @ 000002589c809fc0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 10% 14%  8%  8% 13% 11% 12% 11% 13%
+[libx264 @ 000002589c809fc0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu:  9% 12%  7%  9% 14% 12% 13% 10% 14%
+[libx264 @ 000002589c809fc0] i8c dc,h,v,p: 44% 29% 18%  9%
+[libx264 @ 000002589c809fc0] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 000002589c809fc0] ref P L0: 51.7% 14.2% 19.2% 12.9%  2.0%
+[libx264 @ 000002589c809fc0] ref B L0: 84.6% 11.8%  3.6%
+[libx264 @ 000002589c809fc0] ref B L1: 94.5%  5.5%
+[libx264 @ 000002589c809fc0] kb/s:31194.34
+[aac @ 000002589c8bdec0] Qavg: 13880.759
+$ ffprobe -v error -show_format -show_streams -show_chapters -of json '.\圣诞夜景\原声开场版\成片\.六月雪_原声开场_无字幕_1080p-candidate-d82dfc5f98e04ed1b83f0d4acb005778.mp4'
+$ ffmpeg -hide_banner -v error -xerror -i '.\圣诞夜景\原声开场版\成片\.六月雪_原声开场_无字幕_1080p-candidate-d82dfc5f98e04ed1b83f0d4acb005778.mp4' -map 0:v -map '0:a?' -f null -
+$ ffmpeg -hide_banner -nostats -i '.\圣诞夜景\原声开场版\成片\.六月雪_原声开场_无字幕_1080p-candidate-d82dfc5f98e04ed1b83f0d4acb005778.mp4' -map 0:a:0 -af loudnorm=I=-16.0:TP=-1.3:LRA=11.0:print_format=json -f null -
+PASS  video_streams
+PASS  audio_streams
+PASS  width
+PASS  height
+PASS  duration
+PASS  fps
+PASS  audio_sample_rate
+PASS  video_codec
+PASS  video_profile
+PASS  pixel_format
+PASS  full_decode
+PASS  loudness
+Validation report: .\圣诞夜景\原声开场版\review\reels\validation.json
+Promoted validated output: .\圣诞夜景\原声开场版\成片\六月雪_原声开场_无字幕_1080p.mp4

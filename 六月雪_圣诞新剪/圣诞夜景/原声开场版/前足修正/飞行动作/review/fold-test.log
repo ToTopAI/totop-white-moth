@@ -1,0 +1,54 @@
+00:02.593  blend            | Read blend: ".\..\动作_v02\三维工程\离塔.blend"
+[  0.39] Rig validated soar 303 [141.49 912.82 141.53]
+[  0.55] Rig validated soar 316 [153.49 823.03 234.44]
+[  0.73] Rig validated soar 324 [131.39 779.43 305.94]
+[  0.94] Rig validated soar 336 [116.   752.27 376.57]
+[  1.14] Rig validated soar 355 [ 82.25 656.04 581.64]
+[  1.32] Rig validated soar 367 [ 60.73 545.16 745.23]
+[  1.48] Rig validated soar 392 [ 32.18 218.14 930.03]
+[  1.63] Rig validated soar 404 [   4.49   16.01 1022.07]
+[  1.78] Rig validated soar 419 [ -45.34 -262.88 1127.81]
+[  1.93] Rig validated soar 433 [-101.57 -541.34 1247.67]
+00:08.578  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[  2.02] Rendering with [('NVIDIA GeForce RTX 4070 Laptop GPU', 'OPTIX')]
+00:13.921  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\soar0319.exr'
+[  7.51] finished soar0319.exr 5.49 s 4495645
+00:16.796  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\soar0330.exr'
+[ 10.38] finished soar0330.exr 2.77 s 4448386
+00:19.609  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\soar0343.exr'
+[ 13.19] finished soar0343.exr 2.71 s 4057692
+00:22.500  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\soar0363.exr'
+[ 16.08] finished soar0363.exr 2.77 s 3838290
+[ 16.17] cooling 84
+00:27.890  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\soar0390.exr'
+[ 21.46] finished soar0390.exr 2.94 s 4156381
+00:30.906  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\soar0412.exr'
+[ 24.48] finished soar0412.exr 2.94 s 4315700
+[ 25.00] Rig validated aero 303 [141.49 912.82 141.53]
+[ 25.13] Rig validated aero 316 [153.49 823.03 234.44]
+[ 25.28] Rig validated aero 324 [131.39 779.43 305.94]
+[ 25.43] Rig validated aero 336 [116.   752.27 376.57]
+[ 25.57] Rig validated aero 355 [ 82.25 656.04 581.64]
+[ 25.71] Rig validated aero 367 [ 60.73 545.16 745.23]
+[ 25.86] Rig validated aero 392 [ 32.18 218.14 930.03]
+[ 26.00] Rig validated aero 404 [   4.49   16.01 1022.07]
+[ 26.13] Rig validated aero 419 [ -45.34 -262.88 1127.81]
+[ 26.27] Rig validated aero 433 [-101.57 -541.34 1247.67]
+[ 26.27] Rendering with [('NVIDIA GeForce RTX 4070 Laptop GPU', 'OPTIX')]
+00:36.843  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\aero0319.exr'
+[ 30.43] finished aero0319.exr 4.0 s 4495313
+00:39.671  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\aero0330.exr'
+[ 33.24] finished aero0330.exr 2.72 s 4448240
+00:42.093  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\aero0343.exr'
+[ 35.67] finished aero0343.exr 2.35 s 4056133
+00:44.593  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\aero0363.exr'
+[ 38.17] finished aero0363.exr 2.41 s 3839104
+[ 38.26] cooling 84
+00:49.796  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\aero0390.exr'
+[ 43.37] finished aero0390.exr 2.79 s 4155593
+00:52.593  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\aero0412.exr'
+[ 46.16] finished aero0412.exr 2.7 s 4314177
+[ 46.24] cooling 84
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

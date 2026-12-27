@@ -1,0 +1,16 @@
+00:01.906  blend            | Read blend: ".\..\动作_v02\三维工程\六月雪.blend"
+[  1.09] Rig validated final 432 [133.99 936.63 127.12]
+[  1.10] Rig validated final 476 [137.06 922.81 135.36]
+[  1.11] Rig validated final 520 [139.69 929.78 115.75]
+[  1.11] Rig validated final 575 [138.18 909.08 133.99]
+{"take": "final", "render_frames": [432.0, 575.0], "sampled_every_frames": 0.5, "shutter_samples": 287, "max_rig_position_error_m": 0.00048344047038611365, "max_length_range_m": 0.00026512206700601837, "peri_frame_max_hook_deviation_m": [0.0005695158810533157, 0.0005675438869246529, 0.000602934882004194, 0.0005491490059575008], "half_frame_hook_deviation_m": [0.4857622488577648, 0.4517842163798992, 0.40836988408444913, 0.5092555914234264], "median_slope_degrees_from_vertical": 7.029529451277953, "start_end_deg": [7.048070089248161, 6.5535835014063055], "peak_frame_motion_px": 10.42489457087094, "max_drift_all_frames_m": [0.5371739831199575, 0.4962896355440334, 0.44137287321704216, 0.5644004085334052], "max_drift_integer_frames_m": [0.00034594943468100567, 0.0003444209073396519, 0.0004289684224810969, 0.0004014531888803092]}
+Traceback (most recent call last):
+  File ".\圣诞夜景\原声开场版\前足修正\edit\footcheck.py", line 71, in <module>
+    if not flight:assert max(hold)<.1
+                         ^^^^^^^^^^^^
+AssertionError
+
+Error: script failed, file: '.\圣诞夜景\原声开场版\前足修正\edit\footcheck.py', exiting.
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

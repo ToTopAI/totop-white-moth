@@ -1,0 +1,14 @@
+.\圣诞夜景\spruce.py:57: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  s.world.use_nodes=True
+.\圣诞夜景\spruce.py:76: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.use_nodes=True
+TREE sprays 54180 nearest radius [0.07790173 4.16086197]
+00:02.922  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+TREE Device [('NVIDIA GeForce RTX 4070 Laptop GPU', True), ('Intel Core i9-14900HX', False), ('NVIDIA GeForce RTX 4070 Laptop GPU', False)]
+TREE total meshes 132 faces 2263991
+00:06.640  render           | Saved: '.\圣诞夜景\work\spruce\look.png'
+Info: Saved as "圣诞树_屋顶.blend"
+TREE finished
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

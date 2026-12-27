@@ -1,0 +1,721 @@
+{
+  "generated_at": "2026-12-26T06:31:58.943587+00:00",
+  "inputs": [
+    {
+      "normalized": {
+        "audio_streams": [
+          {
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec": "aac",
+            "index": 1,
+            "sample_rate": "48000"
+          }
+        ],
+        "duration_seconds": 24.0,
+        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video_streams": [
+          {
+            "average_frame_rate": "24/1",
+            "codec": "h264",
+            "color_range": "tv",
+            "color_space": "bt709",
+            "height": 1920,
+            "index": 0,
+            "pixel_format": "yuv420p",
+            "real_frame_rate": "24/1",
+            "rotation": null,
+            "width": 1080
+          }
+        ]
+      },
+      "path": "..\\动作_v02\\成片\\六月雪_圣诞版_1080p.mp4",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "28361266",
+          "duration": "24.000000",
+          "filename": "..\\动作_v02\\成片\\六月雪_圣诞版_1080p.mp4",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 2,
+          "probe_score": 100,
+          "size": "85083798",
+          "start_time": "0.000000",
+          "tags": {
+            "comment": "J. Pierpont / G. W. Bemis, chorus of Jingle Bells (1888 edition). Instrumental.",
+            "compatible_brands": "isomiso2avc1mp41",
+            "encoder": "Lavf61.7.100",
+            "major_brand": "isom",
+            "minor_version": "512",
+            "title": "六月雪 | Jingle Bells"
+          }
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "24/1",
+            "bit_rate": "28066515",
+            "bits_per_raw_sample": "8",
+            "chroma_location": "left",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "h264",
+            "codec_tag": "0x31637661",
+            "codec_tag_string": "avc1",
+            "codec_type": "video",
+            "coded_height": 1920,
+            "coded_width": 1080,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "display_aspect_ratio": "9:16",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "24.000000",
+            "duration_ts": 576000,
+            "extradata_size": 51,
+            "field_order": "progressive",
+            "film_grain": 0,
+            "has_b_frames": 2,
+            "height": 1920,
+            "id": "0x1",
+            "index": 0,
+            "is_avc": "true",
+            "level": 42,
+            "nal_length_size": "4",
+            "nb_frames": "576",
+            "pix_fmt": "yuv420p",
+            "profile": "100",
+            "r_frame_rate": "24/1",
+            "refs": 1,
+            "sample_aspect_ratio": "1:1",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "tags": {
+              "handler_name": "VideoHandler",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/24000",
+            "width": 1080
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "bit_rate": "288780",
+            "bits_per_sample": 0,
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec_long_name": "unknown",
+            "codec_name": "aac",
+            "codec_tag": "0x6134706d",
+            "codec_tag_string": "mp4a",
+            "codec_type": "audio",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "24.000000",
+            "duration_ts": 1152000,
+            "extradata_size": 5,
+            "id": "0x2",
+            "index": 1,
+            "initial_padding": 0,
+            "nb_frames": "1126",
+            "profile": "1",
+            "r_frame_rate": "0/0",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "tags": {
+              "handler_name": "SoundHandler",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/48000"
+          }
+        ]
+      },
+      "sha256": "456b537c0ad7d18a270668d98bd8a6dd28b7b6a6afd98c0915e3ebc1c4290ced",
+      "volume_scans": [
+        {
+          "output": "[Parsed_volumedetect_0 @ 00000289d8f03980] n_samples: 0\n[Parsed_volumedetect_0 @ 00000289d7139940] n_samples: 2304000\n[Parsed_volumedetect_0 @ 00000289d7139940] mean_volume: -18.2 dB\n[Parsed_volumedetect_0 @ 00000289d7139940] max_volume: -3.7 dB\n[Parsed_volumedetect_0 @ 00000289d7139940] histogram_3db: 3\n[Parsed_volumedetect_0 @ 00000289d7139940] histogram_4db: 49\n[Parsed_volumedetect_0 @ 00000289d7139940] histogram_5db: 323\n[Parsed_volumedetect_0 @ 00000289d7139940] histogram_6db: 1312\n[Parsed_volumedetect_0 @ 00000289d7139940] histogram_7db: 4025",
+          "stream_index": 1
+        }
+      ]
+    },
+    {
+      "normalized": {
+        "audio_streams": [
+          {
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec": "aac",
+            "index": 1,
+            "sample_rate": "48000"
+          }
+        ],
+        "duration_seconds": 24.0,
+        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video_streams": [
+          {
+            "average_frame_rate": "24/1",
+            "codec": "h264",
+            "color_range": "tv",
+            "color_space": "bt709",
+            "height": 1920,
+            "index": 0,
+            "pixel_format": "yuv420p",
+            "real_frame_rate": "24/1",
+            "rotation": null,
+            "width": 1080
+          }
+        ]
+      },
+      "path": "..\\动作_v02\\成片\\六月雪_1080p.mp4",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "28364891",
+          "duration": "24.000000",
+          "filename": "..\\动作_v02\\成片\\六月雪_1080p.mp4",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 2,
+          "probe_score": 100,
+          "size": "85094673",
+          "start_time": "0.000000",
+          "tags": {
+            "compatible_brands": "isomiso2avc1mp41",
+            "encoder": "Lavf61.7.100",
+            "major_brand": "isom",
+            "minor_version": "512",
+            "title": "六月雪 | Summer Snow • 02"
+          }
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "24/1",
+            "bit_rate": "28066515",
+            "bits_per_raw_sample": "8",
+            "chroma_location": "left",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "h264",
+            "codec_tag": "0x31637661",
+            "codec_tag_string": "avc1",
+            "codec_type": "video",
+            "coded_height": 1920,
+            "coded_width": 1080,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "display_aspect_ratio": "9:16",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "24.000000",
+            "duration_ts": 576000,
+            "extradata_size": 51,
+            "field_order": "progressive",
+            "film_grain": 0,
+            "has_b_frames": 2,
+            "height": 1920,
+            "id": "0x1",
+            "index": 0,
+            "is_avc": "true",
+            "level": 42,
+            "nal_length_size": "4",
+            "nb_frames": "576",
+            "pix_fmt": "yuv420p",
+            "profile": "100",
+            "r_frame_rate": "24/1",
+            "refs": 1,
+            "sample_aspect_ratio": "1:1",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "tags": {
+              "encoder": "Lavc61.19.100 libx264",
+              "handler_name": "VideoHandler",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/24000",
+            "width": 1080
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "bit_rate": "292434",
+            "bits_per_sample": 0,
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec_long_name": "unknown",
+            "codec_name": "aac",
+            "codec_tag": "0x6134706d",
+            "codec_tag_string": "mp4a",
+            "codec_type": "audio",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "24.000000",
+            "duration_ts": 1152000,
+            "extradata_size": 5,
+            "id": "0x2",
+            "index": 1,
+            "initial_padding": 0,
+            "nb_frames": "1126",
+            "profile": "1",
+            "r_frame_rate": "0/0",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "tags": {
+              "handler_name": "SoundHandler",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/48000"
+          }
+        ]
+      },
+      "sha256": "1b05dda89d36fa1d17b0e6409bd2444cb6c1106e3cf25a451f5c25a3f7e0c0df",
+      "volume_scans": [
+        {
+          "output": "[Parsed_volumedetect_0 @ 000001e81aea4240] n_samples: 0\n[Parsed_volumedetect_0 @ 000001e81aefa440] n_samples: 2304000\n[Parsed_volumedetect_0 @ 000001e81aefa440] mean_volume: -17.0 dB\n[Parsed_volumedetect_0 @ 000001e81aefa440] max_volume: -1.7 dB\n[Parsed_volumedetect_0 @ 000001e81aefa440] histogram_1db: 102\n[Parsed_volumedetect_0 @ 000001e81aefa440] histogram_2db: 909\n[Parsed_volumedetect_0 @ 000001e81aefa440] histogram_3db: 1494",
+          "stream_index": 1
+        }
+      ]
+    },
+    {
+      "normalized": {
+        "audio_streams": [
+          {
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec": "aac",
+            "index": 1,
+            "sample_rate": "48000"
+          }
+        ],
+        "duration_seconds": 24.0,
+        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video_streams": [
+          {
+            "average_frame_rate": "24/1",
+            "codec": "h264",
+            "color_range": "tv",
+            "color_space": "bt709",
+            "height": 1920,
+            "index": 0,
+            "pixel_format": "yuv420p",
+            "real_frame_rate": "24/1",
+            "rotation": null,
+            "width": 1080
+          }
+        ]
+      },
+      "path": "..\\动作_v02\\成片\\离塔_1080p.mp4",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "30989127",
+          "duration": "24.000000",
+          "filename": "..\\动作_v02\\成片\\离塔_1080p.mp4",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 2,
+          "probe_score": 100,
+          "size": "92967383",
+          "start_time": "0.000000",
+          "tags": {
+            "compatible_brands": "isomiso2avc1mp41",
+            "encoder": "Lavf61.7.100",
+            "major_brand": "isom",
+            "minor_version": "512",
+            "title": "离塔 | Liftoff • 02"
+          }
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "24/1",
+            "bit_rate": "30692573",
+            "bits_per_raw_sample": "8",
+            "chroma_location": "left",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "h264",
+            "codec_tag": "0x31637661",
+            "codec_tag_string": "avc1",
+            "codec_type": "video",
+            "coded_height": 1920,
+            "coded_width": 1080,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "display_aspect_ratio": "9:16",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "24.000000",
+            "duration_ts": 576000,
+            "extradata_size": 51,
+            "field_order": "progressive",
+            "film_grain": 0,
+            "has_b_frames": 2,
+            "height": 1920,
+            "id": "0x1",
+            "index": 0,
+            "is_avc": "true",
+            "level": 42,
+            "nal_length_size": "4",
+            "nb_frames": "576",
+            "pix_fmt": "yuv420p",
+            "profile": "100",
+            "r_frame_rate": "24/1",
+            "refs": 1,
+            "sample_aspect_ratio": "1:1",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "tags": {
+              "encoder": "Lavc61.19.100 libx264",
+              "handler_name": "VideoHandler",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/24000",
+            "width": 1080
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "bit_rate": "290529",
+            "bits_per_sample": 0,
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec_long_name": "unknown",
+            "codec_name": "aac",
+            "codec_tag": "0x6134706d",
+            "codec_tag_string": "mp4a",
+            "codec_type": "audio",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "24.000000",
+            "duration_ts": 1152000,
+            "extradata_size": 5,
+            "id": "0x2",
+            "index": 1,
+            "initial_padding": 0,
+            "nb_frames": "1126",
+            "profile": "1",
+            "r_frame_rate": "0/0",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "tags": {
+              "handler_name": "SoundHandler",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/48000"
+          }
+        ]
+      },
+      "sha256": "38176903d9b539115eb412d18d7dff5a9df58986c8306b3cca9f11a186782b58",
+      "volume_scans": [
+        {
+          "output": "[Parsed_volumedetect_0 @ 000002891d003b80] n_samples: 0\n[Parsed_volumedetect_0 @ 000002891d06d100] n_samples: 2304000\n[Parsed_volumedetect_0 @ 000002891d06d100] mean_volume: -17.0 dB\n[Parsed_volumedetect_0 @ 000002891d06d100] max_volume: -1.7 dB\n[Parsed_volumedetect_0 @ 000002891d06d100] histogram_1db: 323\n[Parsed_volumedetect_0 @ 000002891d06d100] histogram_2db: 869\n[Parsed_volumedetect_0 @ 000002891d06d100] histogram_3db: 1323",
+          "stream_index": 1
+        }
+      ]
+    },
+    {
+      "normalized": {
+        "audio_streams": [
+          {
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec": "aac",
+            "index": 1,
+            "sample_rate": "48000"
+          }
+        ],
+        "duration_seconds": 18.0,
+        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video_streams": [
+          {
+            "average_frame_rate": "24/1",
+            "codec": "h264",
+            "color_range": "tv",
+            "color_space": "bt709",
+            "height": 1920,
+            "index": 0,
+            "pixel_format": "yuv420p",
+            "real_frame_rate": "24/1",
+            "rotation": null,
+            "width": 1080
+          }
+        ]
+      },
+      "path": "..\\动作_v02\\成片\\对视_1080p.mp4",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "21191084",
+          "duration": "18.000000",
+          "filename": "..\\动作_v02\\成片\\对视_1080p.mp4",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 2,
+          "probe_score": 100,
+          "size": "47679941",
+          "start_time": "0.000000",
+          "tags": {
+            "compatible_brands": "isomiso2avc1mp41",
+            "encoder": "Lavf61.7.100",
+            "major_brand": "isom",
+            "minor_version": "512",
+            "title": "对视 | The False Eye • 02"
+          }
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "24/1",
+            "bit_rate": "20896959",
+            "bits_per_raw_sample": "8",
+            "chroma_location": "left",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "h264",
+            "codec_tag": "0x31637661",
+            "codec_tag_string": "avc1",
+            "codec_type": "video",
+            "coded_height": 1920,
+            "coded_width": 1080,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "display_aspect_ratio": "9:16",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "18.000000",
+            "duration_ts": 432000,
+            "extradata_size": 51,
+            "field_order": "progressive",
+            "film_grain": 0,
+            "has_b_frames": 2,
+            "height": 1920,
+            "id": "0x1",
+            "index": 0,
+            "is_avc": "true",
+            "level": 42,
+            "nal_length_size": "4",
+            "nb_frames": "432",
+            "pix_fmt": "yuv420p",
+            "profile": "100",
+            "r_frame_rate": "24/1",
+            "refs": 1,
+            "sample_aspect_ratio": "1:1",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "tags": {
+              "encoder": "Lavc61.19.100 libx264",
+              "handler_name": "VideoHandler",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/24000",
+            "width": 1080
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "bit_rate": "287851",
+            "bits_per_sample": 0,
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec_long_name": "unknown",
+            "codec_name": "aac",
+            "codec_tag": "0x6134706d",
+            "codec_tag_string": "mp4a",
+            "codec_type": "audio",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "18.000000",
+            "duration_ts": 864000,
+            "extradata_size": 5,
+            "id": "0x2",
+            "index": 1,
+            "initial_padding": 0,
+            "nb_frames": "845",
+            "profile": "1",
+            "r_frame_rate": "0/0",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "tags": {
+              "handler_name": "SoundHandler",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/48000"
+          }
+        ]
+      },
+      "sha256": "7272da6b99cd4fea9e20a9e955335450ad66f4ac142dbf5215c7a476eabf1aa3",
+      "volume_scans": [
+        {
+          "output": "[Parsed_volumedetect_0 @ 00000294a05befc0] n_samples: 0\n[Parsed_volumedetect_0 @ 000002949e8e9940] n_samples: 1728512\n[Parsed_volumedetect_0 @ 000002949e8e9940] mean_volume: -17.7 dB\n[Parsed_volumedetect_0 @ 000002949e8e9940] max_volume: -1.8 dB\n[Parsed_volumedetect_0 @ 000002949e8e9940] histogram_1db: 60\n[Parsed_volumedetect_0 @ 000002949e8e9940] histogram_2db: 253\n[Parsed_volumedetect_0 @ 000002949e8e9940] histogram_3db: 481\n[Parsed_volumedetect_0 @ 000002949e8e9940] histogram_4db: 1017",
+          "stream_index": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "take": "final",
+  "render_frames": [
+    432.0,
+    575.0
+  ],
+  "sampled_every_frames": 0.5,
+  "shutter_samples": 287,
+  "max_rig_position_error_m": 0.00048344047038611365,
+  "max_length_range_m": 0.0002825926953278213,
+  "peri_frame_max_hook_deviation_m": [
+    0.00032870793462629695,
+    0.00034149861614365024,
+    0.00031007660916055875,
+    0.00028474822800928385
+  ],
+  "half_frame_hook_deviation_m": [
+    0.25675747114070174,
+    0.24005458759773768,
+    0.23105745316622794,
+    0.2746306987615662
+  ],
+  "median_slope_degrees_from_vertical": 7.030471103633071,
+  "start_end_deg": [
+    7.048078064620055,
+    6.553598248544893
+  ],
+  "peak_frame_motion_px": 10.42504655076322,
+  "max_drift_all_frames_m": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "max_drift_integer_frames_m": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

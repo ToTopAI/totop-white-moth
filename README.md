@@ -1,5 +1,35 @@
 # 白蛾 · The White Moth
 
+## 六月雪圣诞重剪
+
+[最新无字幕版](https://github.com/ToTopAI/totop-white-moth/releases/download/v2.1.0/Summer-Snow-Flight-Clean-1080p.mp4)　·　[最新开场字幕版](https://github.com/ToTopAI/totop-white-moth/releases/download/v2.1.0/Summer-Snow-Flight-Captions-1080p.mp4)　·　[全部重剪附件](https://github.com/ToTopAI/totop-white-moth/releases/tag/v2.1.0)
+
+两版均为 15 秒竖屏，1080 × 1920、24 fps。白蛾在圣诞灯火上方振翅，鳞粉像雪一样落进街道。开场是现场录音，台词结束后音乐进入。7.5 秒从塔顶切到江面，起飞后的右前腿沿身体外侧收回。
+
+| 位置 | 内容 |
+| --- | --- |
+| [重剪项目](六月雪_圣诞新剪/项目说明.md) | 初版剪点、降雪模拟、合成和混音 |
+| [夜景](六月雪_圣诞新剪/圣诞夜景/制作说明.md) | 圣诞树、屋顶灯光、街道与江面 |
+| [录音和剪辑](六月雪_圣诞新剪/圣诞夜景/原声开场版/剪辑与核验.md) | 开场声音处理和配乐切入 |
+| [落爪修正](六月雪_圣诞新剪/圣诞夜景/原声开场版/前足修正/剪辑与核验.md) · [离塔动作](六月雪_圣诞新剪/圣诞夜景/原声开场版/前足修正/飞行动作/飞行修正与核验.md) | 前足、趾钩、运动模糊和遮挡修正 |
+| [重剪索引](recut-assets.json) · [附件校验值](RECUT-SHA256SUMS.txt) | v2.1.0 新增 18 份媒体附件，合计约 2.17 GiB |
+
+在仓库根目录用 Python 3.12 或更高版本运行以下命令。第一条列出清单，第二条还原重剪和它需要的旧版文件，第三条只检查本地文件。
+
+~~~sh
+python tools/restore.py --recut --list
+python tools/restore.py --recut
+python tools/restore.py --recut --check
+~~~
+
+下载会复用已存在且内容匹配的文件。也可把清单里的两个版本附件放进同一目录，执行 `python tools/restore.py --recut --from-dir /path/to/assets`。基础场景、声音和原片统一位于仓库根目录的「动作_v02」。重剪脚本、文档和数据存放在「六月雪_圣诞新剪」。文档中的本地图片和影片链接在还原后可用。
+
+单独取用时，Models-Audio 包含圣诞树场景、四个动作库及音频。Earlier 包含 10 个较早版本，另有 2 个最新 MP4。Motion-Data 和 Art-Layers 保存运动数据与分层图。Previews 和 Review-Stills 保存试片与比对图。编号 ZIP 各自独立，完整还原时全部都需要。
+
+重做画面需要 Blender 5.2、Python 及脚本引用的依赖。将 FFmpeg、FFprobe 加入 PATH，使用 PowerShell 工作台脚本时，将环境变量 `VIDEO_WORKBENCH` 指向本地的 `video_workbench.py`。软件、第三方运行环境和可再生成的解释器缓存不随片分发。
+
+## 原始三部曲与圣诞配乐版
+
 一只白蛾落在雨后的双塔上。街口的白点像雪，沿江的列车从一颗巨大的眼斑前驶过。等它飞过江面，渡轮先动，岸上的人稍晚才听见风。
 
 三条独立的 9∶16 短片，另有《六月雪》圣诞配乐版。四个成片均为 1080 × 1920、24 fps、H.264、48 kHz 立体声。无旁白、无字幕。

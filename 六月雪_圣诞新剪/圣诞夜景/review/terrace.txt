@@ -1,0 +1,10 @@
+00:00.672  blend            | Read blend: ".\..\动作_v02\三维工程\六月雪.blend"
+Machines and pipework 5734
+12 / Meridian 00 / structure 4188
+12 / Meridian 02 / structure 15126
+12 / Meridian 02 / glazing 1342
+12 / Meridian 03 / structure 19154
+[('front', (62799, 3, 3)), ('ledge', (23156, 3, 3))]
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

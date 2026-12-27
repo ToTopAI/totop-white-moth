@@ -1,0 +1,16 @@
+00:00.594  blend            | Read blend: ".\..\动作_v02\三维工程\离塔.blend"
+C start 1809 14 ['Abdominal plate 00', 'Abdominal plate 01', 'Abdominal plate 02', 'Abdominal plate 03', 'Abdominal plate 04', 'Abdominal plate 05', 'Abdominal plate 06', 'Abdominal plate 07', 'Cranium', 'Eye L', 'Eye R', 'Notum', 'Tegula', 'Tegula.001']
+C stationary triangles (0, 3, 3)
+C 285 camera [  -26.02 -1216.01  -116.  ] head pixel [599.1 973. ] head z 1909.1 seconds 0.03
+C 315 camera [  -25.96 -1215.97  -116.01] head pixel [567.  869.4] head z 1922.9 seconds 0.87
+C 345 camera [  -26.02 -1215.99  -115.99] head pixel [549.6 717.3] head z 1869.37 seconds 1.74
+C 375 camera [  -26.06 -1216.06  -116.02] head pixel [559.9 464.1] head z 1685.98 seconds 2.59
+C 405 camera [  -26.07 -1215.99  -115.99] head pixel [550.3 219.9] head z 1390.96 seconds 3.44
+C 435 camera [  -26.13 -1215.99  -115.98] head pixel [ 419.7 -292.9] head z 1109.09 seconds 4.3
+C 465 camera [  -26.08 -1216.    -116.02] head pixel [ -500.8 -4407.9] head z 394.95 seconds 5.14
+C 495 camera [  -26.05 -1215.96  -115.99] head pixel [1556.6 5136.5] head z -627.84 seconds 5.96
+C 523 camera [  -26.11 -1216.02  -116.  ] head pixel [1227.6 3402. ] head z -1288.95 seconds 6.71
+C volume_C.npz 17754918
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

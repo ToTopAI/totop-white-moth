@@ -1,0 +1,36 @@
+00:00.828  blend            | Read blend: ".\..\动作_v02\三维工程\离塔.blend"
+core 02.1 • thorax / flight muscles size 1080 1920
+Front / E00 / axis parent 02.1 • thorax / flight muscles head [100. 747. 320.] scale (1.0, 1.0, 1.0) rotmode QUATERNION keys [('rotation_quaternion', 598, -9.0)] children 8
+Front / E01 / axis parent Front / E00 / axis head [114. 702. 232.] scale (1.0, 1.0, 1.0) rotmode QUATERNION keys [('rotation_quaternion', 598, -9.0)] children 8
+Front / E02 / axis parent Front / E01 / axis head [197. 711. 274.] scale (1.0, 1.0, 1.0) rotmode QUATERNION keys [('rotation_quaternion', 598, -9.0)] children 50
+Front / E03 / axis parent Front / E02 / axis head [278. 814. 199.] scale (1.0, 1.0, 1.0) rotmode QUATERNION keys [('rotation_quaternion', 598, -9.0)] children 8
+01.4  /  E metatarsus parent Front / E03 / axis head [296. 833. 175.] scale (1.0, 1.0, 1.0) rotmode QUATERNION keys [('rotation_quaternion', 598, -9.0)] children 5
+Hind / 2.1 / axis parent 02.1 • thorax / flight muscles head [ 58. 835. 282.] scale (1.0, 1.0, 1.0) rotmode QUATERNION keys [('rotation_quaternion', 598, -9.0)] children 7
+Hind / 2.2 / axis parent Hind / 2.1 / axis head [137. 840. 245.] scale (1.0, 1.0, 1.0) rotmode QUATERNION keys [('rotation_quaternion', 598, -9.0)] children 7
+Hind / 2.3 / axis parent Hind / 2.2 / axis head [166. 861. 282.] scale (1.0, 1.0, 1.0) rotmode QUATERNION keys [('rotation_quaternion', 598, -9.0)] children 7
+Hind / 2.4 / axis parent Hind / 2.3 / axis head [194. 882. 193.] scale (1.0, 1.0, 1.0) rotmode QUATERNION keys [('rotation_quaternion', 598, -9.0)] children 7
+Hind / 2.5 / axis parent Hind / 2.4 / axis head [188. 860.  84.] scale (1.0, 1.0, 1.0) rotmode QUATERNION keys [('rotation_quaternion', 598, -9.0)] children 7
+Hind / anchor 1 parent Hind / 2.5 / axis head [176. 877.  76.] scale (1.0, 1.0, 1.0) rotmode QUATERNION keys [('rotation_quaternion', 299, -9.0)] children 2
+raw path .\..\动作_v02\三维工程
+Render CYCLES 144 True 0.4359999895095825 OPENIMAGEDENOISE True
+Claw Grip / E1 266
+Compositor True
+Notum 02.1 • thorax / flight muscles dim (247.60153198242188, 279.33819580078125, 232.3670654296875)
+Cranium 02.2 • head / cervical pivot dim (91.4771957397461, 93.49739074707031, 98.57395935058594)
+Eye L 02.2 • head / cervical pivot dim (27.96329689025879, 38.07881164550781, 44.34250259399414)
+Eye R 02.2 • head / cervical pivot dim (33.751033782958984, 31.894838333129883, 45.0695915222168)
+Abdominal plate 00 02.3 • abdomen / pivot dim (181.66575622558594, 159.18292236328125, 175.90452575683594)
+done [[ 85.532 710.483 352.228]
+ [ 87.098 657.595 267.579]
+ [176.155 665.253 294.859]
+ [267.603 765.409 228.518]
+ [285.439 780.062 201.534]]
+mid [[ 52.306 800.12  309.648]
+ [130.136 797.298 270.031]
+ [160.814 823.592 301.943]
+ [154.773 817.252 206.711]
+ [ 98.905 765.182 125.664]
+ [ 82.994 780.792 126.092]]
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

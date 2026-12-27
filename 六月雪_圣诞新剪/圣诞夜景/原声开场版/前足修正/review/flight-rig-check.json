@@ -1,0 +1,29 @@
+{
+  "take": "flight",
+  "render_frames": [
+    303.0,
+    330.0
+  ],
+  "sampled_every_frames": 0.5,
+  "shutter_samples": 55,
+  "max_rig_position_error_m": 0.00032007105962223863,
+  "max_length_range_m": 0.00016830929486033597,
+  "peri_frame_max_hook_deviation_m": [
+    0.00029917867321801404,
+    0.0003186806039627793,
+    0.00039569722647577707,
+    0.0003650145864098166
+  ],
+  "half_frame_hook_deviation_m": [
+    0.06937613199731191,
+    0.05808187772614031,
+    0.08330643831043787,
+    0.08336571065977387
+  ],
+  "median_slope_degrees_from_vertical": 41.03839794171632,
+  "start_end_deg": [
+    17.31942768288188,
+    64.36246490217067
+  ],
+  "peak_frame_motion_px": 9.146765859327273
+}

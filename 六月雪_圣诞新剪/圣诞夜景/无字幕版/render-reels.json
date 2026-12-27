@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "inputs": [
+    "../中文字幕版/work/christmas.nut",
+    "../../work/bells_and_air.wav"
+  ],
+  "filtergraph": "filtergraphs/reels.ffgraph",
+  "output": "成片/六月雪_圣诞夜景_无字幕_1080p.mp4",
+  "work_dir": "review/reels",
+  "video_map": "[vout]",
+  "audio_map": "[aout]",
+  "video": {
+    "codec": "libx264",
+    "args": [
+      "-preset",
+      "slow",
+      "-crf",
+      "14.5",
+      "-profile:v",
+      "high",
+      "-level:v",
+      "4.2",
+      "-g",
+      "48",
+      "-keyint_min",
+      "12",
+      "-force_key_frames",
+      "4.5",
+      "-bf",
+      "3",
+      "-threads",
+      "10",
+      "-x264-params",
+      "aq-mode=3:aq-strength=0.88:deblock=-1,-1:psy-rd=1.0,0.04",
+      "-colorspace",
+      "bt709",
+      "-color_primaries",
+      "bt709",
+      "-color_trc",
+      "bt709",
+      "-color_range",
+      "tv",
+      "-video_track_timescale",
+      "24000",
+      "-maxrate",
+      "30M",
+      "-bufsize",
+      "48M",
+      "-map_metadata",
+      "-1",
+      "-map_chapters",
+      "-1"
+    ],
+    "pixel_format": "yuv420p",
+    "fps": "24",
+    "width": 1080,
+    "height": 1920
+  },
+  "audio": {
+    "codec": "aac",
+    "args": [
+      "-b:a",
+      "256k",
+      "-ac",
+      "2"
+    ],
+    "sample_rate": 48000
+  },
+  "validation": {
+    "duration": 12,
+    "duration_tolerance": 0.027,
+    "codec": "h264",
+    "profile": "100",
+    "pixel_formats": [
+      "yuv420p"
+    ],
+    "lufs": -16,
+    "true_peak": -1.3,
+    "loudness_range": 11
+  }
+}

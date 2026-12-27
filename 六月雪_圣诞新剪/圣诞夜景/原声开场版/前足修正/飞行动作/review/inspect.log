@@ -1,0 +1,12 @@
+$ ffprobe -v error -show_format -show_streams -show_chapters -of json '.\圣诞夜景\原声开场版\前足修正\成片\六月雪_前足修正_无字幕_1080p.mp4'
+$ ffmpeg -hide_banner -nostats -i '.\圣诞夜景\原声开场版\前足修正\成片\六月雪_前足修正_无字幕_1080p.mp4' -map 0:1 -af volumedetect -f null -
+$ ffmpeg -hide_banner -loglevel error -y -i '.\圣诞夜景\原声开场版\前足修正\成片\六月雪_前足修正_无字幕_1080p.mp4' -vf 'fps=0.666666666667,scale='"'"'min(480,iw)'"'"':-2,tile=4x3:nb_frames=10' -frames:v 1 '.\圣诞夜景\原声开场版\前足修正\飞行动作\source\01-_-_-_1080p-contact.jpg'
+$ ffprobe -v error -show_format -show_streams -show_chapters -of json '.\圣诞夜景\原声开场版\前足修正\成片\六月雪_前足修正_开场字幕_1080p.mp4'
+$ ffmpeg -hide_banner -nostats -i '.\圣诞夜景\原声开场版\前足修正\成片\六月雪_前足修正_开场字幕_1080p.mp4' -map 0:1 -af volumedetect -f null -
+$ ffmpeg -hide_banner -loglevel error -y -i '.\圣诞夜景\原声开场版\前足修正\成片\六月雪_前足修正_开场字幕_1080p.mp4' -vf 'fps=0.666666666667,scale='"'"'min(480,iw)'"'"':-2,tile=4x3:nb_frames=10' -frames:v 1 '.\圣诞夜景\原声开场版\前足修正\飞行动作\source\02-_-_-_1080p-contact.jpg'
+$ ffprobe -v error -show_format -show_streams -show_chapters -of json '..\动作_v02\成片\离塔_1080p.mp4'
+$ ffmpeg -hide_banner -nostats -i '..\动作_v02\成片\离塔_1080p.mp4' -map 0:1 -af volumedetect -f null -
+$ ffmpeg -hide_banner -loglevel error -y -i '..\动作_v02\成片\离塔_1080p.mp4' -vf 'fps=0.416666666667,scale='"'"'min(480,iw)'"'"':-2,tile=4x3:nb_frames=10' -frames:v 1 '.\圣诞夜景\原声开场版\前足修正\飞行动作\source\03-_1080p-contact.jpg'
+$ ffprobe -v error -show_format -show_streams -show_chapters -of json '.\圣诞夜景\原声开场版\work\mix.wav'
+$ ffmpeg -hide_banner -nostats -i '.\圣诞夜景\原声开场版\work\mix.wav' -map 0:0 -af volumedetect -f null -
+Source report: .\圣诞夜景\原声开场版\前足修正\飞行动作\source\source-report.json

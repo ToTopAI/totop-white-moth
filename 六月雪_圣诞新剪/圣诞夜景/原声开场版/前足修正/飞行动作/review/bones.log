@@ -1,0 +1,33 @@
+00:00.672  blend            | Read blend: ".\..\动作_v02\三维工程\离塔.blend"
+NAME Front / E00 / axis parent 02.1 • thorax / flight muscles EMPTY translation [100. 747. 320.] rest local [ 76. -49. -57.] rot QUATERNION scale [1. 1. 1.] inv [[1.0, 0.0, 0.0, -24.0], [0.0, 1.0, 0.0, -796.0], [0.0, 0.0, 1.0, -377.0], [0.0, 0.0, 0.0, 1.0]] constraint 0
+curves [('rotation_quaternion', 0, 598), ('rotation_quaternion', 1, 598), ('rotation_quaternion', 2, 598), ('rotation_quaternion', 3, 598)]
+kids [('Front / E00', 'MESH'), ('Front / E00 / hinge', 'CURVES'), ('Front / E00 / hinge.001', 'CURVES'), ('Front / E00 / rounded joint', 'MESH'), ('Front / E00 / setae', 'CURVES'), ('Front / E00 / socket', 'MESH'), ('Front / E00 / tibial spur', 'CURVES'), ('Front / E01 / axis', 'EMPTY')]
+NAME Front / E01 / axis parent Front / E00 / axis EMPTY translation [114. 702. 232.] rest local [ 14. -45. -88.] rot QUATERNION scale [1. 1. 1.] inv [[1.0, 0.0, 0.0, -100.0], [0.0, 1.0, 0.0, -747.0], [0.0, 0.0, 1.0, -320.0], [0.0, 0.0, 0.0, 1.0]] constraint 0
+curves [('rotation_quaternion', 0, 598), ('rotation_quaternion', 1, 598), ('rotation_quaternion', 2, 598), ('rotation_quaternion', 3, 598)]
+kids [('Front / E01', 'MESH'), ('Front / E01 / hinge', 'CURVES'), ('Front / E01 / hinge.001', 'CURVES'), ('Front / E01 / rounded joint', 'MESH'), ('Front / E01 / setae', 'CURVES'), ('Front / E01 / socket', 'MESH'), ('Front / E01 / tibial spur', 'CURVES'), ('Front / E02 / axis', 'EMPTY')]
+NAME Hind / 1.1 / axis parent 02.1 • thorax / flight muscles EMPTY translation [-38. 785. 306.] rest local [-62. -11. -71.] rot QUATERNION scale [1. 1. 1.] inv [[1.0, 0.0, 0.0, -24.0], [0.0, 1.0, 0.0, -796.0], [0.0, 0.0, 1.0, -377.0], [0.0, 0.0, 0.0, 1.0]] constraint 0
+curves [('rotation_quaternion', 0, 598), ('rotation_quaternion', 1, 598), ('rotation_quaternion', 2, 598), ('rotation_quaternion', 3, 598)]
+kids [('Hind / 1.1', 'MESH'), ('Hind / 1.1 / rounded joint', 'MESH'), ('Hind / 1.1 / setae', 'CURVES'), ('Hind / 1.1 / socket', 'MESH'), ('Hind / 1.1 / tibial spur', 'CURVES'), ('Hind / 1.2 / axis', 'EMPTY'), ('Setae • joint crease', 'CURVES')]
+NAME Hind / 1.2 / axis parent Hind / 1.1 / axis EMPTY translation [-91. 751. 255.] rest local [-53. -34. -51.] rot QUATERNION scale [1. 1. 1.] inv [[1.0, 0.0, 0.0, 38.0], [0.0, 1.0, 0.0, -785.0], [0.0, 0.0, 1.0, -306.0], [0.0, 0.0, 0.0, 1.0]] constraint 0
+curves [('rotation_quaternion', 0, 598), ('rotation_quaternion', 1, 598), ('rotation_quaternion', 2, 598), ('rotation_quaternion', 3, 598)]
+kids [('Hind / 1.2', 'MESH'), ('Hind / 1.2 / rounded joint', 'MESH'), ('Hind / 1.2 / setae', 'CURVES'), ('Hind / 1.2 / socket', 'MESH'), ('Hind / 1.2 / tibial spur', 'CURVES'), ('Hind / 1.3 / axis', 'EMPTY'), ('Setae • joint crease.001', 'CURVES')]
+NAME Hind / 1.3 / axis parent Hind / 1.2 / axis EMPTY translation [-85. 726. 329.] rest local [  6. -25.  74.] rot QUATERNION scale [1. 1. 1.] inv [[1.0, 0.0, 0.0, 91.0], [0.0, 1.0, 0.0, -751.0], [0.0, 0.0, 1.0, -255.0], [0.0, 0.0, 0.0, 1.0]] constraint 0
+curves [('rotation_quaternion', 0, 598), ('rotation_quaternion', 1, 598), ('rotation_quaternion', 2, 598), ('rotation_quaternion', 3, 598)]
+kids [('Hind / 1.3', 'MESH'), ('Hind / 1.3 / rounded joint', 'MESH'), ('Hind / 1.3 / setae', 'CURVES'), ('Hind / 1.3 / socket', 'MESH'), ('Hind / 1.3 / tibial spur', 'CURVES'), ('Hind / 1.4 / axis', 'EMPTY'), ('Setae • joint crease.002', 'CURVES')]
+NAME Hind / 2.3 / axis parent Hind / 2.2 / axis EMPTY translation [166. 861. 282.] rest local [29. 21. 37.] rot QUATERNION scale [1. 1. 1.] inv [[1.0, 0.0, 0.0, -137.0], [0.0, 1.0, 0.0, -840.0], [0.0, 0.0, 1.0, -245.0], [0.0, 0.0, 0.0, 1.0]] constraint 0
+curves [('rotation_quaternion', 0, 598), ('rotation_quaternion', 1, 598), ('rotation_quaternion', 2, 598), ('rotation_quaternion', 3, 598)]
+kids [('Hind / 2.3', 'MESH'), ('Hind / 2.3 / rounded joint', 'MESH'), ('Hind / 2.3 / setae', 'CURVES'), ('Hind / 2.3 / socket', 'MESH'), ('Hind / 2.3 / tibial spur', 'CURVES'), ('Hind / 2.4 / axis', 'EMPTY'), ('Setae • joint crease.007', 'CURVES')]
+NAME Hind / anchor 1 parent Hind / 2.5 / axis EMPTY translation [176. 877.  76.] rest local [-12.  17.  -8.] rot QUATERNION scale [1. 1. 1.] inv [[1.0, 0.0, 0.0, -188.0], [0.0, 1.0, 0.0, -860.0], [0.0, 0.0, 1.0, -84.0], [0.0, 0.0, 0.0, 1.0]] constraint 0
+curves [('rotation_quaternion', 0, 299), ('rotation_quaternion', 1, 299), ('rotation_quaternion', 2, 299), ('rotation_quaternion', 3, 299)]
+kids [('Hind / barb.002', 'MESH'), ('Hind / barb.003', 'MESH')]
+NAME Hind / 2.3 parent Hind / 2.3 / axis MESH translation [0. 0. 0.] rest local [-166. -861. -282.] rot XYZ scale [1. 1. 1.] inv [[1.0, -0.0, 0.0, -166.0], [-0.0, 1.0, -0.0, -861.0], [0.0, -0.0, 1.0, -282.0], [-0.0, 0.0, -0.0, 1.0]] constraint 0
+kids []
+NAME 01.4  /  E metatarsus parent Front / E03 / axis EMPTY translation [296. 833. 175.] rest local [ 18.  19. -24.] rot QUATERNION scale [1. 1. 1.] inv [[1.0, 0.0, 0.0, -278.0], [0.0, 1.0, 0.0, -814.0], [0.0, 0.0, 1.0, -199.0], [0.0, 0.0, 0.0, 1.0]] constraint 0
+curves [('rotation_quaternion', 0, 598), ('rotation_quaternion', 1, 598), ('rotation_quaternion', 2, 598), ('rotation_quaternion', 3, 598)]
+kids [('Grip / E1', 'EMPTY'), ('Grip / E2', 'EMPTY'), ('Grip / E3', 'EMPTY'), ('Grip / E4', 'EMPTY'), ('Pes / E', 'MESH')]
+NAME Grip / E1 parent 01.4  /  E metatarsus EMPTY translation [296. 833. 175.] rest local [ 0.  0. -0.] rot XYZ scale [1. 1. 1.] inv [[1.0, -0.0, 0.0, -296.0], [-0.0, 1.0, -0.0, -833.0], [0.0, -0.0, 1.0, -175.0], [-0.0, 0.0, -0.0, 1.0]] constraint 0
+curves [('rotation_euler', 0, 598), ('rotation_euler', 1, 598), ('rotation_euler', 2, 598)]
+kids [('02c / Spines E1', 'CURVES'), ('02c / Spines E1.001', 'CURVES'), ('E/ Tarsomeres 0', 'MESH'), ('E/ Unguis 0', 'MESH'), ('Joint', 'MESH'), ('Joint.001', 'MESH'), ('Joint.002', 'MESH'), ('Joint.003', 'MESH'), ('Tarsal collar', 'CURVES'), ('tarsus / setae', 'CURVES'), ('tarsus / tibial spur', 'CURVES')]
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

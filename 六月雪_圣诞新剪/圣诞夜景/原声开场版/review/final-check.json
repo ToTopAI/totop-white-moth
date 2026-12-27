@@ -1,0 +1,51 @@
+{
+  "voice_first_last_above_minus_48dB": [
+    0.02335,
+    2.74527
+  ],
+  "music_first_sample": 144000,
+  "bed_unmodified_PCM": true,
+  "dry_voice_only_before_cue": true,
+  "previous_master_unchanged": true,
+  "reels": {
+    "name": "六月雪_原声开场_无字幕_1080p.mp4",
+    "sha256": "412220ce23ca140f608f82f56bf0e64811b1e61804f07c6f2fd80e7dcb9380e5",
+    "LUFS": -16.02,
+    "dBTP": -3.7,
+    "voice_corr": 1.0,
+    "bed_corr": 0.9998,
+    "dry_gap_peak_dbfs": -200.0,
+    "pre_cue_lr_difference_dbfs": -102.44,
+    "voice_delay_samples": 0,
+    "bed_delay_samples": 0,
+    "frames": 360,
+    "seconds": 15,
+    "resolution": "1080x1920",
+    "fps": 24,
+    "subtitle_tracks": 0
+  },
+  "text": {
+    "name": "六月雪_原声开场_开场字幕_1080p.mp4",
+    "sha256": "eb5b0c929bfaa5724263763b7479e48e51ed47c433f44694b4bcb1e93de867a1",
+    "LUFS": -16.02,
+    "dBTP": -3.7,
+    "voice_corr": 1.0,
+    "bed_corr": 0.9998,
+    "dry_gap_peak_dbfs": -200.0,
+    "pre_cue_lr_difference_dbfs": -102.44,
+    "voice_delay_samples": 0,
+    "bed_delay_samples": 0,
+    "frames": 360,
+    "seconds": 15,
+    "resolution": "1080x1920",
+    "fps": 24,
+    "subtitle_tracks": 0
+  },
+  "first_67_title_mean_delta_min": 171.23986,
+  "caption_delta_max_after_cue": 1.50842,
+  "max_difference_from_previous_288_frames_RGB8": 1.44015,
+  "max_version_difference_after_cue_RGB8": 1.43028,
+  "no_frozen_frames": true,
+  "identical_decoded_sound_between_versions": true,
+  "audio_cue_seconds": 3.0
+}

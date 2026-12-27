@@ -1,0 +1,51 @@
+00:00.718  blend            | Read blend: ".\..\动作_v02\三维工程\离塔.blend"
+[  0.43] Rig validated sweep 303 [141.49 912.82 141.53]
+[  0.58] Rig validated sweep 316 [153.49 823.03 234.44]
+[  0.72] Rig validated sweep 324 [131.39 779.43 305.94]
+[  0.86] Rig validated sweep 336 [116.   752.27 376.57]
+[  1.01] Rig validated sweep 355 [ 82.25 656.04 581.64]
+[  1.15] Rig validated sweep 367 [ 60.73 545.16 745.23]
+[  1.30] Rig validated sweep 392 [ 32.18 218.14 930.03]
+[  1.45] Rig validated sweep 404 [   4.49   16.01 1022.07]
+[  1.59] Rig validated sweep 419 [ -45.34 -262.88 1127.81]
+[  1.73] Rig validated sweep 433 [-101.57 -541.34 1247.67]
+00:06.656  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[  1.80] Rendering with [('NVIDIA GeForce RTX 4070 Laptop GPU', 'OPTIX')]
+00:11.843  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\sweep0313.exr'
+[  7.12] finished sweep0313.exr 5.32 s 4320918
+00:14.578  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\sweep0325.exr'
+[  9.87] finished sweep0325.exr 2.64 s 4117700
+00:17.093  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\sweep0337.exr'
+[ 12.38] finished sweep0337.exr 2.38 s 3729929
+00:19.546  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\sweep0356.exr'
+[ 14.82] finished sweep0356.exr 2.34 s 3778885
+00:22.000  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\sweep0383.exr'
+[ 17.27] finished sweep0383.exr 2.33 s 3907890
+00:24.781  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\sweep0410.exr'
+[ 20.10] finished sweep0410.exr 2.74 s 4389841
+[ 20.85] Rig validated brace 303 [141.49 912.82 141.53]
+[ 21.00] Rig validated brace 316 [153.49 823.03 234.44]
+[ 21.14] Rig validated brace 324 [131.39 779.43 305.94]
+[ 21.29] Rig validated brace 336 [116.   752.27 376.57]
+[ 21.46] Rig validated brace 355 [ 82.25 656.04 581.64]
+[ 21.62] Rig validated brace 367 [ 60.73 545.16 745.23]
+[ 21.77] Rig validated brace 392 [ 32.18 218.14 930.03]
+[ 21.95] Rig validated brace 404 [   4.49   16.01 1022.07]
+[ 22.14] Rig validated brace 419 [ -45.34 -262.88 1127.81]
+[ 22.34] Rig validated brace 433 [-101.57 -541.34 1247.67]
+[ 22.35] Rendering with [('NVIDIA GeForce RTX 4070 Laptop GPU', 'OPTIX')]
+00:32.093  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\brace0313.exr'
+[ 27.36] finished brace0313.exr 4.73 s 4321364
+00:34.609  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\brace0325.exr'
+[ 29.88] finished brace0325.exr 2.39 s 4117891
+00:37.093  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\brace0337.exr'
+[ 32.37] finished brace0337.exr 2.38 s 3731461
+00:39.968  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\brace0356.exr'
+[ 35.23] finished brace0356.exr 2.76 s 3779689
+00:42.375  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\brace0383.exr'
+[ 37.65] finished brace0383.exr 2.31 s 3907123
+00:44.984  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\brace0410.exr'
+[ 40.27] finished brace0410.exr 2.53 s 4393560
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

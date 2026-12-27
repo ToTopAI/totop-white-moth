@@ -1,0 +1,31 @@
+00:00.609  blend            | Read blend: ".\..\动作_v02\三维工程\离塔.blend"
+[  0.32] Rig validated glide 303 [141.49 912.82 141.53]
+[  0.44] Rig validated glide 316 [153.49 823.03 234.44]
+[  0.56] Rig validated glide 324 [131.39 779.43 305.94]
+[  0.68] Rig validated glide 336 [116.   752.27 376.57]
+[  0.80] Rig validated glide 355 [ 82.25 656.04 581.64]
+[  0.92] Rig validated glide 367 [ 60.73 545.16 745.23]
+[  1.04] Rig validated glide 392 [ 32.18 218.14 930.03]
+[  1.16] Rig validated glide 404 [   4.49   16.01 1022.07]
+[  1.29] Rig validated glide 419 [ -45.34 -262.88 1127.81]
+[  1.41] Rig validated glide 433 [-101.57 -541.34 1247.67]
+00:04.000  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[  1.48] Rendering with [('NVIDIA GeForce RTX 4070 Laptop GPU', 'OPTIX')]
+00:09.343  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0343.exr'
+[  6.94] finished glide0343.exr 5.46 s 3720840
+00:13.218  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0327.exr'
+[ 10.82] finished glide0327.exr 3.78 s 4340118
+00:16.828  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0365.exr'
+[ 14.43] finished glide0365.exr 3.53 s 3609137
+00:20.781  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0393.exr'
+[ 18.38] finished glide0393.exr 3.87 s 3975865
+00:25.343  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0413.exr'
+[ 22.95] finished glide0413.exr 4.47 s 4215190
+00:29.312  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0309.exr'
+[ 26.93] finished glide0309.exr 3.88 s 4316341
+00:32.531  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0432.exr'
+[ 30.15] finished glide0432.exr 3.13 s 2110916
+[ 30.24] cooling 84
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

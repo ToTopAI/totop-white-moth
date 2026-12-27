@@ -1,0 +1,22 @@
+00:00.859  blend            | Read blend: ".\..\动作_v02\三维工程\离塔.blend"
+[  0.38] Rig validated glide 303 [141.49 912.82 141.53]
+[  0.38] Rig validated glide 316 [153.49 823.03 234.44]
+[  0.39] Rig validated glide 324 [131.39 779.43 305.94]
+[  0.39] Rig validated glide 336 [116.   752.27 376.57]
+[  0.40] Rig validated glide 355 [ 82.25 656.04 581.64]
+[  0.40] Rig validated glide 367 [ 60.73 545.16 745.23]
+[  0.41] Rig validated glide 392 [ 32.18 218.14 930.03]
+[  0.41] Rig validated glide 404 [   4.49   16.01 1022.07]
+[  0.42] Rig validated glide 419 [ -45.34 -262.88 1127.81]
+[  0.42] Rig validated glide 433 [-101.57 -541.34 1247.67]
+{"take": "glide", "frames": [303, 439], "frame_and_subframe_positions": 273, "max_arm_vertex_error_m": 0.00043345879903615854, "max_foreleg_segment_length_change_m": 0.00038508889375066246, "other_left_and_mid_max_error_m": 0.0004930855905778969, "first_frame_finger_displacement_from_same_release_m": 3.613772934308028, "hook_spread_first_m": 73.25505020945066, "hook_spread_end_m": 38.76833181026687, "last_visible_endpoint_frame": 432.5, "max_lens_y_of_claws_at_last_sample_px": -212.26736784853392, "max_single_frame_2d_motion_px": 43.936367312260536}
+Traceback (most recent call last):
+  File ".\圣诞夜景\原声开场版\前足修正\飞行动作\edit\measure.py", line 58, in <module>
+    assert start<.003 and max(err)<.003 and max(original)<.003 and segment<.003 and cache[-1,:,1].max()<-10.
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Error: script failed, file: '.\圣诞夜景\原声开场版\前足修正\飞行动作\edit\measure.py', exiting.
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

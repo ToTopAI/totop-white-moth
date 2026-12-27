@@ -1,0 +1,25 @@
+{
+  "title": "All that Christmas snow is just his dandruff.",
+  "captionRectangle": [
+    116,
+    1237,
+    918,
+    1392
+  ],
+  "initialSubtitleLift": 126.23556285727147,
+  "fadeLuma": [
+    126.6,
+    127.0,
+    111.9,
+    95.4,
+    79.6,
+    63.1,
+    47.5,
+    31.9,
+    16.0,
+    -0.0
+  ],
+  "residualAfter104": 0.06895620470810826,
+  "unchangedAudio": true,
+  "coverFromFrame": 15
+}

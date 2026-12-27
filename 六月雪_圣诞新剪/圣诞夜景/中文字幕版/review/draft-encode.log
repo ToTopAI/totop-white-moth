@@ -1,0 +1,80 @@
+$ ffmpeg -version
+$ ffmpeg -hide_banner -h full
+$ ffmpeg -hide_banner -y -i '.\圣诞夜景\中文字幕版\work\christmas.nut' -i '.\work\bells_and_air.wav' -i '.\圣诞夜景\中文字幕版\edit\zh-open.png' -filter_complex_script '.\圣诞夜景\中文字幕版\filtergraphs\draft.ffgraph' -map '[vout]' -map '[aout]' -c:v libx264 -preset veryfast -crf 17 -profile:v high -level:v 4.2 -g 48 -keyint_min 12 -force_key_frames 4.5 -bf 3 -threads 10 -x264-params aq-mode=3:aq-strength=0.88:deblock=-1,-1:psy-rd=1.0,0.04 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -video_track_timescale 24000 -maxrate 30M -bufsize 48M -map_metadata -1 -map_chapters -1 -pix_fmt yuv420p -r 24 -c:a aac -b:a 256k -ac 2 -ar 48000 -movflags +faststart '.\圣诞夜景\中文字幕版\review\.draft-candidate-71d0dc8f0c224f5ba46195c610336a51.mp4'
+-filter_complex_script is deprecated, use -/filter_complex .\圣诞夜景\中文字幕版\filtergraphs\draft.ffgraph instead
+Input #0, nut, from '.\圣诞夜景\中文字幕版\work\christmas.nut':
+  Metadata:
+    encoder         : Lavf63.1.102
+  Duration: 00:00:11.96, start: 0.000000, bitrate: 350450 kb/s
+  Stream #0:0: Video: ffv1 (FFV1 / 0x31564646), bgr0, 1080x1920, 24 fps, 24 tbr, 49152 tbn
+[aist#1:0/pcm_s24le @ 000001683031ecc0] Guessed Channel Layout: stereo
+Input #1, wav, from '.\work\bells_and_air.wav':
+  Duration: 00:00:12.00, bitrate: 2304 kb/s
+  Stream #1:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+Input #2, png_pipe, from '.\圣诞夜景\中文字幕版\edit\zh-open.png':
+  Duration: N/A, bitrate: N/A
+  Stream #2:0: Video: png, rgba(pc, gbr/unknown/unknown), 1080x1920, 25 fps, 25 tbr, 25 tbn
+Stream mapping:
+  Stream #0:0 (ffv1) -> settb:default
+  Stream #1:0 (pcm_s24le) -> aresample:default
+  Stream #2:0 (png) -> format:default
+  setparams:default -> Stream #0:0 (libx264)
+  asetpts:default -> Stream #0:1 (aac)
+Press [q] to stop, [?] for help
+[libx264 @ 000001683026b780] using SAR=1/1
+[libx264 @ 000001683026b780] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000001683026b780] profile High, level 4.2, 4:2:0, 8-bit
+[libx264 @ 000001683026b780] 264 - core 164 r3192 c24e06c - H.264/MPEG-4 AVC codec - Copyleft 2003-2024 - http://www.videolan.org/x264.html - options: cabac=1 ref=1 deblock=1:-1:-1 analyse=0x3:0x113 me=hex subme=2 psy=1 psy_rd=1.00:0.04 mixed_ref=0 me_range=16 chroma_me=1 trellis=0 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=0 threads=10 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=48 keyint_min=12 scenecut=40 intra_refresh=0 rc_lookahead=10 rc=crf mbtree=1 crf=17.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 vbv_maxrate=30000 vbv_bufsize=48000 crf_max=0.0 nal_hrd=none filler=0 ip_ratio=1.40 aq=3:0.88
+Output #0, mp4, to '.\圣诞夜景\中文字幕版\review\.draft-candidate-71d0dc8f0c224f5ba46195c610336a51.mp4':
+  Metadata:
+    encoder         : Lavf61.7.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 540x960 [SAR 1:1 DAR 9:16], q=2-31, 24 fps, 24k tbn
+      Metadata:
+        encoder         : Lavc61.19.100 libx264
+      Side data:
+        cpb: bitrate max/min/avg: 30000000/0/0 buffer size: 48000000 vbv_delay: N/A
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 256 kb/s
+      Metadata:
+        encoder         : Lavc61.19.100 aac
+frame=    9 fps=0.0 q=22.0 size=     256KiB time=00:00:00.29 bitrate=7191.5kbits/s speed=0.565x    
+frame=   56 fps= 54 q=22.0 size=    2560KiB time=00:00:02.25 bitrate=9320.8kbits/s speed=2.18x    
+frame=  108 fps= 70 q=22.0 size=    5120KiB time=00:00:04.41 bitrate=9496.6kbits/s speed=2.85x    
+frame=  159 fps= 77 q=22.0 size=    7424KiB time=00:00:06.54 bitrate=9297.0kbits/s speed=3.16x    
+frame=  206 fps= 80 q=22.0 size=    9472KiB time=00:00:08.50 bitrate=9128.8kbits/s speed= 3.3x    
+frame=  252 fps= 81 q=22.0 size=   12288KiB time=00:00:10.41 bitrate=9663.7kbits/s speed=3.36x    
+[mp4 @ 00000168303e7600] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 000001683025a5c0] video:14063KiB audio:381KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.065603%
+frame=  288 fps= 88 q=-1.0 Lsize=   14453KiB time=00:00:11.91 bitrate=9935.7kbits/s speed=3.65x    
+[libx264 @ 000001683026b780] frame I:7     Avg QP:17.06  size:118300
+[libx264 @ 000001683026b780] frame P:80    Avg QP:19.79  size: 68991
+[libx264 @ 000001683026b780] frame B:201   Avg QP:21.08  size: 40063
+[libx264 @ 000001683026b780] consecutive B-frames:  6.2%  0.0%  6.2% 87.5%
+[libx264 @ 000001683026b780] mb I  I16..4:  3.1%  6.9% 90.0%
+[libx264 @ 000001683026b780] mb P  I16..4:  4.1%  7.9% 34.8%  P16..4: 18.1% 13.3% 20.8%  0.0%  0.0%    skip: 0.9%
+[libx264 @ 000001683026b780] mb B  I16..4:  1.1%  1.9%  4.9%  B16..8: 22.0% 23.3% 16.9%  direct:23.3%  skip: 6.6%  L0:27.3% L1:28.1% BI:44.6%
+[libx264 @ 000001683026b780] 8x8 transform intra:17.8% inter:18.3%
+[libx264 @ 000001683026b780] coded y,uvDC,uvAC intra: 94.9% 63.3% 26.3% inter: 67.5% 20.6% 2.9%
+[libx264 @ 000001683026b780] i16 v,h,dc,p: 16% 18% 43% 23%
+[libx264 @ 000001683026b780] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 11% 26% 21%  6%  7%  5%  8%  6% 10%
+[libx264 @ 000001683026b780] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 20% 14%  8% 10%  8% 10%  8% 10%
+[libx264 @ 000001683026b780] i8c dc,h,v,p: 53% 24% 18%  5%
+[libx264 @ 000001683026b780] Weighted P-Frames: Y:1.2% UV:0.0%
+[libx264 @ 000001683026b780] kb/s:9599.99
+[aac @ 00000168303341c0] Qavg: 713.042
+$ ffprobe -v error -show_format -show_streams -show_chapters -of json '.\圣诞夜景\中文字幕版\review\.draft-candidate-71d0dc8f0c224f5ba46195c610336a51.mp4'
+$ ffmpeg -hide_banner -v error -xerror -i '.\圣诞夜景\中文字幕版\review\.draft-candidate-71d0dc8f0c224f5ba46195c610336a51.mp4' -map 0:v -map '0:a?' -f null -
+$ ffmpeg -hide_banner -nostats -i '.\圣诞夜景\中文字幕版\review\.draft-candidate-71d0dc8f0c224f5ba46195c610336a51.mp4' -map 0:a:0 -af loudnorm=I=-16.0:TP=-1.3:LRA=11.0:print_format=json -f null -
+PASS  video_streams
+PASS  audio_streams
+PASS  width
+PASS  height
+PASS  duration
+PASS  fps
+PASS  audio_sample_rate
+PASS  video_codec
+PASS  video_profile
+PASS  pixel_format
+PASS  full_decode
+PASS  loudness
+Validation report: .\圣诞夜景\中文字幕版\review\draft\validation.json
+Promoted validated output: .\圣诞夜景\中文字幕版\review\draft.mp4

@@ -1,0 +1,72 @@
+00:00.922  blend            | Read blend: ".\..\动作_v02\三维工程\离塔.blend"
+[  0.40] Rig validated flight 303 [141.49 912.82 141.53]
+[  0.55] Rig validated flight 310 [155.36 865.37 177.98]
+[  0.71] Rig validated flight 319 [144.83 803.04 265.06]
+[  0.86] Rig validated flight 328 [126.31 770.37 327.87]
+[  1.02] Rig validated flight 356 [ 80.36 648.8  595.14]
+00:06.141  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[  1.12] Rendering with [('NVIDIA GeForce RTX 4070 Laptop GPU', 'OPTIX')]
+00:12.625  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0303.exr'
+[  7.75] finished flight0303.exr 6.63 s 4384181
+00:16.688  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0304.exr'
+[ 11.79] finished flight0304.exr 3.93 s 4385491
+00:20.625  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0305.exr'
+[ 15.74] finished flight0305.exr 3.86 s 4383759
+00:24.688  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0306.exr'
+[ 19.82] finished flight0306.exr 3.98 s 4379673
+00:28.750  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0307.exr'
+[ 23.86] finished flight0307.exr 3.95 s 4376332
+[ 23.96] cooling 85
+00:35.157  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0308.exr'
+[ 30.26] finished flight0308.exr 3.97 s 4373210
+00:39.047  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0309.exr'
+[ 34.16] finished flight0309.exr 3.82 s 4367898
+00:42.875  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0310.exr'
+[ 37.99] finished flight0310.exr 3.73 s 4361558
+[ 38.08] cooling 87
+00:49.266  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0311.exr'
+[ 44.37] finished flight0311.exr 3.95 s 4355805
+[ 44.47] cooling 85
+00:55.672  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0312.exr'
+[ 50.77] finished flight0312.exr 3.97 s 4355066
+00:59.485  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0313.exr'
+[ 54.60] finished flight0313.exr 3.73 s 4355385
+[ 54.68] cooling 86
+01:05.766  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0314.exr'
+[ 60.86] finished flight0314.exr 3.85 s 4357144
+[ 60.95] cooling 86
+01:12.110  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0315.exr'
+[ 67.23] finished flight0315.exr 3.95 s 4309851
+01:16.094  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0316.exr'
+[ 71.20] finished flight0316.exr 3.88 s 4312814
+01:20.141  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0317.exr'
+[ 75.26] finished flight0317.exr 3.96 s 4316552
+01:24.110  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0318.exr'
+[ 79.22] finished flight0318.exr 3.87 s 4319030
+01:28.032  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0319.exr'
+[ 83.15] finished flight0319.exr 3.83 s 4276897
+01:32.047  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0320.exr'
+[ 87.16] finished flight0320.exr 3.9 s 4286302
+01:36.188  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0321.exr'
+[ 91.31] finished flight0321.exr 4.04 s 4289488
+01:40.204  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0322.exr'
+[ 95.33] finished flight0322.exr 3.93 s 4301187
+01:44.204  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0323.exr'
+[ 99.33] finished flight0323.exr 3.9 s 4306277
+01:48.125  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0324.exr'
+[103.25] finished flight0324.exr 3.81 s 4363565
+01:52.235  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0325.exr'
+[107.37] finished flight0325.exr 4.0 s 4373604
+01:56.454  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0326.exr'
+[111.58] finished flight0326.exr 4.11 s 4387810
+[111.68] cooling 87
+02:03.016  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0327.exr'
+[118.14] finished flight0327.exr 4.12 s 4447343
+[118.24] cooling 86
+02:09.563  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0328.exr'
+[124.68] finished flight0328.exr 4.11 s 4462467
+02:13.704  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\flight0329.exr'
+[128.82] finished flight0329.exr 4.03 s 4473125
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

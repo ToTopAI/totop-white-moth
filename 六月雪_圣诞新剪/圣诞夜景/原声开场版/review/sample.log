@@ -1,0 +1,15 @@
+00:00.687  blend            | Read blend: ".\..\动作_v02\三维工程\六月雪.blend"
+A start 1752 14 ['Abdominal plate 00', 'Abdominal plate 01', 'Abdominal plate 02', 'Abdominal plate 03', 'Abdominal plate 04', 'Abdominal plate 05', 'Abdominal plate 06', 'Abdominal plate 07', 'Cranium', 'Eye L', 'Eye R', 'Notum', 'Tegula', 'Tegula.001']
+A stationary triangles (326910, 3, 3)
+A 386 camera [1.41 0.49 0.59] head pixel [680.2 653. ] head z 717.05 seconds 0.02
+A 416 camera [1.4  0.48 0.59] head pixel [621.7 659.2] head z 693.11 seconds 0.75
+A 446 camera [1.4  0.47 0.59] head pixel [632.8 641.8] head z 688.66 seconds 1.49
+A 476 camera [1.41 0.47 0.59] head pixel [655.8 616.8] head z 692.7 seconds 2.24
+A 506 camera [1.45 0.48 0.61] head pixel [675.9 632.1] head z 698.33 seconds 3.05
+A 536 camera [1.45 0.47 0.6 ] head pixel [694.  606.3] head z 686.26 seconds 3.87
+A 566 camera [1.43 0.46 0.59] head pixel [693.3 626.1] head z 656.76 seconds 4.65
+A 575 camera [1.42 0.46 0.59] head pixel [686.2 595.4] head z 665.54 seconds 4.88
+A volume_A.npz 25884154
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

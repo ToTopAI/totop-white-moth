@@ -1,0 +1,79 @@
+$ ffmpeg -version
+$ ffmpeg -hide_banner -h full
+$ ffmpeg -hide_banner -y -i '.\圣诞夜景\原声开场版\前足修正\work\master.nut' -i '.\圣诞夜景\原声开场版\work\mix.wav' -filter_complex_script '.\圣诞夜景\原声开场版\前足修正\filtergraphs\draft.ffgraph' -map '[vout]' -map '[aout]' -c:v libx264 -preset veryfast -crf 17 -profile:v high -level:v 4.2 -g 48 -keyint_min 12 -force_key_frames 1.5,3.0,7.5 -bf 3 -threads 10 -x264-params aq-mode=3:aq-strength=0.88:deblock=-1,-1:psy-rd=1.0,0.04 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -video_track_timescale 24000 -maxrate 30M -bufsize 48M -map_metadata -1 -map_chapters -1 -pix_fmt yuv420p -r 24 -c:a aac -b:a 256k -ac 2 -ar 48000 -movflags +faststart '.\圣诞夜景\原声开场版\前足修正\review\.draft-candidate-379490e4ced54691a4154a90694ab866.mp4'
+-filter_complex_script is deprecated, use -/filter_complex .\圣诞夜景\原声开场版\前足修正\filtergraphs\draft.ffgraph instead
+Input #0, nut, from '.\圣诞夜景\原声开场版\前足修正\work\master.nut':
+  Metadata:
+    encoder         : Lavf63.1.102
+  Duration: 00:00:14.96, start: 0.000000, bitrate: 353649 kb/s
+  Stream #0:0: Video: ffv1 (FFV1 / 0x31564646), bgr0, 1080x1920, 24 fps, 24 tbr, 49152 tbn
+[aist#1:0/pcm_s24le @ 0000028b0a623280] Guessed Channel Layout: stereo
+Input #1, wav, from '.\圣诞夜景\原声开场版\work\mix.wav':
+  Duration: 00:00:15.00, bitrate: 2304 kb/s
+  Stream #1:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+Stream mapping:
+  Stream #0:0 (ffv1) -> settb:default
+  Stream #1:0 (pcm_s24le) -> aresample:default
+  setparams:default -> Stream #0:0 (libx264)
+  asetpts:default -> Stream #0:1 (aac)
+Press [q] to stop, [?] for help
+[libx264 @ 0000028b0a643240] using SAR=1/1
+[libx264 @ 0000028b0a643240] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0000028b0a643240] profile High, level 4.2, 4:2:0, 8-bit
+[libx264 @ 0000028b0a643240] 264 - core 164 r3192 c24e06c - H.264/MPEG-4 AVC codec - Copyleft 2003-2024 - http://www.videolan.org/x264.html - options: cabac=1 ref=1 deblock=1:-1:-1 analyse=0x3:0x113 me=hex subme=2 psy=1 psy_rd=1.00:0.04 mixed_ref=0 me_range=16 chroma_me=1 trellis=0 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=0 threads=10 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=48 keyint_min=12 scenecut=40 intra_refresh=0 rc_lookahead=10 rc=crf mbtree=1 crf=17.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 vbv_maxrate=30000 vbv_bufsize=48000 crf_max=0.0 nal_hrd=none filler=0 ip_ratio=1.40 aq=3:0.88
+Output #0, mp4, to '.\圣诞夜景\原声开场版\前足修正\review\.draft-candidate-379490e4ced54691a4154a90694ab866.mp4':
+  Metadata:
+    encoder         : Lavf61.7.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 540x960 [SAR 1:1 DAR 9:16], q=2-31, 24 fps, 24k tbn
+      Metadata:
+        encoder         : Lavc61.19.100 libx264
+      Side data:
+        cpb: bitrate max/min/avg: 30000000/0/0 buffer size: 48000000 vbv_delay: N/A
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 256 kb/s
+      Metadata:
+        encoder         : Lavc61.19.100 aac
+frame=    5 fps=0.0 q=22.0 size=       0KiB time=00:00:00.12 bitrate=   3.1kbits/s speed=0.241x    
+frame=   42 fps= 41 q=22.0 size=    1792KiB time=00:00:01.66 bitrate=8808.3kbits/s speed=1.62x    
+frame=   87 fps= 56 q=22.0 size=    3328KiB time=00:00:03.54 bitrate=7697.9kbits/s speed=2.28x    
+frame=  130 fps= 63 q=22.0 size=    5376KiB time=00:00:05.33 bitrate=8257.6kbits/s speed=2.59x    
+frame=  172 fps= 67 q=19.0 size=    7680KiB time=00:00:07.08 bitrate=8882.1kbits/s speed=2.74x    
+frame=  216 fps= 70 q=22.0 size=    9984KiB time=00:00:08.91 bitrate=9172.6kbits/s speed=2.89x    
+frame=  259 fps= 72 q=22.0 size=   11776KiB time=00:00:10.70 bitrate=9008.8kbits/s speed=2.97x    
+frame=  301 fps= 73 q=22.0 size=   13824KiB time=00:00:12.45 bitrate=9090.0kbits/s speed=3.02x    
+[mp4 @ 0000028b0a8aebc0] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0000028b0a625100] video:17091KiB audio:465KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.065479%
+frame=  360 fps= 79 q=-1.0 Lsize=   17567KiB time=00:00:14.91 bitrate=9647.5kbits/s speed=3.26x    
+[libx264 @ 0000028b0a643240] frame I:9     Avg QP:16.65  size:123891
+[libx264 @ 0000028b0a643240] frame P:98    Avg QP:19.58  size: 68516
+[libx264 @ 0000028b0a643240] frame B:253   Avg QP:21.06  size: 38224
+[libx264 @ 0000028b0a643240] consecutive B-frames:  5.6%  0.0%  6.7% 87.8%
+[libx264 @ 0000028b0a643240] mb I  I16..4:  2.8%  7.0% 90.2%
+[libx264 @ 0000028b0a643240] mb P  I16..4:  3.7%  7.5% 33.5%  P16..4: 21.4% 13.0% 20.5%  0.0%  0.0%    skip: 0.5%
+[libx264 @ 0000028b0a643240] mb B  I16..4:  0.9%  2.0%  4.9%  B16..8: 22.4% 22.3% 15.8%  direct:25.0%  skip: 6.7%  L0:27.9% L1:28.1% BI:44.0%
+[libx264 @ 0000028b0a643240] 8x8 transform intra:17.8% inter:19.4%
+[libx264 @ 0000028b0a643240] coded y,uvDC,uvAC intra: 95.1% 64.1% 26.0% inter: 66.7% 20.3% 3.4%
+[libx264 @ 0000028b0a643240] i16 v,h,dc,p: 16% 18% 42% 23%
+[libx264 @ 0000028b0a643240] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 24% 21%  6%  7%  6%  8%  7%  9%
+[libx264 @ 0000028b0a643240] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 19% 13%  8% 11%  9% 10%  8%  9%
+[libx264 @ 0000028b0a643240] i8c dc,h,v,p: 53% 23% 19%  5%
+[libx264 @ 0000028b0a643240] Weighted P-Frames: Y:2.0% UV:0.0%
+[libx264 @ 0000028b0a643240] kb/s:9333.50
+[aac @ 0000028b0a61a700] Qavg: 13880.759
+$ ffprobe -v error -show_format -show_streams -show_chapters -of json '.\圣诞夜景\原声开场版\前足修正\review\.draft-candidate-379490e4ced54691a4154a90694ab866.mp4'
+$ ffmpeg -hide_banner -v error -xerror -i '.\圣诞夜景\原声开场版\前足修正\review\.draft-candidate-379490e4ced54691a4154a90694ab866.mp4' -map 0:v -map '0:a?' -f null -
+$ ffmpeg -hide_banner -nostats -i '.\圣诞夜景\原声开场版\前足修正\review\.draft-candidate-379490e4ced54691a4154a90694ab866.mp4' -map 0:a:0 -af loudnorm=I=-16.0:TP=-1.3:LRA=11.0:print_format=json -f null -
+PASS  video_streams
+PASS  audio_streams
+PASS  width
+PASS  height
+PASS  duration
+PASS  fps
+PASS  audio_sample_rate
+PASS  video_codec
+PASS  video_profile
+PASS  pixel_format
+PASS  full_decode
+PASS  loudness
+Validation report: .\圣诞夜景\原声开场版\前足修正\review\draft\validation.json
+Archived prior output: .\圣诞夜景\原声开场版\前足修正\review\.video-workbench-archive\draft-20261226-113611-692893-379490e4ced54691a4154a90694ab866.mp4
+Promoted validated output: .\圣诞夜景\原声开场版\前足修正\review\draft.mp4

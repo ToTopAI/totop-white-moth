@@ -1,0 +1,11 @@
+{
+  "source": "六月雪_前足修正_开场字幕_1080p.mp4",
+  "replacement": "print-flight.mp4",
+  "output": "六月雪_飞行修正_开场字幕_1080p.mp4",
+  "total_video_packets": 360,
+  "first_replaced_frame": 180,
+  "original_packets_preserved_at_start": 180,
+  "original_packets_preserved_at_end": 7,
+  "unchanged_AAC_packets": 705,
+  "start_and_sound_bit_exact": true
+}

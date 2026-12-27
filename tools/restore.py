@@ -28,7 +28,7 @@ def sha256(path: Path) -> str:
 def target(path: str) -> Path:
     parts = PurePosixPath(path).parts
     if (not parts or path.startswith('/') or '\\' in path or ':' in path
-            or any(p in ('', '.', '..') or p.startswith('.') or p.endswith((' ', '.')) for p in parts)):
+            or any(p in ('', '.', '..') or (p.startswith('.') and p != '.video-workbench-archive') or p.endswith((' ', '.')) for p in parts)):
         raise ValueError(f'Invalid asset path {path!r}')
     cur = ROOT
     for part in parts:
@@ -40,10 +40,29 @@ def target(path: str) -> Path:
     return cur
 
 
-def read_manifest():
+def read_manifest(recut=False):
     data = json.loads((ROOT / 'assets.json').read_text(encoding='utf8'))
     if data['repository'] != 'ToTopAI/totop-white-moth' or data['version'] != 'v2.0.0':
         raise SystemExit('The attachment index belongs to a different release.')
+    if recut:
+        supplement = json.loads((ROOT / 'recut-assets.json').read_text(encoding='utf8'))
+        if (supplement['repository'] != data['repository'] or supplement['version'] != 'v2.1.0'
+                or supplement['base'] != data['version']):
+            raise ValueError('Unsupported recut or original version')
+        required = {
+            'Summer-Snow-1080p.mp4', 'Summer-Snow-Christmas-1080p.mp4',
+            'Liftoff-1080p.mp4', 'The-False-Eye-1080p.mp4', 'Sound-Sources.zip',
+            'v02-Summer-Snow.blend', 'v02-Liftoff.blend',
+        }
+        data['assets'] = [a for a in data['assets'] if a['asset'] in required]
+        if len(data['assets']) != len(required):
+            raise ValueError('Missing originals for the recut')
+        for a in supplement['assets']:
+            if not a['asset'].startswith(('Recut-', 'Summer-Snow-Flight-')):
+                raise ValueError('Unexpected recut attachment name')
+            if not all(p.startswith('六月雪_圣诞新剪/') for p in payload(a)):
+                raise ValueError('Recut file outside the edition folder')
+            data['assets'].append(a)
     seen_names, seen_paths = set(), set()
     for asset in data['assets']:
         name = asset['asset']
@@ -105,7 +124,10 @@ def receive(src, dest: Path, meta: dict):
 
 
 def download(asset: dict, dest: Path):
-    req = Request(ORIGIN + quote(asset['asset']), headers={'User-Agent': 'White-Moth-Archive/2.0'})
+    origin = ORIGIN
+    if asset['asset'].startswith(('Recut-', 'Summer-Snow-Flight-')):
+        origin = ORIGIN.replace('/v2.0.0/', '/v2.1.0/')
+    req = Request(origin + quote(asset['asset']), headers={'User-Agent': 'White-Moth-Archive/2.1'})
     for trial in range(3):
         try:
             with urlopen(req, timeout=150) as stream:
@@ -118,7 +140,7 @@ def download(asset: dict, dest: Path):
 
 
 def restore(args):
-    assets = read_manifest()
+    assets = read_manifest(args.recut)
     if args.list:
         for row in assets:
             print(f"{row['asset']:<36} {row['bytes']/2**20:>7.1f} MiB   {row.get('path',str(len(payload(row)))+' files')}")
@@ -163,11 +185,15 @@ def restore(args):
                 for p in absent:
                     with z.open(p) as fd:
                         receive(fd, target(p), row['members'][p])
-    print('Ready. Open 动作_v02/白蛾_新旧对照.html or one of the packed scenes.')
+    if args.recut:
+        print('Ready. Open 六月雪_圣诞新剪/项目说明.md for the Christmas edition.')
+    else:
+        print('Ready. Open 动作_v02/白蛾_新旧对照.html or one of the packed scenes.')
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--recut', action='store_true', help='restore Christmas edits and the original assets they need')
     group = parser.add_mutually_exclusive_group()
     group.add_argument('--list', action='store_true', help='show available assets')
     group.add_argument('--from-dir', type=Path, help='restore from a local folder of Release files')

@@ -1,0 +1,6 @@
+$ ffprobe -v error -show_format -show_streams -show_chapters -of json '.\圣诞夜景\成片\六月雪_圣诞夜景_1080p.mp4'
+$ ffmpeg -hide_banner -nostats -i '.\圣诞夜景\成片\六月雪_圣诞夜景_1080p.mp4' -map 0:1 -af volumedetect -f null -
+$ ffmpeg -hide_banner -loglevel error -y -i '.\圣诞夜景\成片\六月雪_圣诞夜景_1080p.mp4' -vf 'fps=1.000000000000,scale='"'"'min(480,iw)'"'"':-2,tile=4x3:nb_frames=12' -frames:v 1 '.\圣诞夜景\中文曼波版\source\01-_-_1080p-contact.jpg'
+$ ffprobe -v error -show_format -show_streams -show_chapters -of json '.\work\bells_and_air.wav'
+$ ffmpeg -hide_banner -nostats -i '.\work\bells_and_air.wav' -map 0:0 -af volumedetect -f null -
+Source report: .\圣诞夜景\中文曼波版\source\source-report.json

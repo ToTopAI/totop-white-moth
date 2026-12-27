@@ -1,0 +1,546 @@
+{
+  "generated_at": "2026-12-26T10:30:54.501935+00:00",
+  "inputs": [
+    {
+      "normalized": {
+        "audio_streams": [
+          {
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec": "aac",
+            "index": 0,
+            "sample_rate": "48000"
+          }
+        ],
+        "duration_seconds": 5.098667,
+        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video_streams": []
+      },
+      "path": ".\\圣诞夜景\\原声开场版\\source\\recording.m4a",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "136126",
+          "duration": "5.098667",
+          "filename": ".\\圣诞夜景\\原声开场版\\source\\recording.m4a",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 1,
+          "probe_score": 100,
+          "size": "86758",
+          "start_time": "0.044000",
+          "tags": {
+            "compatible_brands": "M4A isommp42",
+            "creation_time": "2026-12-26T10:28:27.000000Z",
+            "iTunSMPB": " 00000000 00000840 000003C0 000000000003B000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000",
+            "major_brand": "M4A ",
+            "minor_version": "0"
+          }
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "0/0",
+            "bit_rate": "130255",
+            "bits_per_sample": 0,
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec_long_name": "unknown",
+            "codec_name": "aac",
+            "codec_tag": "0x6134706d",
+            "codec_tag_string": "mp4a",
+            "codec_type": "audio",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "5.098667",
+            "duration_ts": 244736,
+            "extradata_size": 2,
+            "id": "0x1",
+            "index": 0,
+            "initial_padding": 0,
+            "nb_frames": "239",
+            "profile": "1",
+            "r_frame_rate": "0/0",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "start_pts": 2112,
+            "start_time": "0.044000",
+            "tags": {
+              "creation_time": "2026-12-26T10:28:27.000000Z",
+              "handler_name": "Core Media Audio",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/48000"
+          }
+        ]
+      },
+      "sha256": "7d31655a072d4e3479dc695efdb4261ef0ffd4918289df5d02b102f38d3c36e2",
+      "volume_scans": [
+        {
+          "output": "[Parsed_volumedetect_0 @ 000002b3637da7c0] n_samples: 0\n[Parsed_volumedetect_0 @ 000002b363b82240] n_samples: 485248\n[Parsed_volumedetect_0 @ 000002b363b82240] mean_volume: -48.2 dB\n[Parsed_volumedetect_0 @ 000002b363b82240] max_volume: -25.3 dB\n[Parsed_volumedetect_0 @ 000002b363b82240] histogram_25db: 9\n[Parsed_volumedetect_0 @ 000002b363b82240] histogram_26db: 20\n[Parsed_volumedetect_0 @ 000002b363b82240] histogram_27db: 17\n[Parsed_volumedetect_0 @ 000002b363b82240] histogram_28db: 64\n[Parsed_volumedetect_0 @ 000002b363b82240] histogram_29db: 228\n[Parsed_volumedetect_0 @ 000002b363b82240] histogram_30db: 335",
+          "stream_index": 0
+        }
+      ]
+    },
+    {
+      "normalized": {
+        "audio_streams": [
+          {
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec": "aac",
+            "index": 1,
+            "sample_rate": "48000"
+          }
+        ],
+        "duration_seconds": 12.0,
+        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video_streams": [
+          {
+            "average_frame_rate": "24/1",
+            "codec": "h264",
+            "color_range": "tv",
+            "color_space": "bt709",
+            "height": 1920,
+            "index": 0,
+            "pixel_format": "yuv420p",
+            "real_frame_rate": "24/1",
+            "rotation": null,
+            "width": 1080
+          }
+        ]
+      },
+      "path": ".\\圣诞夜景\\无字幕版\\成片\\六月雪_圣诞夜景_无字幕_1080p.mp4",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "31733018",
+          "duration": "12.000000",
+          "filename": ".\\圣诞夜景\\无字幕版\\成片\\六月雪_圣诞夜景_无字幕_1080p.mp4",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 2,
+          "probe_score": 100,
+          "size": "47599528",
+          "start_time": "0.000000",
+          "tags": {
+            "compatible_brands": "isomiso2avc1mp41",
+            "encoder": "Lavf61.7.100",
+            "major_brand": "isom",
+            "minor_version": "512"
+          }
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "24/1",
+            "bit_rate": "31466946",
+            "bits_per_raw_sample": "8",
+            "chroma_location": "left",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "h264",
+            "codec_tag": "0x31637661",
+            "codec_tag_string": "avc1",
+            "codec_type": "video",
+            "coded_height": 1920,
+            "coded_width": 1080,
+            "color_primaries": "bt709",
+            "color_range": "tv",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "display_aspect_ratio": "9:16",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "12.000000",
+            "duration_ts": 288000,
+            "extradata_size": 51,
+            "field_order": "progressive",
+            "film_grain": 0,
+            "has_b_frames": 2,
+            "height": 1920,
+            "id": "0x1",
+            "index": 0,
+            "is_avc": "true",
+            "level": 42,
+            "nal_length_size": "4",
+            "nb_frames": "288",
+            "pix_fmt": "yuv420p",
+            "profile": "100",
+            "r_frame_rate": "24/1",
+            "refs": 1,
+            "sample_aspect_ratio": "1:1",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "tags": {
+              "encoder": "Lavc61.19.100 libx264",
+              "handler_name": "VideoHandler",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/24000",
+            "width": 1080
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "bit_rate": "259294",
+            "bits_per_sample": 0,
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec_long_name": "unknown",
+            "codec_name": "aac",
+            "codec_tag": "0x6134706d",
+            "codec_tag_string": "mp4a",
+            "codec_type": "audio",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "12.000000",
+            "duration_ts": 576000,
+            "extradata_size": 5,
+            "id": "0x2",
+            "index": 1,
+            "initial_padding": 0,
+            "nb_frames": "564",
+            "profile": "1",
+            "r_frame_rate": "0/0",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "tags": {
+              "handler_name": "SoundHandler",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/48000"
+          }
+        ]
+      },
+      "sha256": "9a7b526cb29276575a70af1bcafc97c40c1951378e3356d7e6bc804dcfa58d06",
+      "volume_scans": [
+        {
+          "output": "[Parsed_volumedetect_0 @ 000001ead7bd3300] n_samples: 0\n[Parsed_volumedetect_0 @ 000001ead7c923c0] n_samples: 1153024\n[Parsed_volumedetect_0 @ 000001ead7c923c0] mean_volume: -18.3 dB\n[Parsed_volumedetect_0 @ 000001ead7c923c0] max_volume: -4.2 dB\n[Parsed_volumedetect_0 @ 000001ead7c923c0] histogram_4db: 34\n[Parsed_volumedetect_0 @ 000001ead7c923c0] histogram_5db: 112\n[Parsed_volumedetect_0 @ 000001ead7c923c0] histogram_6db: 548\n[Parsed_volumedetect_0 @ 000001ead7c923c0] histogram_7db: 1505",
+          "stream_index": 1
+        }
+      ]
+    },
+    {
+      "normalized": {
+        "audio_streams": [
+          {
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec": "aac",
+            "index": 1,
+            "sample_rate": "48000"
+          }
+        ],
+        "duration_seconds": 24.0,
+        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video_streams": [
+          {
+            "average_frame_rate": "24/1",
+            "codec": "h264",
+            "color_range": "tv",
+            "color_space": "bt709",
+            "height": 1920,
+            "index": 0,
+            "pixel_format": "yuv420p",
+            "real_frame_rate": "24/1",
+            "rotation": null,
+            "width": 1080
+          }
+        ]
+      },
+      "path": "..\\动作_v02\\成片\\六月雪_1080p.mp4",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "28364891",
+          "duration": "24.000000",
+          "filename": "..\\动作_v02\\成片\\六月雪_1080p.mp4",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 2,
+          "probe_score": 100,
+          "size": "85094673",
+          "start_time": "0.000000",
+          "tags": {
+            "compatible_brands": "isomiso2avc1mp41",
+            "encoder": "Lavf61.7.100",
+            "major_brand": "isom",
+            "minor_version": "512",
+            "title": "六月雪 | Summer Snow • 02"
+          }
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "24/1",
+            "bit_rate": "28066515",
+            "bits_per_raw_sample": "8",
+            "chroma_location": "left",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "h264",
+            "codec_tag": "0x31637661",
+            "codec_tag_string": "avc1",
+            "codec_type": "video",
+            "coded_height": 1920,
+            "coded_width": 1080,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "display_aspect_ratio": "9:16",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "24.000000",
+            "duration_ts": 576000,
+            "extradata_size": 51,
+            "field_order": "progressive",
+            "film_grain": 0,
+            "has_b_frames": 2,
+            "height": 1920,
+            "id": "0x1",
+            "index": 0,
+            "is_avc": "true",
+            "level": 42,
+            "nal_length_size": "4",
+            "nb_frames": "576",
+            "pix_fmt": "yuv420p",
+            "profile": "100",
+            "r_frame_rate": "24/1",
+            "refs": 1,
+            "sample_aspect_ratio": "1:1",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "tags": {
+              "encoder": "Lavc61.19.100 libx264",
+              "handler_name": "VideoHandler",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/24000",
+            "width": 1080
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "bit_rate": "292434",
+            "bits_per_sample": 0,
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec_long_name": "unknown",
+            "codec_name": "aac",
+            "codec_tag": "0x6134706d",
+            "codec_tag_string": "mp4a",
+            "codec_type": "audio",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "24.000000",
+            "duration_ts": 1152000,
+            "extradata_size": 5,
+            "id": "0x2",
+            "index": 1,
+            "initial_padding": 0,
+            "nb_frames": "1126",
+            "profile": "1",
+            "r_frame_rate": "0/0",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "tags": {
+              "handler_name": "SoundHandler",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/48000"
+          }
+        ]
+      },
+      "sha256": "1b05dda89d36fa1d17b0e6409bd2444cb6c1106e3cf25a451f5c25a3f7e0c0df",
+      "volume_scans": [
+        {
+          "output": "[Parsed_volumedetect_0 @ 000002c88f1f4240] n_samples: 0\n[Parsed_volumedetect_0 @ 000002c88f805180] n_samples: 2304000\n[Parsed_volumedetect_0 @ 000002c88f805180] mean_volume: -17.0 dB\n[Parsed_volumedetect_0 @ 000002c88f805180] max_volume: -1.7 dB\n[Parsed_volumedetect_0 @ 000002c88f805180] histogram_1db: 102\n[Parsed_volumedetect_0 @ 000002c88f805180] histogram_2db: 909\n[Parsed_volumedetect_0 @ 000002c88f805180] histogram_3db: 1494",
+          "stream_index": 1
+        }
+      ]
+    },
+    {
+      "normalized": {
+        "audio_streams": [
+          {
+            "channel_layout": null,
+            "channels": 2,
+            "codec": "pcm_s24le",
+            "index": 0,
+            "sample_rate": "48000"
+          }
+        ],
+        "duration_seconds": 12.0,
+        "format": "wav",
+        "video_streams": []
+      },
+      "path": ".\\work\\bells_and_air.wav",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "2304029",
+          "duration": "12.000000",
+          "filename": ".\\work\\bells_and_air.wav",
+          "format_name": "wav",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 1,
+          "probe_score": 99,
+          "size": "3456044"
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "0/0",
+            "bit_rate": "2304000",
+            "bits_per_raw_sample": "24",
+            "bits_per_sample": 24,
+            "channels": 2,
+            "codec_long_name": "unknown",
+            "codec_name": "pcm_s24le",
+            "codec_tag": "0x0001",
+            "codec_tag_string": "[1][0][0][0]",
+            "codec_type": "audio",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 0,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "12.000000",
+            "duration_ts": 576000,
+            "index": 0,
+            "initial_padding": 0,
+            "r_frame_rate": "0/0",
+            "sample_fmt": "s32",
+            "sample_rate": "48000",
+            "time_base": "1/48000"
+          }
+        ]
+      },
+      "sha256": "82d70145b326b9f3fc9896d842599cca6089fe98185c5346466f3d82ed9e2bd7",
+      "volume_scans": [
+        {
+          "output": "[Parsed_volumedetect_0 @ 00000233de08a140] n_samples: 0\n[Parsed_volumedetect_0 @ 00000233ddff6480] n_samples: 1152000\n[Parsed_volumedetect_0 @ 00000233ddff6480] mean_volume: -18.3 dB\n[Parsed_volumedetect_0 @ 00000233ddff6480] max_volume: -4.1 dB\n[Parsed_volumedetect_0 @ 00000233ddff6480] histogram_4db: 34\n[Parsed_volumedetect_0 @ 00000233ddff6480] histogram_5db: 125\n[Parsed_volumedetect_0 @ 00000233ddff6480] histogram_6db: 555\n[Parsed_volumedetect_0 @ 00000233ddff6480] histogram_7db: 1540",
+          "stream_index": 0
+        }
+      ]
+    }
+  ]
+}

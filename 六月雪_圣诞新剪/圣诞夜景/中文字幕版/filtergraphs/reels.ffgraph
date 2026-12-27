@@ -1,0 +1,5 @@
+[0:v]settb=1/24,setpts=N,format=rgb24[base];
+[2:v]format=rgba,loop=loop=287:size=1:start=0,settb=1/24,setpts=N,fade=t=out:s=96:n=8:alpha=1[words];
+[base][words]overlay=x=0:y=0:format=rgb:alpha=straight:enable='between(n,0,103)':eof_action=pass:repeatlast=0[captioned];
+[captioned]scale=1080:1920:flags=lanczos+accurate_rnd+full_chroma_int:in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p,setsar=1,setparams=range=limited:colorspace=bt709:color_primaries=bt709:color_trc=bt709[vout];
+[1:a]aresample=48000,atrim=start_sample=0:end_sample=576000,asetpts=PTS-STARTPTS[aout]

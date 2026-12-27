@@ -1,0 +1,71 @@
+{
+  "reels": {
+    "AAC_sha256_with_packet_lengths": "7b52f8fb42127bbb4ee77f0dbb9a3d62b660ad8bced5246079f7944c3e0f6470",
+    "identical_audio_to_original": true,
+    "voice_corr": 1.0,
+    "bed_corr": 0.9998,
+    "dry_gap_peak_dbfs": -200.0,
+    "pre_cue_lr_difference_dbfs": -102.44,
+    "voice_delay_samples": 0,
+    "bed_delay_samples": 0,
+    "name": "六月雪_前足修正_无字幕_1080p.mp4",
+    "sha256": "b9f8111142dbe53e92923eb6076d0a857368ff97f576ac7a6593ba366f9918fc",
+    "LUFS": -16.02,
+    "dBTP": -3.7,
+    "frames": 360,
+    "seconds": 15,
+    "resolution": "1080x1920",
+    "fps": 24,
+    "subtitle_tracks": 0
+  },
+  "text": {
+    "AAC_sha256_with_packet_lengths": "7b52f8fb42127bbb4ee77f0dbb9a3d62b660ad8bced5246079f7944c3e0f6470",
+    "identical_audio_to_original": true,
+    "voice_corr": 1.0,
+    "bed_corr": 0.9998,
+    "dry_gap_peak_dbfs": -200.0,
+    "pre_cue_lr_difference_dbfs": -102.44,
+    "voice_delay_samples": 0,
+    "bed_delay_samples": 0,
+    "name": "六月雪_前足修正_开场字幕_1080p.mp4",
+    "sha256": "835724f4bb06f3e3cfa858ae9daafe420b64d41c32aca011a38f36692753e3ad",
+    "LUFS": -16.02,
+    "dBTP": -3.7,
+    "frames": 360,
+    "seconds": 15,
+    "resolution": "1080x1920",
+    "fps": 24,
+    "subtitle_tracks": 0
+  },
+  "title_delta_min_before_fade": 170.66073,
+  "caption_delta_max_after_cue": 1.52125,
+  "max_version_difference_after_cue_RGB8": 1.26714,
+  "max_unchanged_upper_area_difference_RGB8": 1.2136,
+  "max_difference_after_rejoin_RGB8": 1.23231,
+  "foreleg_region_change_median_RGB8": 7.95897,
+  "no_frozen_frames": true,
+  "identical_sound_between_versions": true,
+  "audio_cue_seconds": 3.0,
+  "previous_masters_unchanged": true,
+  "original_sources_unchanged": true,
+  "right_claw_world_space_drift_max_m": 0.0,
+  "median_shin_slope_degrees": 7.03,
+  "contact_samples": 287,
+  "blend_overlap": {
+    "lead": {
+      "frames": 72,
+      "mean_absolute_before_blending": 1.7539,
+      "worst_mean": 1.952
+    },
+    "city": {
+      "frames": 108,
+      "mean_absolute_before_blending": 1.77318,
+      "worst_mean": 2.047
+    },
+    "river": {
+      "frames": 27,
+      "mean_absolute_before_blending": 1.77778,
+      "worst_mean": 1.929
+    }
+  }
+}

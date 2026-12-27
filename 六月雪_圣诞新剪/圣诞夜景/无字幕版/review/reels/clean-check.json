@@ -1,0 +1,15 @@
+{
+  "full_decode": true,
+  "frames": 288,
+  "subtitle_streams": 0,
+  "overlay_count": 0,
+  "old_caption_area_max_mean_abs_difference_RGB8": 3.13,
+  "frame_max_mean_abs_difference_RGB8": 2.75,
+  "original_soundtrack_identical": true,
+  "AAC_packets": 564,
+  "cover_index": 15,
+  "LUFS": "-16.08",
+  "dBTP": "-4.25",
+  "previous_masters_intact": true,
+  "sha256": "9a7b526cb29276575a70af1bcafc97c40c1951378e3356d7e6bc804dcfa58d06"
+}

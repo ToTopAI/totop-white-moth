@@ -1,0 +1,72 @@
+{
+  "master_sha256": "05d64e3aba3d7dce7d885b2d1a6cbdc9c8aa68915ace2e25afade40b0035a833",
+  "bytes": 47692165,
+  "cover_sha256": "316541edebc6e7f18a4ac7c27ce5a85e9b8e53f88c9d7f6725fa830c153f20b9",
+  "cover_frame": 15,
+  "previous_untouched": {
+    "六月雪_圣诞新剪_一句话版.mp4": "a8bc6446284d1fe0f3500ca08b4daf5169782824d587e705ac135fc58defcf3b",
+    "六月雪_圣诞新剪_一句话封面.jpg": "86450aa1cfc0bff99f0035e0708a8dbe3db50f29ddbbe0a1823604d3bd58d8a0"
+  },
+  "stereo_aac_packet_data_sha256": "77e6c1ce137b3d118e596868c0b28278e6a5d3ba57cfe04105ed481a39fafd06",
+  "identical_audio_packets": 564,
+  "matching_timestamps": 288,
+  "title_rect": [
+    67,
+    1187,
+    968,
+    1446
+  ],
+  "title_mean_in_opaque_area_95_to_107": [
+    233.3,
+    233.51,
+    209.88,
+    185.17,
+    160.82,
+    135.99,
+    112.22,
+    87.1,
+    62.84,
+    38.59,
+    38.17,
+    36.15,
+    35.33
+  ],
+  "top_700_rows_mean_absolute_delta_RGB8": [
+    0.675,
+    1.535,
+    2.205,
+    2.273
+  ],
+  "tree_star": {
+    "centroid_offset_median_xy_px": [
+      0.056,
+      0.228
+    ],
+    "step_residual_px_p50_p95_max": [
+      0.045,
+      0.103,
+      0.942
+    ],
+    "glow_energy_min_median_max": [
+      2497528.0,
+      2794593.2,
+      2877267.5
+    ]
+  },
+  "ferry_mast_star": {
+    "centroid_offset_median_xy_px": [
+      -0.272,
+      -0.088
+    ],
+    "step_residual_px_p50_p95_max": [
+      0.065,
+      0.15,
+      0.29
+    ],
+    "glow_energy_min_median_max": [
+      75809.4,
+      115673.2,
+      140415.9
+    ]
+  }
+}

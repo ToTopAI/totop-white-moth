@@ -1,0 +1,97 @@
+{
+  "brief": {
+    "purpose": "只修 7.5 秒之后画面右前腿。松爪后不横扫眼睛或口器，前足从胸侧弯曲回收，爪尖稍后蜷起。保持前 180 帧和两条原版的全程音轨。",
+    "audience": "竖屏社媒短片",
+    "speech": "原来圣诞节下的雪，都是它的头皮屑"
+  },
+  "sourceReport": "source/source-report.json",
+  "sources": [
+    {
+      "id": "base",
+      "path": "source/source-report.json#inputs[0]",
+      "role": "前足修正版，无字幕。"
+    },
+    {
+      "id": "baseTitle",
+      "path": "source/source-report.json#inputs[1]",
+      "role": "前足修正版，开场两行白字。"
+    },
+    {
+      "id": "river",
+      "path": "source/source-report.json#inputs[2]",
+      "role": "离塔原始摄影机与 1080p 原片。"
+    },
+    {
+      "id": "audio",
+      "path": "source/source-report.json#inputs[3]",
+      "role": "原声开场及音乐混音，检查入点用。"
+    },
+    {
+      "id": "scene",
+      "path": "../../../../../动作_v02/三维工程/离塔.blend",
+      "role": "本地原始三维场景、灯光、镜头、雪和其余五条腿。"
+    }
+  ],
+  "tracks": [
+    {
+      "name": "V1",
+      "start": 0,
+      "endExclusive": 180,
+      "source": [
+        "base",
+        "baseTitle"
+      ],
+      "contents": "每版原样保留 7.5 秒前的画面。"
+    },
+    {
+      "name": "V2",
+      "start": 180,
+      "endExclusive": 360,
+      "source": "river",
+      "srcInterval": [
+        303,
+        483
+      ],
+      "contents": "重算右前腿和四个爪尖的关节旋转。头部、胸部、翅膀、其余腿的动作与上一版一致。"
+    },
+    {
+      "name": "A1",
+      "start": 0,
+      "endExclusive": 720000,
+      "source": [
+        "base",
+        "baseTitle"
+      ],
+      "contents": "AAC 整段复制。保留原录音，音乐从第三秒开始。"
+    }
+  ],
+  "delivery": {
+    "fps": 24,
+    "totalFrames": 360,
+    "duration": 15,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "codec": "H.264 High BT.709",
+    "sound": "AAC 48 kHz stereo",
+    "targetLUFS": -16,
+    "maxTruePeak": -1.3
+  },
+  "review": [
+    "首尾、7.5 秒离塔切镜、8.5 至 10.5 秒正面振翅、12 秒腹下仰视和前爪离画时检查。",
+    "对照中足与前足、眼睛与前足投影，检查接头和爪尖，不穿过口器。",
+    "核验头 180 帧逐包一致，音轨逐包一致，成片各 360 帧，15 秒，两版使用同一段飞行。"
+  ],
+  "retake": {
+    "source": "离塔.blend",
+    "frame_offset": 123,
+    "positions": "work/rig-C.npz",
+    "solver": "edit/kinetics.py",
+    "rig": "edit/motion.py",
+    "color": "edit/grade.py",
+    "composite": "edit/flight.py",
+    "cache": "work/fixed",
+    "screen_direction": "画面右侧，原始前足代号 E"
+  }
+}

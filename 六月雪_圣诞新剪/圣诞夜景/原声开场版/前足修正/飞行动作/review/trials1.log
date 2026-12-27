@@ -1,0 +1,47 @@
+00:00.672  blend            | Read blend: ".\..\动作_v02\三维工程\离塔.blend"
+[  0.38] Rig validated close 303 [141.49 912.82 141.53]
+[  0.51] Rig validated close 316 [153.49 823.03 234.44]
+[  0.65] Rig validated close 324 [131.39 779.43 305.94]
+[  0.79] Rig validated close 336 [116.   752.27 376.57]
+[  0.92] Rig validated close 355 [ 82.25 656.04 581.64]
+[  1.05] Rig validated close 367 [ 60.73 545.16 745.23]
+[  1.19] Rig validated close 392 [ 32.18 218.14 930.03]
+[  1.33] Rig validated close 404 [   4.49   16.01 1022.07]
+[  1.47] Rig validated close 419 [ -45.34 -262.88 1127.81]
+[  1.61] Rig validated close 433 [-101.57 -541.34 1247.67]
+00:04.578  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[  1.70] Rendering with [('NVIDIA GeForce RTX 4070 Laptop GPU', 'OPTIX')]
+00:09.141  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\close0342.exr'
+[  6.38] finished close0342.exr 4.68 s 3742754
+00:11.437  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\close0317.exr'
+[  8.69] finished close0317.exr 2.22 s 4431323
+00:13.562  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\close0373.exr'
+[ 10.84] finished close0373.exr 2.07 s 3792858
+00:15.797  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\close0404.exr'
+[ 13.03] finished close0404.exr 2.08 s 4283999
+00:18.016  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\close0420.exr'
+[ 15.25] finished close0420.exr 2.14 s 3874036
+[ 15.69] Rig validated lift 303 [141.49 912.82 141.53]
+[ 15.82] Rig validated lift 316 [153.49 823.03 234.44]
+[ 15.94] Rig validated lift 324 [131.39 779.43 305.94]
+[ 16.06] Rig validated lift 336 [116.   752.27 376.57]
+[ 16.20] Rig validated lift 355 [ 82.25 656.04 581.64]
+[ 16.33] Rig validated lift 367 [ 60.73 545.16 745.23]
+[ 16.47] Rig validated lift 392 [ 32.18 218.14 930.03]
+[ 16.61] Rig validated lift 404 [   4.49   16.01 1022.07]
+[ 16.75] Rig validated lift 419 [ -45.34 -262.88 1127.81]
+[ 16.89] Rig validated lift 433 [-101.57 -541.34 1247.67]
+[ 16.89] Rendering with [('NVIDIA GeForce RTX 4070 Laptop GPU', 'OPTIX')]
+00:23.125  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\lift0342.exr'
+[ 20.38] finished lift0342.exr 3.33 s 3744632
+00:25.516  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\lift0317.exr'
+[ 22.78] finished lift0317.exr 2.3 s 4430808
+00:27.781  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\lift0373.exr'
+[ 25.03] finished lift0373.exr 2.17 s 3793096
+00:30.156  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\lift0404.exr'
+[ 27.41] finished lift0404.exr 2.29 s 4280195
+00:32.812  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\trial\lift0420.exr'
+[ 30.09] finished lift0420.exr 2.56 s 3872185
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

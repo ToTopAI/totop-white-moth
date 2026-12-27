@@ -1,0 +1,86 @@
+$ ffmpeg -version
+$ ffmpeg -hide_banner -h full
+$ ffmpeg -hide_banner -y -i '.\work\flight540.nut' -i '.\work\bells_and_air.wav' -i '.\edit\type\en-0.png' -i '.\edit\type\en-1.png' -filter_complex_script '.\filtergraphs\draft.ffgraph' -map '[vout]' -map '[aout]' -c:v libx264 -preset medium -crf 15.0 -profile:v high -level:v 4.2 -g 48 -keyint_min 12 -force_key_frames 4.5 -bf 3 -threads 10 -x264-params aq-mode=3:aq-strength=0.88:deblock=-1,-1:psy-rd=1.0,0.04 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -video_track_timescale 24000 -maxrate 30M -bufsize 48M -map_metadata -1 -map_chapters -1 -pix_fmt yuv420p -r 24 -c:a aac -b:a 256k -ac 2 -ar 48000 -movflags +faststart '.\review\.draft-candidate-cd746c43e32a46dcb360c69e70431ad9.mp4'
+-filter_complex_script is deprecated, use -/filter_complex .\filtergraphs\draft.ffgraph instead
+Input #0, nut, from '.\work\flight540.nut':
+  Metadata:
+    encoder         : Lavf63.1.102
+  Duration: 00:00:11.96, start: 0.000000, bitrate: 97642 kb/s
+  Stream #0:0: Video: ffv1 (FFV1 / 0x31564646), bgr0, 540x960, 24 fps, 24 tbr, 49152 tbn
+[aist#1:0/pcm_s24le @ 000001fd4f59d9c0] Guessed Channel Layout: stereo
+Input #1, wav, from '.\work\bells_and_air.wav':
+  Duration: 00:00:12.00, bitrate: 2304 kb/s
+  Stream #1:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+Input #2, png_pipe, from '.\edit\type\en-0.png':
+  Duration: N/A, bitrate: N/A
+  Stream #2:0: Video: png, rgba(pc, gbr/unknown/unknown), 1080x1920, 25 fps, 25 tbr, 25 tbn
+Input #3, png_pipe, from '.\edit\type\en-1.png':
+  Duration: N/A, bitrate: N/A
+  Stream #3:0: Video: png, rgba(pc, gbr/unknown/unknown), 1080x1920, 25 fps, 25 tbr, 25 tbn
+Stream mapping:
+  Stream #0:0 (ffv1) -> settb:default
+  Stream #1:0 (pcm_s24le) -> aresample:default
+  Stream #2:0 (png) -> scale:default
+  Stream #3:0 (png) -> scale:default
+  setparams:default -> Stream #0:0 (libx264)
+  asetpts:default -> Stream #0:1 (aac)
+Press [q] to stop, [?] for help
+[libx264 @ 000001fd4f5b4a00] using SAR=1/1
+[libx264 @ 000001fd4f5b4a00] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000001fd4f5b4a00] profile High, level 4.2, 4:2:0, 8-bit
+[libx264 @ 000001fd4f5b4a00] 264 - core 164 r3192 c24e06c - H.264/MPEG-4 AVC codec - Copyleft 2003-2024 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:-1:-1 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.04 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-3 threads=10 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=48 keyint_min=12 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=15.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 vbv_maxrate=30000 vbv_bufsize=48000 crf_max=0.0 nal_hrd=none filler=0 ip_ratio=1.40 aq=3:0.88
+Output #0, mp4, to '.\review\.draft-candidate-cd746c43e32a46dcb360c69e70431ad9.mp4':
+  Metadata:
+    encoder         : Lavf61.7.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 540x960 [SAR 1:1 DAR 9:16], q=2-31, 24 fps, 24k tbn
+      Metadata:
+        encoder         : Lavc61.19.100 libx264
+      Side data:
+        cpb: bitrate max/min/avg: 30000000/0/0 buffer size: 48000000 vbv_delay: N/A
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 256 kb/s
+      Metadata:
+        encoder         : Lavc61.19.100 aac
+frame=    5 fps=0.0 q=20.0 size=     256KiB time=00:00:00.12 bitrate=16780.3kbits/s speed=0.24x    
+frame=   69 fps= 67 q=20.0 size=    3840KiB time=00:00:02.79 bitrate=11268.4kbits/s speed=2.71x    
+frame=  129 fps= 84 q=20.0 size=    7936KiB time=00:00:05.29 bitrate=12285.7kbits/s speed=3.43x    
+frame=  190 fps= 92 q=20.0 size=   11264KiB time=00:00:07.83 bitrate=11779.8kbits/s speed=3.79x    
+frame=  243 fps= 94 q=20.0 size=   14592KiB time=N/A bitrate=N/A speed=N/A    
+[mp4 @ 000001fd4f85eb40] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 000001fd4f59c880] video:17611KiB audio:381KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.052541%
+frame=  288 fps= 99 q=-1.0 Lsize=   18001KiB time=00:00:11.91 bitrate=12374.8kbits/s speed= 4.1x    
+[libx264 @ 000001fd4f5b4a00] frame I:7     Avg QP:14.61  size:139667
+[libx264 @ 000001fd4f5b4a00] frame P:86    Avg QP:17.31  size: 83134
+[libx264 @ 000001fd4f5b4a00] frame B:195   Avg QP:18.74  size: 50800
+[libx264 @ 000001fd4f5b4a00] consecutive B-frames:  9.0%  1.4%  2.1% 87.5%
+[libx264 @ 000001fd4f5b4a00] mb I  I16..4:  4.6% 40.5% 54.9%
+[libx264 @ 000001fd4f5b4a00] mb P  I16..4:  0.7% 21.5% 21.0%  P16..4: 16.3% 22.9% 17.2%  0.0%  0.0%    skip: 0.2%
+[libx264 @ 000001fd4f5b4a00] mb B  I16..4:  0.1%  4.0%  7.5%  B16..8: 28.1% 24.9% 15.3%  direct:15.6%  skip: 4.8%  L0:32.9% L1:30.5% BI:36.6%
+[libx264 @ 000001fd4f5b4a00] 8x8 transform intra:43.6% inter:32.9%
+[libx264 @ 000001fd4f5b4a00] coded y,uvDC,uvAC intra: 98.2% 88.6% 62.0% inter: 72.2% 40.1% 7.1%
+[libx264 @ 000001fd4f5b4a00] i16 v,h,dc,p:  5%  7% 26% 62%
+[libx264 @ 000001fd4f5b4a00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 11% 17% 13%  7% 11%  9% 11%  9% 12%
+[libx264 @ 000001fd4f5b4a00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 13% 16% 14%  8% 11%  9% 10%  8% 10%
+[libx264 @ 000001fd4f5b4a00] i8c dc,h,v,p: 55% 22% 18%  5%
+[libx264 @ 000001fd4f5b4a00] Weighted P-Frames: Y:8.1% UV:0.0%
+[libx264 @ 000001fd4f5b4a00] ref P L0: 53.3% 16.2% 17.0% 12.6%  0.9%
+[libx264 @ 000001fd4f5b4a00] ref B L0: 88.0%  8.8%  3.2%
+[libx264 @ 000001fd4f5b4a00] ref B L1: 95.3%  4.7%
+[libx264 @ 000001fd4f5b4a00] kb/s:12022.17
+[aac @ 000001fd4f5c1d00] Qavg: 713.042
+$ ffprobe -v error -show_format -show_streams -show_chapters -of json '.\review\.draft-candidate-cd746c43e32a46dcb360c69e70431ad9.mp4'
+$ ffmpeg -hide_banner -v error -xerror -i '.\review\.draft-candidate-cd746c43e32a46dcb360c69e70431ad9.mp4' -map 0:v -map '0:a?' -f null -
+$ ffmpeg -hide_banner -nostats -i '.\review\.draft-candidate-cd746c43e32a46dcb360c69e70431ad9.mp4' -map 0:a:0 -af loudnorm=I=-16.0:TP=-1.3:LRA=11.0:print_format=json -f null -
+PASS  video_streams
+PASS  audio_streams
+PASS  width
+PASS  height
+PASS  duration
+PASS  fps
+PASS  audio_sample_rate
+PASS  video_codec
+PASS  video_profile
+PASS  pixel_format
+PASS  full_decode
+PASS  loudness
+Validation report: .\review\draft\validation.json
+Promoted validated output: .\review\draft.mp4

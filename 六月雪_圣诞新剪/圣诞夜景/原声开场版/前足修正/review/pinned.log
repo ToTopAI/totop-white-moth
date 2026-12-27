@@ -1,0 +1,367 @@
+00:00.672  blend            | Read blend: ".\..\动作_v02\三维工程\六月雪.blend"
+[  0.60] Rig validated final 432 [133.99 936.63 127.12]
+[  0.73] Rig validated final 476 [137.06 922.81 135.36]
+[  0.85] Rig validated final 520 [139.69 929.78 115.75]
+[  0.98] Rig validated final 575 [138.18 909.08 133.99]
+00:03.562  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[  1.07] Rendering with [('NVIDIA GeForce RTX 4070 Laptop GPU', 'OPTIX')]
+00:12.234  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0498.exr'
+[  9.84] finished final0498.exr 8.77 s 7745518
+00:19.656  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0507.exr'
+[ 17.26] finished final0507.exr 7.35 s 8019340
+00:26.062  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0521.exr'
+[ 23.67] finished final0521.exr 6.33 s 7837993
+00:33.437  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0432.exr'
+[ 31.05] finished final0432.exr 7.3 s 7889678
+00:39.687  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0468.exr'
+[ 37.31] finished final0468.exr 6.18 s 7570648
+[ 37.39] cooling 86
+00:49.078  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0575.exr'
+[ 46.70] finished final0575.exr 6.97 s 7911265
+[ 46.78] cooling 86
+00:58.219  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0499.exr'
+[ 55.88] finished final0499.exr 6.76 s 7758405
+[ 55.97] cooling 86
+01:07.422  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0500.exr'
+[ 65.05] finished final0500.exr 6.76 s 7798898
+01:14.359  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0501.exr'
+[ 71.98] finished final0501.exr 6.81 s 7842278
+01:21.437  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0502.exr'
+[ 79.08] finished final0502.exr 7.0 s 7888966
+01:28.781  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0503.exr'
+[ 86.41] finished final0503.exr 7.25 s 7920546
+[ 86.50] cooling 87
+01:39.266  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0504.exr'
+[ 96.89] finished final0504.exr 8.05 s 7953162
+[ 97.01] cooling 85
+01:50.844  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0505.exr'
+[108.48] finished final0505.exr 9.1 s 7962000
+01:59.219  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0506.exr'
+[116.85] finished final0506.exr 8.28 s 7982472
+[116.97] cooling 87
+02:09.906  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0508.exr'
+[127.53] finished final0508.exr 8.17 s 8015044
+02:17.953  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0509.exr'
+[135.59] finished final0509.exr 7.98 s 7985780
+02:25.937  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0510.exr'
+[143.58] finished final0510.exr 7.9 s 7974587
+02:33.953  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0511.exr'
+[151.59] finished final0511.exr 7.92 s 7974081
+02:41.703  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0512.exr'
+[159.33] finished final0512.exr 7.65 s 7978243
+[159.42] cooling 87
+02:51.687  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0513.exr'
+[169.32] finished final0513.exr 7.58 s 7981229
+[169.41] cooling 86
+03:01.609  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0514.exr'
+[179.24] finished final0514.exr 7.5 s 7977564
+[179.34] cooling 85
+03:11.578  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0515.exr'
+[189.22] finished final0515.exr 7.54 s 7961521
+[189.31] cooling 87
+03:21.750  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0516.exr'
+[199.38] finished final0516.exr 7.69 s 7921860
+[199.47] cooling 87
+03:31.312  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0517.exr'
+[208.97] finished final0517.exr 7.17 s 7901916
+[209.06] cooling 87
+03:40.859  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0518.exr'
+[218.49] finished final0518.exr 7.08 s 7882368
+03:47.859  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0519.exr'
+[225.51] finished final0519.exr 6.91 s 7881767
+03:55.156  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0520.exr'
+[232.81] finished final0520.exr 7.21 s 7862918
+[232.92] cooling 85
+04:04.672  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0522.exr'
+[242.30] finished final0522.exr 7.04 s 7832712
+[242.39] cooling 86
+04:14.266  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0523.exr'
+[251.89] finished final0523.exr 7.15 s 7821895
+[251.99] cooling 87
+04:23.625  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0524.exr'
+[261.26] finished final0524.exr 6.93 s 7821866
+[261.34] cooling 87
+04:32.984  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0525.exr'
+[270.61] finished final0525.exr 6.94 s 7830914
+04:40.016  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0526.exr'
+[277.65] finished final0526.exr 6.95 s 7856973
+04:47.406  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0527.exr'
+[285.06] finished final0527.exr 7.32 s 7890215
+04:55.250  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0528.exr'
+[292.91] finished final0528.exr 7.74 s 7925322
+[293.01] cooling 87
+05:05.859  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0529.exr'
+[303.51] finished final0529.exr 8.14 s 7940708
+05:13.812  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0530.exr'
+[311.47] finished final0530.exr 7.85 s 7958261
+[311.57] cooling 86
+05:24.297  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0531.exr'
+[321.93] finished final0531.exr 8.02 s 7982020
+[322.03] cooling 87
+05:34.687  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0532.exr'
+[332.31] finished final0532.exr 7.94 s 8001820
+[332.41] cooling 86
+05:45.219  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0533.exr'
+[342.86] finished final0533.exr 8.13 s 8022465
+[342.96] cooling 86
+05:55.578  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0433.exr'
+[353.23] finished final0433.exr 7.92 s 7881758
+06:03.484  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0434.exr'
+[361.12] finished final0434.exr 7.79 s 7877904
+06:11.109  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0435.exr'
+[368.74] finished final0435.exr 7.53 s 7860634
+[368.83] cooling 85
+06:21.281  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0436.exr'
+[378.94] finished final0436.exr 7.77 s 7862197
+[379.08] cooling 86
+06:32.328  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0437.exr'
+[389.98] finished final0437.exr 8.52 s 7864084
+[390.09] cooling 86
+06:42.484  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0438.exr'
+[400.11] finished final0438.exr 7.67 s 7865565
+06:50.359  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0439.exr'
+[408.02] finished final0439.exr 7.81 s 7867256
+06:58.422  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0440.exr'
+[416.10] finished final0440.exr 7.98 s 7888980
+07:06.562  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0441.exr'
+[424.23] finished final0441.exr 8.01 s 7902624
+07:16.141  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0442.exr'
+[433.80] finished final0442.exr 9.46 s 7885651
+[433.93] cooling 85
+07:27.969  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0443.exr'
+[445.65] finished final0443.exr 9.34 s 7872991
+07:37.781  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0444.exr'
+[455.44] finished final0444.exr 9.64 s 7864425
+[455.57] cooling 86
+07:48.453  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0445.exr'
+[466.10] finished final0445.exr 8.18 s 7864776
+07:56.422  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0446.exr'
+[474.06] finished final0446.exr 7.85 s 7865526
+08:04.234  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0447.exr'
+[481.90] finished final0447.exr 7.74 s 7849059
+[482.03] cooling 86
+08:14.828  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0448.exr'
+[492.47] finished final0448.exr 8.09 s 7871078
+[492.59] cooling 86
+08:24.891  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0449.exr'
+[502.52] finished final0449.exr 7.6 s 7912440
+08:32.375  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0450.exr'
+[510.01] finished final0450.exr 7.4 s 7898956
+08:40.000  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0451.exr'
+[517.65] finished final0451.exr 7.54 s 7870824
+08:47.891  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0452.exr'
+[525.54] finished final0452.exr 7.79 s 7858442
+08:56.062  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0453.exr'
+[533.73] finished final0453.exr 8.08 s 7831980
+09:04.406  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0454.exr'
+[542.07] finished final0454.exr 8.22 s 7806539
+09:12.141  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0455.exr'
+[549.79] finished final0455.exr 7.62 s 7791477
+[549.90] cooling 85
+09:22.187  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0456.exr'
+[559.83] finished final0456.exr 7.56 s 7767303
+[559.93] cooling 84
+09:32.062  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0457.exr'
+[569.72] finished final0457.exr 7.45 s 7731674
+09:39.281  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0458.exr'
+[576.92] finished final0458.exr 7.08 s 7686898
+[577.02] cooling 86
+09:48.844  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0459.exr'
+[586.49] finished final0459.exr 7.13 s 7634061
+[586.59] cooling 86
+09:58.187  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0460.exr'
+[595.84] finished final0460.exr 6.9 s 7607119
+10:05.187  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0461.exr'
+[602.83] finished final0461.exr 6.89 s 7594177
+[602.94] cooling 88
+10:14.594  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0462.exr'
+[612.30] finished final0462.exr 7.01 s 7577393
+10:21.859  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0463.exr'
+[619.54] finished final0463.exr 7.08 s 7553722
+10:28.969  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0464.exr'
+[626.61] finished final0464.exr 6.94 s 7540664
+10:35.609  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0465.exr'
+[633.26] finished final0465.exr 6.53 s 7542281
+[633.36] cooling 84
+10:44.672  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0466.exr'
+[642.31] finished final0466.exr 6.6 s 7538098
+[642.40] cooling 86
+10:53.797  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0467.exr'
+[651.43] finished final0467.exr 6.66 s 7546986
+[651.52] cooling 87
+11:03.516  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0469.exr'
+[661.16] finished final0469.exr 7.27 s 7598110
+11:10.625  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0470.exr'
+[668.29] finished final0470.exr 7.04 s 7647586
+[668.50] cooling 84
+11:20.422  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0471.exr'
+[678.08] finished final0471.exr 7.22 s 7713751
+11:28.359  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0472.exr'
+[686.00] finished final0472.exr 7.8 s 7764685
+[686.09] cooling 85
+11:40.219  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0473.exr'
+[697.86] finished final0473.exr 9.41 s 7796427
+[697.95] cooling 87
+11:50.297  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0474.exr'
+[707.95] finished final0474.exr 7.66 s 7819500
+[708.05] cooling 87
+12:00.516  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0475.exr'
+[718.15] finished final0475.exr 7.73 s 7846749
+12:08.531  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0476.exr'
+[726.17] finished final0476.exr 7.92 s 7876869
+12:16.312  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0477.exr'
+[733.94] finished final0477.exr 7.66 s 7897607
+[734.03] cooling 87
+12:26.969  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0478.exr'
+[744.61] finished final0478.exr 8.22 s 7932661
+12:34.828  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0479.exr'
+[752.47] finished final0479.exr 7.77 s 7948901
+[752.59] cooling 86
+12:45.453  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0480.exr'
+[763.11] finished final0480.exr 8.19 s 7958522
+12:53.656  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0481.exr'
+[771.33] finished final0481.exr 8.12 s 7931305
+13:02.078  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0482.exr'
+[779.74] finished final0482.exr 8.3 s 7923485
+13:10.437  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0483.exr'
+[788.09] finished final0483.exr 8.24 s 7912001
+13:18.844  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0484.exr'
+[796.51] finished final0484.exr 8.28 s 7906211
+[796.63] cooling 87
+13:29.687  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0485.exr'
+[807.38] finished final0485.exr 8.39 s 7909173
+[807.51] cooling 84
+13:40.062  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0486.exr'
+[817.71] finished final0486.exr 7.84 s 7912762
+13:48.172  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0487.exr'
+[825.83] finished final0487.exr 8.02 s 7912845
+[825.95] cooling 87
+13:58.875  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0488.exr'
+[836.54] finished final0488.exr 8.18 s 7897024
+14:06.641  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0489.exr'
+[844.30] finished final0489.exr 7.61 s 7876714
+[844.40] cooling 84
+14:18.500  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0490.exr'
+[856.41] finished final0490.exr 9.63 s 7835105
+14:27.672  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0491.exr'
+[865.37] finished final0491.exr 8.53 s 7806386
+[865.49] cooling 85
+14:37.641  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0492.exr'
+[875.30] finished final0492.exr 7.45 s 7765115
+[875.40] cooling 85
+14:47.203  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0493.exr'
+[884.84] finished final0493.exr 7.09 s 7731994
+[884.93] cooling 86
+14:56.578  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0494.exr'
+[894.24] finished final0494.exr 6.96 s 7703303
+15:03.359  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0495.exr'
+[901.00] finished final0495.exr 6.65 s 7699893
+[901.10] cooling 86
+15:12.969  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0496.exr'
+[910.60] finished final0496.exr 7.14 s 7710503
+15:20.016  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0497.exr'
+[917.67] finished final0497.exr 6.95 s 7732844
+15:28.594  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0534.exr'
+[926.26] finished final0534.exr 8.48 s 8034667
+15:37.297  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0535.exr'
+[934.95] finished final0535.exr 8.58 s 8033451
+[935.07] cooling 87
+15:48.437  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0536.exr'
+[946.09] finished final0536.exr 8.64 s 8030481
+15:58.109  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0537.exr'
+[955.77] finished final0537.exr 9.56 s 8017574
+16:07.766  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0538.exr'
+[965.41] finished final0538.exr 9.51 s 8012947
+[965.50] cooling 86
+16:18.312  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0539.exr'
+[975.96] finished final0539.exr 8.12 s 8007267
+[976.06] cooling 87
+16:28.766  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0540.exr'
+[986.42] finished final0540.exr 8.01 s 7993230
+[986.52] cooling 86
+16:39.078  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0541.exr'
+[996.70] finished final0541.exr 7.85 s 7982773
+16:46.578  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0542.exr'
+[1004.21] finished final0542.exr 7.42 s 7970040
+16:54.000  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0543.exr'
+[1011.67] finished final0543.exr 7.37 s 7944908
+17:01.656  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0544.exr'
+[1019.32] finished final0544.exr 7.52 s 7926369
+17:09.547  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0545.exr'
+[1027.18] finished final0545.exr 7.75 s 7935881
+17:17.344  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0546.exr'
+[1034.99] finished final0546.exr 7.7 s 7930029
+[1035.09] cooling 86
+17:27.328  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0547.exr'
+[1044.97] finished final0547.exr 7.52 s 7902802
+[1045.07] cooling 86
+17:37.031  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0548.exr'
+[1054.66] finished final0548.exr 7.27 s 7888308
+17:44.234  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0549.exr'
+[1061.86] finished final0549.exr 7.11 s 7890944
+[1061.95] cooling 86
+17:54.141  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0550.exr'
+[1071.78] finished final0550.exr 7.49 s 7913554
+18:01.625  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0551.exr'
+[1079.25] finished final0551.exr 7.37 s 7934962
+18:09.297  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0552.exr'
+[1086.95] finished final0552.exr 7.61 s 7929895
+[1087.06] cooling 87
+18:19.812  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0553.exr'
+[1097.44] finished final0553.exr 8.04 s 7932194
+[1097.54] cooling 85
+18:30.922  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0554.exr'
+[1108.58] finished final0554.exr 8.69 s 7950442
+18:40.594  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0555.exr'
+[1118.29] finished final0555.exr 9.58 s 7958123
+18:49.250  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0556.exr'
+[1126.90] finished final0556.exr 8.48 s 7971556
+[1127.03] cooling 86
+19:00.656  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0557.exr'
+[1138.31] finished final0557.exr 8.92 s 7980643
+[1138.43] cooling 87
+19:11.766  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0558.exr'
+[1149.39] finished final0558.exr 8.6 s 8014160
+[1149.48] cooling 86
+19:22.500  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0559.exr'
+[1160.16] finished final0559.exr 8.33 s 8022749
+19:31.094  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0560.exr'
+[1168.74] finished final0560.exr 8.48 s 8013355
+19:39.187  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0561.exr'
+[1176.83] finished final0561.exr 8.0 s 8001734
+19:47.297  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0562.exr'
+[1184.97] finished final0562.exr 8.02 s 8002188
+[1185.11] cooling 86
+19:57.969  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0563.exr'
+[1195.61] finished final0563.exr 8.15 s 7994505
+20:05.859  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0564.exr'
+[1203.49] finished final0564.exr 7.78 s 7986870
+[1203.59] cooling 87
+20:16.125  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0565.exr'
+[1213.78] finished final0565.exr 7.84 s 7961513
+20:23.734  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0566.exr'
+[1221.38] finished final0566.exr 7.5 s 7927737
+[1221.48] cooling 87
+20:33.812  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0567.exr'
+[1231.48] finished final0567.exr 7.65 s 7902266
+[1231.61] cooling 86
+20:44.187  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0568.exr'
+[1241.85] finished final0568.exr 7.86 s 7882877
+20:51.609  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0569.exr'
+[1249.25] finished final0569.exr 7.31 s 7870286
+20:58.625  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0570.exr'
+[1256.27] finished final0570.exr 6.92 s 7831654
+21:05.937  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0571.exr'
+[1263.57] finished final0571.exr 7.2 s 7801054
+[1263.68] cooling 87
+21:15.625  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0572.exr'
+[1273.27] finished final0572.exr 7.24 s 7788052
+21:22.703  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0573.exr'
+[1280.34] finished final0573.exr 6.98 s 7806332
+[1280.44] cooling 85
+21:32.297  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\fixed\final0574.exr'
+[1289.92] finished final0574.exr 7.14 s 7841976
+[1290.02] cooling 87
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

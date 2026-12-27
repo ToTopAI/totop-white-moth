@@ -1,0 +1,69 @@
+00:00.750  blend            | Read blend: ".\..\动作_v02\三维工程\六月雪.blend"
+[  0.42] Rig validated final 432 [133.99 936.63 127.12]
+[  0.58] Rig validated final 476 [137.06 922.81 135.36]
+[  0.74] Rig validated final 520 [139.69 929.78 115.75]
+[  0.89] Rig validated final 575 [138.18 909.08 133.99]
+00:04.078  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[  0.97] Rendering with [('NVIDIA GeForce RTX 4070 Laptop GPU', 'OPTIX')]
+00:16.078  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0499.exr'
+[ 13.11] finished final0499.exr 12.13 s 10274327
+00:25.938  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0500.exr'
+[ 22.97] finished final0500.exr 9.77 s 10288546
+00:36.281  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0501.exr'
+[ 33.32] finished final0501.exr 10.27 s 10275247
+[ 33.41] cooling 84
+00:49.188  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0502.exr'
+[ 46.23] finished final0502.exr 10.48 s 10316604
+[ 46.33] cooling 84
+01:02.938  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0503.exr'
+[ 60.00] finished final0503.exr 11.31 s 10322646
+01:15.235  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0504.exr'
+[ 72.27] finished final0504.exr 12.12 s 10348382
+[ 72.38] cooling 86
+01:29.000  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0505.exr'
+[ 86.08] finished final0505.exr 11.35 s 10366644
+01:41.531  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0506.exr'
+[ 98.59] finished final0506.exr 12.4 s 10393669
+[ 98.74] cooling 86
+01:55.610  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0508.exr'
+[112.66] finished final0508.exr 11.55 s 10429562
+02:07.031  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0509.exr'
+[124.12] finished final0509.exr 11.36 s 10389134
+02:18.828  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0510.exr'
+[135.89] finished final0510.exr 11.61 s 10368245
+[136.02] cooling 88
+02:33.094  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0511.exr'
+[150.12] finished final0511.exr 11.7 s 10358595
+02:44.766  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0512.exr'
+[161.83] finished final0512.exr 11.59 s 10358164
+[161.98] cooling 85
+02:58.766  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0513.exr'
+[175.82] finished final0513.exr 11.45 s 10364427
+[175.93] cooling 88
+03:12.781  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0514.exr'
+[189.82] finished final0514.exr 11.55 s 10375011
+[189.94] cooling 86
+03:26.406  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0515.exr'
+[203.45] finished final0515.exr 11.16 s 10356021
+[203.58] cooling 86
+03:39.844  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0516.exr'
+[216.89] finished final0516.exr 10.95 s 10321093
+[217.02] cooling 86
+03:53.656  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0517.exr'
+[230.71] finished final0517.exr 11.32 s 10338932
+04:04.469  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0518.exr'
+[241.56] finished final0518.exr 10.72 s 10326554
+04:16.031  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0519.exr'
+[253.13] finished final0519.exr 11.45 s 10312334
+04:29.422  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0520.exr'
+[266.62] finished final0520.exr 13.32 s 10316797
+04:45.781  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0522.exr'
+[282.88] finished final0522.exr 15.97 s 10280998
+[283.04] cooling 86
+05:06.219  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0523.exr'
+[303.57] finished final0523.exr 18.06 s 10268289
+05:32.313  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0524.exr'
+[329.40] finished final0524.exr 25.34 s 10280003
+[329.57] cooling 87
+[331.99] cooling 87
+[335.13] cooling 85

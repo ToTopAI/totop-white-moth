@@ -1,0 +1,36 @@
+{
+  "title": "原来圣诞节下的雪，都是它的头皮屑",
+  "film_frames": 288,
+  "ink": [
+    168,
+    1211,
+    850,
+    1400
+  ],
+  "new_cover_frame": 15,
+  "old_master_and_cover_intact": {
+    "六月雪_圣诞夜景_1080p.mp4": "05d64e3aba3d7dce7d885b2d1a6cbdc9c8aa68915ace2e25afade40b0035a833",
+    "六月雪_圣诞夜景_封面.jpg": "316541edebc6e7f18a4ac7c27ce5a85e9b8e53f88c9d7f6725fa830c153f20b9"
+  },
+  "AAC_sha256_identical": "77e6c1ce137b3d118e596868c0b28278e6a5d3ba57cfe04105ed481a39fafd06",
+  "AAC_packets": 564,
+  "subtitle_fade_lift_f96_to_104": [
+    201.9,
+    178.02,
+    151.39,
+    126.12,
+    99.71,
+    75.2,
+    49.45,
+    24.42,
+    -0.93
+  ],
+  "old_English_only_pixels": 3067,
+  "max_residual_on_old_English_px": 1.603,
+  "max_mean_diff_above_title": 2.208,
+  "max_mean_diff_second_shot": 2.035,
+  "output_sha256": "d30f7b5c802528eaf44fefa45ce271b309051588876ac6ca3de0afbc4fc94091",
+  "full_decode": true,
+  "loudness": "-16.08",
+  "true_peak": "-4.25"
+}

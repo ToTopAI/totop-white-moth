@@ -1,0 +1,49 @@
+{
+  "final": {
+    "original_median_inclination": 39.562,
+    "new_median_inclination": 7.025,
+    "max_interframe_change_degrees": 0.497,
+    "minimum_centerline_separation_m": {
+      "R1 vs E": [
+        98.174,
+        568
+      ],
+      "R1 vs R3": [
+        42.526,
+        507
+      ],
+      "E vs R3": [
+        115.382,
+        567
+      ],
+      "E vs W": [
+        91.684,
+        440
+      ]
+    }
+  },
+  "flight": {
+    "original_median_inclination": 48.857,
+    "new_median_inclination": 41.03,
+    "max_interframe_change_degrees": 2.211,
+    "minimum_centerline_separation_m": {
+      "R1 vs E": [
+        104.619,
+        323
+      ],
+      "R1 vs R3": [
+        43.521,
+        303
+      ],
+      "E vs R3": [
+        131.424,
+        303
+      ],
+      "E vs W": [
+        49.027,
+        330
+      ]
+    },
+    "rejoin_difference_px": 5.3815282399227726e-05
+  }
+}

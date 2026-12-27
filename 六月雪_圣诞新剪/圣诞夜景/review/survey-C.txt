@@ -1,0 +1,11 @@
+00:00.860  blend            | Read blend: ".\..\动作_v02\三维工程\离塔.blend"
+C tower count 312 first [{'name': 'Exchange', 'center': [0.0, 0.0, 0.0], 'base': 184.50999450683594, 'top': 191.88999938964844, 'wide': 62.404, 'deep': 62.4341, 'yaw': 0.0, 'lod': 0}, {'name': 'Exchange East • B', 'center': [296.0, 859.0, 0.0], 'base': -120.0, 'top': 150.61000061035156, 'wide': 58.0, 'deep': 58.0, 'yaw': 0.0, 'lod': 1}]
+C ferry components 29 water 198050
+C frame 302 ferry [-38.75917, -920.65594, -119.97101] height -120.27984 -119.701805 depth grid offset 0.10599699046164801
+C frame 362 ferry [-27.78417, -920.87006, -119.98176] height -120.28218 -119.7033 depth grid offset 0.08567953933915362
+C frame 422 ferry [-16.80917, -921.13129, -120.05874] height -120.35534 -119.66148 depth grid offset 0.08280834580818208
+C frame 482 ferry [-5.83417, -921.44427, -119.97136] height -120.45902 -119.52634 depth grid offset 0.10189935606434375
+C saved 26
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

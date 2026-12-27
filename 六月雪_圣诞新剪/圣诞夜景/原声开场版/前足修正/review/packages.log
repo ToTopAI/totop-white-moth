@@ -1,0 +1,12 @@
+Collecting OpenEXR==3.5.5
+  Downloading openexr-3.5.5-cp312-cp312-win_amd64.whl.metadata (10 kB)
+Collecting moderngl==5.13.0
+  Downloading moderngl-5.13.0-cp312-cp312-win_amd64.whl.metadata (8.3 kB)
+Collecting glcontext==3.3.0
+  Downloading glcontext-3.3.0-cp312-cp312-win_amd64.whl.metadata (6.4 kB)
+Downloading openexr-3.5.5-cp312-cp312-win_amd64.whl (1.2 MB)
+   ---------------------------------------- 1.2/1.2 MB 4.5 MB/s eta 0:00:00
+Downloading moderngl-5.13.0-cp312-cp312-win_amd64.whl (110 kB)
+Downloading glcontext-3.3.0-cp312-cp312-win_amd64.whl (12 kB)
+Installing collected packages: glcontext, OpenEXR, moderngl
+Successfully installed OpenEXR-3.5.5 glcontext-3.3.0 moderngl-5.13.0

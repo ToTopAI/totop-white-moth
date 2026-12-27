@@ -1,0 +1,11 @@
+{
+  "source": "draft-text.mp4",
+  "replacement": "draft-flight.mp4",
+  "output": "draft-text.mp4",
+  "total_video_packets": 360,
+  "first_replaced_frame": 180,
+  "original_packets_preserved_at_start": 180,
+  "original_packets_preserved_at_end": 0,
+  "unchanged_AAC_packets": 705,
+  "start_and_sound_bit_exact": true
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "path": "动作_v02/三维工程/声音/Jingle_Bells_1888.wav",
+    "sha256": "4743dcfb744ff2ab21f0fea710e2b0bc6b2942dc53181031f87fff0ea14651a2",
+    "frames": 1152000,
+    "channels": 2,
+    "sampleRate": 48000
+  },
+  {
+    "path": "动作_v02/三维工程/声音/June_Snow_Mix.wav",
+    "sha256": "c95d1efef2a74338d35010178ae13cd210761d7a5132dc26d1a6458fceeee62c",
+    "frames": 1152000,
+    "channels": 2,
+    "sampleRate": 48000
+  },
+  {
+    "path": "动作_v02/三维工程/声音/Liftoff_Mix.wav",
+    "sha256": "9f71ddb4926bcf0260fb95da2f9e7f4de272deaf9d18c1062d5791e36214d298",
+    "frames": 1152000,
+    "channels": 2,
+    "sampleRate": 48000
+  },
+  {
+    "path": "动作_v02/三维工程/声音/downdraft.wav",
+    "sha256": "b9fb40186a12b8a5fd28c46ba5477fe3288a445d2216ce81dfdf1d48b59a90ed",
+    "frames": 427200,
+    "channels": 2,
+    "sampleRate": 48000
+  },
+  {
+    "path": "动作_v02/三维工程/声音/draught.wav",
+    "sha256": "2446dab1dc84b6fe7452efb9b1fb2b6d28729b47e45f71fcbd45f43b9ac8de4f",
+    "frames": 672000,
+    "channels": 2,
+    "sampleRate": 48000
+  },
+  {
+    "path": "动作_v02/三维工程/声音/drips.wav",
+    "sha256": "ddac6ddc0578ad794d63983fd5a32ea9c0f8467c40cc3011fd78fba8d524236e",
+    "frames": 240000,
+    "channels": 2,
+    "sampleRate": 48000
+  },
+  {
+    "path": "动作_v02/三维工程/声音/flick.wav",
+    "sha256": "ed67609d568c6b99c649c9eb9b4554c7081e74df7f0aa9c9db12e5dd9cb2f2f4",
+    "frames": 288000,
+    "channels": 2,
+    "sampleRate": 48000
+  },
+  {
+    "path": "动作_v02/三维工程/声音/powder.wav",
+    "sha256": "af04437e3da4a27d311aeb842225bbd76ed355e516f206825a42751460959956",
+    "frames": 432000,
+    "channels": 2,
+    "sampleRate": 48000
+  },
+  {
+    "path": "动作_v02/三维工程/声音/rooftop.wav",
+    "sha256": "dfdaf2b8ab7df4869addb5dcc51d0fa1f8db9d61679596e9c0543a5ea9e51d24",
+    "frames": 1248000,
+    "channels": 2,
+    "sampleRate": 48000
+  },
+  {
+    "path": "动作_v02/三维工程/声音/windwall.wav",
+    "sha256": "43af1a2c2b569bd7e00f4e79914057f913b99421a1e5abd42c30aa96bc75a3e0",
+    "frames": 864000,
+    "channels": 2,
+    "sampleRate": 48000
+  }
+]

@@ -1,0 +1,339 @@
+00:00.671  blend            | Read blend: ".\..\动作_v02\三维工程\离塔.blend"
+[  0.32] Rig validated glide 303 [141.49 912.82 141.53]
+[  0.45] Rig validated glide 316 [153.49 823.03 234.44]
+[  0.57] Rig validated glide 324 [131.39 779.43 305.94]
+[  0.69] Rig validated glide 336 [116.   752.27 376.57]
+[  0.82] Rig validated glide 355 [ 82.25 656.04 581.64]
+[  0.95] Rig validated glide 367 [ 60.73 545.16 745.23]
+[  1.08] Rig validated glide 392 [ 32.18 218.14 930.03]
+[  1.22] Rig validated glide 404 [   4.49   16.01 1022.07]
+[  1.35] Rig validated glide 419 [ -45.34 -262.88 1127.81]
+[  1.47] Rig validated glide 433 [-101.57 -541.34 1247.67]
+00:04.156  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[  1.53] Rendering with [('NVIDIA GeForce RTX 4070 Laptop GPU', 'OPTIX')]
+00:09.671  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0303.exr'
+[  7.15] finished glide0303.exr 5.62 s 4130902
+00:13.375  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0304.exr'
+[ 10.87] finished glide0304.exr 3.64 s 4192330
+00:17.187  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0305.exr'
+[ 14.67] finished glide0305.exr 3.72 s 4207216
+00:21.015  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0306.exr'
+[ 18.51] finished glide0306.exr 3.75 s 4309918
+00:24.937  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0307.exr'
+[ 22.43] finished glide0307.exr 3.85 s 4317785
+00:28.828  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0308.exr'
+[ 26.31] finished glide0308.exr 3.79 s 4267042
+[ 26.40] cooling 84
+00:35.468  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0310.exr'
+[ 32.97] finished glide0310.exr 4.23 s 4378860
+00:39.515  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0311.exr'
+[ 36.99] finished glide0311.exr 3.94 s 4390443
+00:43.625  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0312.exr'
+[ 41.11] finished glide0312.exr 4.04 s 4437844
+00:47.671  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0313.exr'
+[ 45.16] finished glide0313.exr 3.95 s 4400333
+00:51.640  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0314.exr'
+[ 49.14] finished glide0314.exr 3.9 s 4504870
+00:55.828  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0315.exr'
+[ 53.33] finished glide0315.exr 4.11 s 4444864
+[ 53.42] cooling 85
+01:02.796  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0316.exr'
+[ 60.29] finished glide0316.exr 4.54 s 4438079
+[ 60.38] cooling 85
+01:09.578  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0317.exr'
+[ 67.06] finished glide0317.exr 4.34 s 4511241
+01:13.734  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0318.exr'
+[ 71.23] finished glide0318.exr 4.07 s 4498680
+01:17.906  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0319.exr'
+[ 75.40] finished glide0319.exr 4.07 s 4536690
+[ 75.51] cooling 86
+01:24.546  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0320.exr'
+[ 82.04] finished glide0320.exr 4.19 s 4383218
+01:28.625  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0321.exr'
+[ 86.16] finished glide0321.exr 4.03 s 4360461
+01:33.062  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0322.exr'
+[ 90.55] finished glide0322.exr 4.31 s 4360505
+01:37.156  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0323.exr'
+[ 94.66] finished glide0323.exr 4.02 s 4368297
+01:41.328  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0324.exr'
+[ 98.86] finished glide0324.exr 4.1 s 4342795
+[ 98.99] cooling 86
+01:48.406  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0325.exr'
+[105.91] finished glide0325.exr 4.53 s 4291583
+[106.03] cooling 86
+01:55.265  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0326.exr'
+[112.80] finished glide0326.exr 4.44 s 4305542
+01:59.828  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0328.exr'
+[117.34] finished glide0328.exr 4.39 s 4397042
+[117.47] cooling 86
+02:06.578  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0329.exr'
+[124.10] finished glide0329.exr 4.27 s 4299220
+02:11.046  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0330.exr'
+[128.58] finished glide0330.exr 4.37 s 4344393
+02:15.453  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0331.exr'
+[133.06] finished glide0331.exr 4.32 s 3652065
+02:20.468  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0332.exr'
+[138.29] finished glide0332.exr 5.09 s 3710935
+02:26.484  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0333.exr'
+[144.05] finished glide0333.exr 4.98 s 3808933
+02:32.109  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0334.exr'
+[149.74] finished glide0334.exr 5.52 s 3721254
+02:37.796  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0335.exr'
+[155.38] finished glide0335.exr 5.42 s 3767706
+02:43.046  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0336.exr'
+[160.62] finished glide0336.exr 5.0 s 3762173
+02:48.093  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0337.exr'
+[165.66] finished glide0337.exr 4.87 s 3796310
+02:52.968  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0338.exr'
+[170.54] finished glide0338.exr 4.72 s 3743366
+02:57.890  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0339.exr'
+[175.42] finished glide0339.exr 4.71 s 3779484
+[175.55] cooling 86
+03:04.906  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0340.exr'
+[182.43] finished glide0340.exr 4.51 s 3731347
+[182.53] cooling 87
+03:11.421  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0341.exr'
+[188.94] finished glide0341.exr 4.06 s 3773672
+[189.03] cooling 87
+03:18.062  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0342.exr'
+[195.58] finished glide0342.exr 4.19 s 3722264
+03:22.093  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0344.exr'
+[199.62] finished glide0344.exr 3.92 s 3671047
+03:25.921  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0345.exr'
+[203.45] finished glide0345.exr 3.72 s 3707870
+[203.57] cooling 87
+03:32.453  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0346.exr'
+[209.99] finished glide0346.exr 4.07 s 3745369
+[210.11] cooling 86
+03:39.359  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0347.exr'
+[216.88] finished glide0347.exr 4.39 s 3729523
+[217.00] cooling 86
+03:45.687  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0348.exr'
+[223.20] finished glide0348.exr 3.85 s 3733988
+03:49.250  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0349.exr'
+[226.75] finished glide0349.exr 3.45 s 3671924
+[226.84] cooling 85
+03:55.421  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0350.exr'
+[232.93] finished glide0350.exr 3.75 s 3722600
+[233.04] cooling 85
+04:01.750  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0351.exr'
+[239.24] finished glide0351.exr 3.86 s 3665601
+[239.34] cooling 85
+04:08.156  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0352.exr'
+[245.66] finished glide0352.exr 3.97 s 3620062
+04:13.281  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0353.exr'
+[250.82] finished glide0353.exr 5.05 s 3570217
+[250.95] cooling 87
+04:23.328  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0354.exr'
+[260.84] finished glide0354.exr 7.55 s 3611316
+[260.95] cooling 85
+04:32.671  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0355.exr'
+[270.21] finished glide0355.exr 6.42 s 3652373
+04:38.015  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0356.exr'
+[275.58] finished glide0356.exr 5.21 s 3685395
+04:45.312  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0357.exr'
+[282.85] finished glide0357.exr 7.07 s 3688316
+[282.98] cooling 85
+[285.33] cooling 85
+04:57.281  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0358.exr'
+[294.82] finished glide0358.exr 6.75 s 3679102
+05:02.890  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0359.exr'
+[300.52] finished glide0359.exr 5.58 s 3623194
+05:10.171  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0360.exr'
+[307.71] finished glide0360.exr 7.04 s 3603104
+[307.84] cooling 86
+[310.20] cooling 86
+05:22.828  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0361.exr'
+[320.37] finished glide0361.exr 7.25 s 3548985
+[320.50] cooling 85
+05:32.187  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0362.exr'
+[329.72] finished glide0362.exr 6.81 s 3592905
+[329.84] cooling 84
+[332.20] cooling 86
+[334.55] cooling 86
+05:46.375  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0363.exr'
+[343.89] finished glide0363.exr 6.64 s 3592000
+[344.01] cooling 87
+05:53.078  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0364.exr'
+[350.59] finished glide0364.exr 4.21 s 3547352
+05:57.093  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0366.exr'
+[354.60] finished glide0366.exr 3.91 s 3620855
+06:01.109  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0367.exr'
+[358.61] finished glide0367.exr 3.92 s 3623487
+06:05.125  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0368.exr'
+[362.66] finished glide0368.exr 3.95 s 3584950
+06:09.437  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0369.exr'
+[366.94] finished glide0369.exr 4.17 s 3597209
+[367.04] cooling 87
+06:15.890  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0370.exr'
+[373.39] finished glide0370.exr 4.02 s 3553660
+[373.50] cooling 88
+06:22.656  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0371.exr'
+[380.19] finished glide0371.exr 4.35 s 3559703
+06:26.968  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0372.exr'
+[384.51] finished glide0372.exr 4.21 s 3518768
+[384.63] cooling 86
+06:33.625  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0373.exr'
+[391.15] finished glide0373.exr 4.19 s 3632148
+06:37.984  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0374.exr'
+[395.52] finished glide0374.exr 4.25 s 3529473
+[395.63] cooling 86
+06:44.750  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0375.exr'
+[402.26] finished glide0375.exr 4.25 s 3631571
+06:48.968  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0376.exr'
+[406.50] finished glide0376.exr 4.13 s 3652012
+[406.60] cooling 87
+06:55.859  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0377.exr'
+[413.39] finished glide0377.exr 4.44 s 3610974
+[413.51] cooling 87
+07:03.437  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0378.exr'
+[420.97] finished glide0378.exr 5.08 s 3671459
+[421.08] cooling 86
+[423.43] cooling 87
+07:12.703  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0379.exr'
+[430.21] finished glide0379.exr 4.42 s 3675948
+07:16.875  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0380.exr'
+[434.38] finished glide0380.exr 4.05 s 3665609
+[434.49] cooling 87
+07:23.578  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0381.exr'
+[441.07] finished glide0381.exr 4.23 s 3671779
+07:27.484  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0382.exr'
+[445.00] finished glide0382.exr 3.82 s 3677626
+[445.10] cooling 86
+07:34.015  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0383.exr'
+[451.54] finished glide0383.exr 4.08 s 3697089
+[451.64] cooling 85
+07:40.859  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0384.exr'
+[458.39] finished glide0384.exr 4.4 s 3748955
+[458.51] cooling 86
+07:47.906  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0385.exr'
+[465.44] finished glide0385.exr 4.57 s 3752311
+[465.54] cooling 86
+07:54.703  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0386.exr'
+[472.22] finished glide0386.exr 4.35 s 3827820
+07:58.843  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0387.exr'
+[476.35] finished glide0387.exr 4.03 s 3875786
+[476.46] cooling 87
+08:05.453  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0388.exr'
+[482.94] finished glide0388.exr 4.16 s 3833650
+[483.04] cooling 87
+08:12.156  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0389.exr'
+[489.68] finished glide0389.exr 4.3 s 3831990
+08:16.625  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0390.exr'
+[494.15] finished glide0390.exr 4.34 s 3958051
+08:21.187  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0391.exr'
+[498.72] finished glide0391.exr 4.47 s 3889299
+08:26.031  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0392.exr'
+[503.53] finished glide0392.exr 4.66 s 3884889
+[503.62] cooling 86
+08:32.812  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0394.exr'
+[510.32] finished glide0394.exr 4.36 s 3936578
+08:37.187  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0395.exr'
+[514.72] finished glide0395.exr 4.31 s 4075253
+08:42.062  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0396.exr'
+[519.61] finished glide0396.exr 4.78 s 4129388
+08:47.187  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0397.exr'
+[524.70] finished glide0397.exr 4.96 s 4129753
+08:51.828  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0398.exr'
+[529.35] finished glide0398.exr 4.53 s 4095386
+[529.47] cooling 85
+08:59.140  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0399.exr'
+[536.67] finished glide0399.exr 4.86 s 4096729
+09:03.890  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0400.exr'
+[541.44] finished glide0400.exr 4.66 s 4135614
+[541.56] cooling 86
+09:11.296  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0401.exr'
+[548.82] finished glide0401.exr 4.9 s 4214624
+[548.94] cooling 84
+09:18.421  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0402.exr'
+[555.94] finished glide0402.exr 4.65 s 4261819
+[556.05] cooling 87
+09:25.531  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0403.exr'
+[563.02] finished glide0403.exr 4.62 s 4242604
+[563.11] cooling 86
+09:32.328  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0404.exr'
+[569.83] finished glide0404.exr 4.38 s 4220274
+[569.92] cooling 85
+09:39.171  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0405.exr'
+[576.68] finished glide0405.exr 4.43 s 4192295
+09:43.484  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0406.exr'
+[580.97] finished glide0406.exr 4.19 s 4174296
+[581.07] cooling 86
+09:50.375  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0407.exr'
+[587.88] finished glide0407.exr 4.48 s 4216161
+[587.98] cooling 87
+09:57.203  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0408.exr'
+[594.70] finished glide0408.exr 4.38 s 4228680
+10:01.593  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0409.exr'
+[599.08] finished glide0409.exr 4.29 s 4249668
+10:06.046  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0410.exr'
+[603.54] finished glide0410.exr 4.37 s 4240313
+[603.64] cooling 86
+10:13.203  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0411.exr'
+[610.70] finished glide0411.exr 4.71 s 4319502
+10:17.750  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0412.exr'
+[615.26] finished glide0412.exr 4.48 s 4237639
+10:22.593  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0414.exr'
+[620.10] finished glide0414.exr 4.74 s 4180333
+10:27.484  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0415.exr'
+[624.98] finished glide0415.exr 4.77 s 4143335
+[625.07] cooling 87
+10:34.875  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0416.exr'
+[632.38] finished glide0416.exr 4.95 s 4074200
+[632.48] cooling 86
+10:42.203  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0417.exr'
+[639.71] finished glide0417.exr 4.89 s 3980966
+10:47.109  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0418.exr'
+[644.62] finished glide0418.exr 4.82 s 4016941
+10:51.953  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0419.exr'
+[649.45] finished glide0419.exr 4.73 s 3840934
+[649.55] cooling 87
+10:59.703  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0420.exr'
+[657.21] finished glide0420.exr 5.31 s 3804162
+11:04.718  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0421.exr'
+[662.21] finished glide0421.exr 4.86 s 3628504
+11:09.515  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0422.exr'
+[667.03] finished glide0422.exr 4.73 s 3588916
+[667.17] cooling 87
+11:17.500  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0423.exr'
+[675.02] finished glide0423.exr 5.45 s 3453505
+[675.15] cooling 87
+11:25.453  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0424.exr'
+[683.00] finished glide0424.exr 5.46 s 3352658
+[683.14] cooling 87
+11:33.531  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0425.exr'
+[691.07] finished glide0425.exr 5.54 s 3194700
+11:38.828  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0426.exr'
+[696.38] finished glide0426.exr 5.18 s 3087935
+[696.52] cooling 86
+11:46.359  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0427.exr'
+[703.89] finished glide0427.exr 4.96 s 2921412
+[703.99] cooling 86
+11:54.187  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0428.exr'
+[711.72] finished glide0428.exr 5.37 s 2771977
+11:59.046  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0429.exr'
+[716.66] finished glide0429.exr 4.82 s 2622973
+12:04.031  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0430.exr'
+[721.56] finished glide0430.exr 4.62 s 2472756
+[721.68] cooling 88
+12:10.671  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0431.exr'
+[728.24] finished glide0431.exr 4.19 s 2313693
+12:14.484  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0433.exr'
+[732.04] finished glide0433.exr 3.65 s 1926583
+[732.17] cooling 88
+12:20.453  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0434.exr'
+[738.00] finished glide0434.exr 3.45 s 1676594
+[738.15] cooling 87
+12:26.484  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0435.exr'
+[744.01] finished glide0435.exr 3.48 s 1464086
+[744.12] cooling 86
+12:32.390  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0436.exr'
+[749.92] finished glide0436.exr 3.41 s 1453851
+[750.04] cooling 87
+12:37.703  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0437.exr'
+[755.20] finished glide0437.exr 2.8 s 1433470
+12:40.203  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\飞行动作\work\fixed\glide0438.exr'
+[757.71] finished glide0438.exr 2.4 s 1430762
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

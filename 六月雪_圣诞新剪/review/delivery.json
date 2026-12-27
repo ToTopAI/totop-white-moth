@@ -1,0 +1,32 @@
+{
+  "restoredAndOriginal": {
+    "六月雪_圣诞版_1080p.mp4": "456b537c0ad7d18a270668d98bd8a6dd28b7b6a6afd98c0915e3ebc1c4290ced",
+    "六月雪_1080p.mp4": "1b05dda89d36fa1d17b0e6409bd2444cb6c1106e3cf25a451f5c25a3f7e0c0df",
+    "离塔_1080p.mp4": "38176903d9b539115eb412d18d7dff5a9df58986c8306b3cca9f11a186782b58",
+    "对视_1080p.mp4": "7272da6b99cd4fea9e20a9e955335450ad66f4ac142dbf5215c7a476eabf1aa3",
+    "动作_v02/三维工程/六月雪.blend": "0add9b0450452be0226d4a55c2eccfefd30c9ac26cfd0b0eeabc1400bd7ed867",
+    "动作_v02/三维工程/离塔.blend": "b94c70d65b1509213dcfc785dc2d6257284d95d5bdd017aa26aaeb1dfb7239e9"
+  },
+  "soundSources": 10,
+  "masters": [
+    {
+      "file": "六月雪_圣诞新剪_英文版.mp4",
+      "bytes": 47676259,
+      "duration": 12,
+      "frames": 288,
+      "audio": "77e6c1ce137b3d118e596868c0b28278e6a5d3ba57cfe04105ed481a39fafd06",
+      "sha256": "03ef8af7ec424eada6d7c435830b1e275c008d38b4b4d7ca0c06d2ddb0486349"
+    },
+    {
+      "file": "六月雪_圣诞新剪_无字版.mp4",
+      "bytes": 47635289,
+      "duration": 12,
+      "frames": 288,
+      "audio": "77e6c1ce137b3d118e596868c0b28278e6a5d3ba57cfe04105ed481a39fafd06",
+      "sha256": "b374475d10568bcf45f603226c3c1f31ecf8228f34342de7d1526f166b06129d"
+    }
+  ],
+  "audioMatch": true,
+  "coverFrame": 15,
+  "coverSeconds": 0.625
+}

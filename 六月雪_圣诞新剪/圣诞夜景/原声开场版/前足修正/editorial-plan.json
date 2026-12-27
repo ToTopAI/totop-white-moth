@@ -1,0 +1,164 @@
+{
+  "brief": {
+    "purpose": "修正画面右侧前足。保持原有塔顶落点，振翅时关节自然屈伸，中足和前足轮廓分开。保留原声、字幕选项、镜头节奏和整体色调。",
+    "audience": "竖屏社媒短片",
+    "speech": "原来圣诞节下的雪，都是它的头皮屑"
+  },
+  "sourceReport": "source/source-report.json",
+  "sources": [
+    {
+      "id": "A",
+      "path": "source/source-report.json#inputs[3]",
+      "role": "《六月雪》原始画面和同一台相机。帧号从零开始。"
+    },
+    {
+      "id": "R",
+      "path": "source/source-report.json#inputs[4]",
+      "role": "《离塔》远景。爪尖按原时机松开，前足随升空收起。"
+    },
+    {
+      "id": "mic",
+      "path": "../work/mix.wav",
+      "role": "已完成降噪的用户原声。使用混音前 144000 个采样。"
+    },
+    {
+      "id": "C",
+      "path": "../work/mix.wav",
+      "role": "原有音乐与环境声，使用混音后 576000 个采样。"
+    },
+    {
+      "id": "3D",
+      "path": "../../../../动作_v02/三维工程",
+      "role": "保留原几何、摄影机与灯光，加载修正动作，重新渲染受影响区域。"
+    },
+    {
+      "id": "title",
+      "path": "../edit/speech.png",
+      "role": "字幕版原两行开场字卡。"
+    },
+    {
+      "id": "comparison",
+      "path": "../成片",
+      "role": "修正前原声版两条成片，用于比对画面和音频。"
+    }
+  ],
+  "tracks": [
+    {
+      "name": "V1",
+      "shots": [
+        {
+          "ID": "01",
+          "start": 0,
+          "endExclusive": 36,
+          "src": "A",
+          "srcInterval": [
+            498,
+            534
+          ],
+          "framing": "白蛾振翅近景，留住下拍和回弹。"
+        },
+        {
+          "ID": "02",
+          "start": 36,
+          "endExclusive": 72,
+          "src": "A",
+          "srcInterval": [
+            432,
+            468
+          ],
+          "framing": "语句间的停顿切到全景，随翼根提起接正片。"
+        },
+        {
+          "ID": "03",
+          "start": 72,
+          "endExclusive": 180,
+          "src": "A",
+          "srcInterval": [
+            468,
+            576
+          ],
+          "framing": "承重期间四个爪尖锁定在画面右侧带星星的楼顶。"
+        },
+        {
+          "ID": "04",
+          "start": 180,
+          "endExclusive": 360,
+          "src": "R",
+          "srcInterval": [
+            303,
+            483
+          ],
+          "framing": "江面远景。开头 27 帧重算离塔动作，然后回归原升空动作。"
+        }
+      ]
+    },
+    {
+      "name": "V2",
+      "contents": "主版关闭。字幕版仅前 3 秒两行白字，避免遮住两侧塔顶与蛾爪，最后四帧淡出。"
+    },
+    {
+      "name": "A1",
+      "start": 0,
+      "endExclusive": 144000,
+      "source": "mic",
+      "notes": "只保留降噪人声，居中。首字约 0.03 秒。"
+    },
+    {
+      "name": "A2",
+      "start": 144000,
+      "endExclusive": 720000,
+      "source": "C",
+      "notes": "第 3.000 秒从源混音第 0 个采样开始，绝不提前加入底乐。"
+    }
+  ],
+  "delivery": {
+    "fps": 24,
+    "totalFrames": 360,
+    "duration": 15,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "codec": "H.264 High BT.709",
+    "sound": "AAC 48 kHz stereo",
+    "targetLUFS": -16,
+    "maxTruePeak": -1.3
+  },
+  "review": [
+    "检查站立和下拍时前足剪影、四个钩爪落点、悬空中足的遮挡。",
+    "核对第 180 帧离塔切换和第 207 帧动作衔接，比较修正前后两版音轨。",
+    "全片小样，安全区与字卡对照。",
+    "第 36 帧近远景切换，第 71 至 72 帧的连续性，音乐切入和最后一字完整性，第 180 帧江面切换。",
+    "核对整片帧数、时间戳、音频边界、原文件不变、完整解码和响度。"
+  ],
+  "retake": {
+    "sourceIndices": "zero based inclusive",
+    "frames_A": [
+      432,
+      575
+    ],
+    "frames_R": [
+      303,
+      329
+    ],
+    "actions": [
+      "edit/前足动作.blend",
+      "edit/离塔前足动作.blend"
+    ],
+    "driver": "edit/locked.py",
+    "solver": [
+      "edit/stance.py",
+      "edit/release.py",
+      "edit/resolve.py"
+    ],
+    "look": [
+      "edit/plate.py",
+      "edit/picture.py"
+    ],
+    "tests": [
+      "review/final-rig-check.json",
+      "review/flight-rig-check.json"
+    ],
+    "shotNote": "开场 36 帧复用主镜头的另一段取景。3D 区域先匹配原片空气透视并合成，再叠加城市灯饰、屋顶冷暖反光与雪。"
+  }
+}

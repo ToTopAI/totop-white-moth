@@ -1,0 +1,23 @@
+00:00.656  blend            | Read blend: ".\..\动作_v02\三维工程\六月雪.blend"
+[  0.30] Rig validated final 432 [133.99 936.63 127.12]
+[  0.42] Rig validated final 476 [137.06 922.81 135.36]
+[  0.55] Rig validated final 520 [139.69 929.78 115.75]
+[  0.68] Rig validated final 575 [138.18 909.08 133.99]
+00:03.172  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[  0.75] Rendering with [('NVIDIA GeForce RTX 4070 Laptop GPU', 'OPTIX')]
+00:14.515  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0498.exr'
+[ 12.21] finished final0498.exr 11.47 s 10250029
+00:25.625  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0507.exr'
+[ 23.32] finished final0507.exr 11.02 s 10435404
+00:35.578  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0521.exr'
+[ 33.28] finished final0521.exr 9.84 s 10279365
+00:46.406  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0432.exr'
+[ 44.13] finished final0432.exr 10.74 s 10298312
+00:56.734  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0468.exr'
+[ 54.46] finished final0468.exr 10.22 s 10092078
+[ 54.57] cooling 84
+01:10.562  render           | Saved: '.\圣诞夜景\原声开场版\前足修正\work\hero\final0575.exr'
+[ 68.28] finished final0575.exr 11.32 s 10343550
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

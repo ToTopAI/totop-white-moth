@@ -1,0 +1,6 @@
+00:01.266  blend            | Read blend: ".\..\动作_v02\三维工程\六月雪.blend"
+A tower count 142 first [{'name': 'Exchange', 'center': [0.0, 0.0, 0.0], 'base': 184.50999450683594, 'top': 191.88999938964844, 'wide': 62.404, 'deep': 62.4341, 'yaw': 0.0, 'lod': 0}, {'name': 'Exchange West • A', 'center': [-55.0, 780.0, 0.0], 'base': -120.0, 'top': 184.61000061035156, 'wide': 62.0, 'deep': 62.0, 'yaw': 0.0, 'lod': 2}]
+A saved 65
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit
